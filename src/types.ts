@@ -96,4 +96,8 @@ export interface ExamSubmission {
 export interface LocalExamResult extends ExamSubmission {
   reviews: AnswerReviewItem[];
   pngDataUrl?: string;
+  securitySealCode?: string;
+  autoDownloadStatus?: 'downloaded' | 'blocked' | 'failed';
+  autoDownloadFilename?: string;
+  isSyncingToServer?: boolean;
 }

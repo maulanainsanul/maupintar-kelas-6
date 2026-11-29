@@ -15,7 +15,12 @@ import { HonestyModal } from './components/HonestyModal';
 import { ExamView } from './components/ExamView';
 import { ResultView } from './components/ResultView';
 import { TeacherPanelView } from './components/TeacherPanelView';
-import { generateScoreCertificatePng, triggerDownloadPng } from './utils/certificatePng';
+import {
+  computeCertificateSealCode,
+  generateScoreCertificatePng,
+  preloadCertificateLogo,
+  triggerDownloadPng,
+} from './utils/certificatePng';
 import { playBlockClick, stopSpeech } from './utils/sound';
 
 type AppPage = 'home' | 'materi' | 'exam' | 'result' | 'teacher';
@@ -63,6 +68,11 @@ export default function App() {
     fullscreen: true,
   });
   const [latestResult, setLatestResult] = useState<LocalExamResult | null>(null);
+
+  // Preload MauPintar logo for instant zero-latency PNG stamping on finish
+  useEffect(() => {
+    void preloadCertificateLogo();
+  }, []);
 
   // Remember student name in localStorage
   useEffect(() => {
@@ -183,10 +193,55 @@ export default function App() {
       submittedAt: new Date().toISOString(),
       reviews: payload.reviews,
       syncedToDrive: false,
+      isSyncingToServer: true,
     };
+    baseSubmission.securitySealCode = computeCertificateSealCode(baseSubmission);
 
-    // Submit to backend first (also syncs 24h to Drive & verifies attemptNumber)
-    let finalized: LocalExamResult = baseSubmission;
+    // 1. Generate sealed PNG & trigger Blob auto-download IMMEDIATELY while tap/click gesture is still active
+    //    (prevents Android Chrome / iOS Safari from blocking download after a slow network wait!)
+    try {
+      const pngUrl = await generateScoreCertificatePng(baseSubmission);
+      baseSubmission.pngDataUrl = pngUrl;
+      const dlResult = triggerDownloadPng(pngUrl, baseSubmission);
+      baseSubmission.autoDownloadStatus = dlResult.triggered ? 'downloaded' : 'blocked';
+      baseSubmission.autoDownloadFilename = dlResult.filename;
+    } catch {
+      baseSubmission.autoDownloadStatus = 'failed';
+    }
+
+    // 2. Save immediate local backup & show ResultView right away
+    const initialStorable: LocalExamResult = {
+      ...baseSubmission,
+      pngDataUrl: undefined,
+      isSyncingToServer: undefined,
+    };
+    setLocalHistory((prev) => {
+      const next = [initialStorable, ...prev.filter((item) => item.sessionId !== sessionId)].slice(
+        0,
+        40
+      );
+      try {
+        localStorage.setItem(STORAGE_RESULTS_KEY, JSON.stringify(next));
+      } catch {
+        // Ignore storage quota errors
+      }
+      return next;
+    });
+
+    setServerAttempts((prev) => ({
+      ...prev,
+      [activeSubject.id]: baseSubmission.attemptNumber,
+    }));
+    setServerBestScores((prev) => ({
+      ...prev,
+      [activeSubject.id]: Math.max(prev[activeSubject.id] || 0, baseSubmission.score),
+    }));
+
+    setLatestResult(baseSubmission);
+    setPage('result');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+
+    // 3. Submit to backend + Google Drive 24h in background without blocking mobile download gesture
     try {
       const res = await fetch('/api/submit-exam', {
         method: 'POST',
@@ -211,49 +266,56 @@ export default function App() {
       });
       const json = await res.json();
       if (res.ok && json?.submission) {
-        finalized = {
+        let updatedResult: LocalExamResult = {
           ...baseSubmission,
           ...json.submission,
           reviews: payload.reviews,
+          isSyncingToServer: false,
         };
+        updatedResult.securitySealCode = computeCertificateSealCode(updatedResult);
+
+        // If server incremented attemptNumber (e.g., concurrent submission on another HP), refresh preview PNG cleanly
+        if (updatedResult.attemptNumber !== baseSubmission.attemptNumber) {
+          try {
+            updatedResult.pngDataUrl = await generateScoreCertificatePng(updatedResult);
+          } catch {
+            // Keep prior pngDataUrl on canvas fallback
+          }
+        }
+
+        const updatedStorable: LocalExamResult = {
+          ...updatedResult,
+          pngDataUrl: undefined,
+          isSyncingToServer: undefined,
+        };
+        setLocalHistory((prev) => {
+          const next = [
+            updatedStorable,
+            ...prev.filter((item) => item.sessionId !== sessionId),
+          ].slice(0, 40);
+          try {
+            localStorage.setItem(STORAGE_RESULTS_KEY, JSON.stringify(next));
+          } catch {
+            // Ignore storage quota errors
+          }
+          return next;
+        });
+        setServerAttempts((prev) => ({
+          ...prev,
+          [activeSubject.id]: updatedResult.attemptNumber,
+        }));
+        setLatestResult((prev) =>
+          prev && prev.sessionId === sessionId ? updatedResult : prev
+        );
+        return;
       }
     } catch {
       // Offline / network fallback keeps local submission intact
     }
 
-    // Generate & auto-download PNG score proof card
-    try {
-      const pngUrl = await generateScoreCertificatePng(finalized);
-      finalized.pngDataUrl = pngUrl;
-      triggerDownloadPng(pngUrl, finalized);
-    } catch {
-      // Graceful skip if canvas fails
-    }
-
-    // Save backup in localStorage (omitting heavy pngDataUrl to avoid quota overflow)
-    const storableCopy: LocalExamResult = { ...finalized, pngDataUrl: undefined };
-    setLocalHistory((prev) => {
-      const next = [storableCopy, ...prev].slice(0, 40);
-      try {
-        localStorage.setItem(STORAGE_RESULTS_KEY, JSON.stringify(next));
-      } catch {
-        // Ignore storage quota errors
-      }
-      return next;
-    });
-
-    setServerAttempts((prev) => ({
-      ...prev,
-      [activeSubject.id]: finalized.attemptNumber,
-    }));
-    setServerBestScores((prev) => ({
-      ...prev,
-      [activeSubject.id]: Math.max(prev[activeSubject.id] || 0, finalized.score),
-    }));
-
-    setLatestResult(finalized);
-    setPage('result');
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    setLatestResult((prev) =>
+      prev && prev.sessionId === sessionId ? { ...prev, isSyncingToServer: false } : prev
+    );
   };
 
   return (

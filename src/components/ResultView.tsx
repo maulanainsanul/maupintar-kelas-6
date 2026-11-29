@@ -5,6 +5,8 @@ import {
   Download,
   Eye,
   Home,
+  Lock,
+  Share2,
   ShieldAlert,
   ShieldCheck,
   X,
@@ -12,7 +14,11 @@ import {
 } from 'lucide-react';
 import type { LocalExamResult } from '../types';
 import { playBlockClick } from '../utils/sound';
-import { triggerDownloadPng } from '../utils/certificatePng';
+import {
+  canSharePngFile,
+  shareOrSavePngOnMobile,
+  triggerDownloadPng,
+} from '../utils/certificatePng';
 import { RichText } from './RichText';
 
 interface ResultViewProps {
@@ -23,6 +29,8 @@ interface ResultViewProps {
 export const ResultView: React.FC<ResultViewProps> = ({ result, onFinishToHome }) => {
   const [showPreviewModal, setShowPreviewModal] = useState<boolean>(false);
   const [filterReview, setFilterReview] = useState<'all' | 'wrong'>('all');
+  const [actionNotice, setActionNotice] = useState<string>('');
+  const supportsMobileShare = canSharePngFile();
 
   const isPass = result.score >= 80 && result.cheatCount === 0;
   const isMid = result.score >= 70 && !isPass;
@@ -58,12 +66,20 @@ export const ResultView: React.FC<ResultViewProps> = ({ result, onFinishToHome }
 
           <div className="flex items-center gap-2 text-xs font-bold">
             <CloudCheck
-              className={`w-4 h-4 ${result.syncedToDrive ? 'text-[#7be25c]' : 'text-[#ffd84d]'}`}
+              className={`w-4 h-4 ${
+                result.syncedToDrive
+                  ? 'text-[#7be25c]'
+                  : result.isSyncingToServer
+                    ? 'text-[#ffd84d] animate-pulse'
+                    : 'text-[#ffd84d]'
+              }`}
             />
             <span className="text-slate-200">
               {result.syncedToDrive
                 ? 'Tersinkronisasi ke Google Drive'
-                : 'Tersimpan di Server & Cadangan Lokal'}
+                : result.isSyncingToServer
+                  ? 'Menyimpan & Menyinkronkan ke Server...'
+                  : 'Tersimpan di Server & Cadangan Lokal'}
             </span>
           </div>
         </div>
@@ -150,6 +166,48 @@ export const ResultView: React.FC<ResultViewProps> = ({ result, onFinishToHome }
               )}
             </div>
 
+            {/* Sealed PNG Proof Notice & Inline Thumbnail */}
+            {result.pngDataUrl && (
+              <div className="p-3.5 bg-[#f4f1ea] border-2 border-[#2b2d34] flex flex-col sm:flex-row items-start sm:items-center gap-3.5">
+                <button
+                  type="button"
+                  onClick={() => {
+                    playBlockClick();
+                    setShowPreviewModal(true);
+                  }}
+                  className="shrink-0 border-2 border-[#181a1f] bg-white hover:opacity-90 transition-opacity cursor-pointer"
+                  title="Klik untuk memperbesar kartu bukti nilai tersegel"
+                >
+                  <img
+                    src={result.pngDataUrl}
+                    alt="Kartu Bukti Nilai Tersegel MauPintar"
+                    className="w-20 h-26 object-cover"
+                  />
+                </button>
+                <div className="flex-1 space-y-1 text-xs text-[#2b2d34]">
+                  <div className="font-bold text-[#181a1f] flex flex-wrap items-center gap-1.5">
+                    <Lock className="w-3.5 h-3.5 text-[#1b3b8c]" />
+                    <span>
+                      {result.autoDownloadStatus === 'downloaded'
+                        ? 'Foto Bukti (.PNG) Otomatis Diunduh & Tersegel Stempel MauPintar'
+                        : 'Kartu Bukti (.PNG) Siap Diunduh (Tersegel Stempel MauPintar)'}
+                    </span>
+                  </div>
+                  <p className="text-[#4a4d55] leading-relaxed">
+                    Dilengkapi stempel resmi MauPintar, watermark berlapis, dan kode segel{' '}
+                    <span className="font-mono-tabular font-bold text-[#1b3b8c]">
+                      {result.securitySealCode || 'TERVERIFIKASI'}
+                    </span>{' '}
+                    anti-edit AI. Jika unduhan otomatis ditahan browser HP, tekan tombol{' '}
+                    <strong>Unduh Foto (.PNG)</strong> atau tekan tahan gambar pratinjau.
+                  </p>
+                  {actionNotice && (
+                    <p className="font-bold text-[#3b8526]">{actionNotice}</p>
+                  )}
+                </div>
+              </div>
+            )}
+
             {/* PNG Backup + Main Back Action */}
             <div className="flex flex-wrap items-center gap-3 pt-1">
               {result.pngDataUrl && (
@@ -170,7 +228,12 @@ export const ResultView: React.FC<ResultViewProps> = ({ result, onFinishToHome }
                     onClick={() => {
                       playBlockClick();
                       if (result.pngDataUrl) {
-                        triggerDownloadPng(result.pngDataUrl, result);
+                        const dl = triggerDownloadPng(result.pngDataUrl, result);
+                        setActionNotice(
+                          dl.triggered
+                            ? `Unduhan dimulai: ${dl.filename}`
+                            : 'Browser menahan unduhan. Coba tombol Simpan/Bagikan atau tekan tahan pratinjau.'
+                        );
                       }
                     }}
                     className="mc-btn-gold px-4 py-2.5 text-xs sm:text-sm font-bold inline-flex items-center gap-2 whitespace-nowrap cursor-pointer"
@@ -178,6 +241,27 @@ export const ResultView: React.FC<ResultViewProps> = ({ result, onFinishToHome }
                     <Download className="w-4 h-4" />
                     <span>Unduh Foto (.PNG)</span>
                   </button>
+                  {supportsMobileShare && (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        playBlockClick();
+                        if (result.pngDataUrl) {
+                          void shareOrSavePngOnMobile(result.pngDataUrl, result).then((status) => {
+                            if (status === 'shared') {
+                              setActionNotice('Foto berhasil dibagikan / disimpan melalui menu HP.');
+                            } else if (status === 'downloaded') {
+                              setActionNotice('Unduhan foto (.PNG) telah dijalankan.');
+                            }
+                          });
+                        }
+                      }}
+                      className="mc-btn-stone px-4 py-2.5 text-xs sm:text-sm font-bold inline-flex items-center gap-2 whitespace-nowrap cursor-pointer"
+                    >
+                      <Share2 className="w-4 h-4" />
+                      <span>Simpan / Bagikan HP</span>
+                    </button>
+                  )}
                 </>
               )}
 
