@@ -1,0 +1,133 @@
+[
+  {
+    "sessionId": "SEED-20261125-001",
+    "studentName": "Aisyah Putri Ramadhani",
+    "grade": "Kelas 6",
+    "subjectId": "matematika",
+    "subjectName": "Matematika",
+    "mode": "full",
+    "score": 93,
+    "correctCount": 28,
+    "wrongCount": 2,
+    "totalQuestions": 30,
+    "attemptNumber": 1,
+    "readinessStatus": "Sudah Siap Ujian Besok",
+    "cheatCount": 0,
+    "violations": [],
+    "durationSeconds": 1140,
+    "submittedAt": "2026-11-25T08:15:00.000Z",
+    "syncedToDrive": false
+  },
+  {
+    "sessionId": "SEED-20261125-002",
+    "studentName": "Bima Pratama Putra",
+    "grade": "Kelas 6",
+    "subjectId": "ipas",
+    "subjectName": "IPAS",
+    "mode": "full",
+    "score": 83,
+    "correctCount": 25,
+    "wrongCount": 5,
+    "totalQuestions": 30,
+    "attemptNumber": 1,
+    "readinessStatus": "Nilai Cukup, Jaga Kejujuran Besok",
+    "cheatCount": 2,
+    "violations": [
+      {
+        "timestamp": "2026-11-25T09:12:10.000Z",
+        "type": "tab-switch",
+        "detail": "Berpindah tab atau meminimalkan browser saat ujian berlangsung."
+      },
+      {
+        "timestamp": "2026-11-25T09:18:45.000Z",
+        "type": "fullscreen-exit",
+        "detail": "Keluar dari mode layar penuh sebelum ujian selesai."
+      }
+    ],
+    "durationSeconds": 1320,
+    "submittedAt": "2026-11-25T09:24:00.000Z",
+    "syncedToDrive": false
+  },
+  {
+    "sessionId": "SEED-20261126-003",
+    "studentName": "Citra Ayu Lestari",
+    "grade": "Kelas 6",
+    "subjectId": "bahasa-indonesia",
+    "subjectName": "Bahasa Indonesia",
+    "mode": "quick",
+    "score": 90,
+    "correctCount": 9,
+    "wrongCount": 1,
+    "totalQuestions": 10,
+    "attemptNumber": 2,
+    "readinessStatus": "Sudah Siap Ujian Besok",
+    "cheatCount": 0,
+    "violations": [],
+    "durationSeconds": 410,
+    "submittedAt": "2026-11-26T10:05:00.000Z",
+    "syncedToDrive": false
+  },
+  {
+    "sessionId": "SEED-20261126-004",
+    "studentName": "Dimas Saputra Wijaya",
+    "grade": "Kelas 6",
+    "subjectId": "bahasa-inggris",
+    "subjectName": "Bahasa Inggris",
+    "mode": "full",
+    "score": 60,
+    "correctCount": 18,
+    "wrongCount": 12,
+    "totalQuestions": 30,
+    "attemptNumber": 1,
+    "readinessStatus": "Harus Belajar Lagi",
+    "cheatCount": 1,
+    "violations": [
+      {
+        "timestamp": "2026-11-26T13:14:22.000Z",
+        "type": "shortcut-blocked",
+        "detail": "Mencoba menekan pintasan keyboard Ctrl+C yang diblokir."
+      }
+    ],
+    "durationSeconds": 980,
+    "submittedAt": "2026-11-26T13:30:00.000Z",
+    "syncedToDrive": false
+  },
+  {
+    "sessionId": "SEED-20261127-005",
+    "studentName": "Nabila Zahra Kusuma",
+    "grade": "Kelas 6",
+    "subjectId": "pai",
+    "subjectName": "Pendidikan Agama Islam (PAI)",
+    "mode": "full",
+    "score": 97,
+    "correctCount": 29,
+    "wrongCount": 1,
+    "totalQuestions": 30,
+    "attemptNumber": 1,
+    "readinessStatus": "Sudah Siap Ujian Besok",
+    "cheatCount": 0,
+    "violations": [],
+    "durationSeconds": 1050,
+    "submittedAt": "2026-11-27T07:45:00.000Z",
+    "syncedToDrive": false
+  },
+  {
+    "sessionId": "SEED-20261127-006",
+    "studentName": "Rafka Aditya Maulana",
+    "grade": "Kelas 6",
+    "subjectId": "ppkn",
+    "subjectName": "Pendidikan Pancasila (PKN)",
+    "mode": "quick",
+    "score": 70,
+    "correctCount": 7,
+    "wrongCount": 3,
+    "totalQuestions": 10,
+    "attemptNumber": 1,
+    "readinessStatus": "Nilai Cukup, Jaga Kejujuran Besok",
+    "cheatCount": 0,
+    "violations": [],
+    "durationSeconds": 395,
+    "submittedAt": "2026-11-27T14:20:00.000Z",
+    "syncedToDrive": false
+  }
+]

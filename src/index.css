@@ -1,0 +1,329 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --mc-sky-top: #78b7ff;
+    --mc-sky-bottom: #cbe6ff;
+    --mc-grass: #4e9a2b;
+    --mc-grass-dark: #3b8526;
+    --mc-dirt: #79553a;
+    --mc-parchment: #f4f1ea;
+    --mc-parchment-dark: #e6dfd1;
+    --mc-gold: #ffd84d;
+    --mc-header: #181a1f;
+    --mc-ink: #181a1f;
+  }
+
+  body {
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    color: var(--mc-ink);
+    background-color: #7eb8f7;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+}
+
+.font-pixel {
+  font-family: "Silkscreen", monospace;
+  letter-spacing: -0.02em;
+}
+
+.font-mono-tabular {
+  font-family: "JetBrains Mono", monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* MCPE Panorama World Background + Crisp Pixel Readability Overlay */
+.mc-world-bg {
+  position: relative;
+  background-color: #7eb8f7;
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(16, 22, 34, 0.14) 0%,
+      rgba(22, 32, 46, 0.22) 50%,
+      rgba(18, 24, 20, 0.34) 100%
+    ),
+    url("/src/assets/images/mcpe_panorama_bg_1795937330514.jpg");
+  background-size: cover;
+  background-position: center top;
+  background-attachment: fixed;
+}
+
+/* Fallback / subtle pixel texture overlay for block headers */
+.mc-pixel-texture {
+  background-image:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.08) 50%, transparent 50%),
+    linear-gradient(0deg, rgba(0, 0, 0, 0.08) 50%, transparent 50%);
+  background-size: 16px 16px;
+}
+
+/* Crisp MCPE Grass + Dirt + Stone Block Strip */
+.mc-grass-strip {
+  height: 16px;
+  image-rendering: pixelated;
+  background-image: repeating-linear-gradient(
+    90deg,
+    #58b832 0px,
+    #58b832 16px,
+    #3b8526 16px,
+    #3b8526 32px,
+    #69c940 32px,
+    #69c940 48px,
+    #499c2c 48px,
+    #499c2c 64px
+  );
+  border-top: 3px solid #82e354;
+  border-bottom: 3px solid #264d16;
+}
+
+.mc-dirt-strip {
+  height: 14px;
+  image-rendering: pixelated;
+  background-image: repeating-linear-gradient(
+    90deg,
+    #79553a 0px,
+    #79553a 16px,
+    #61422b 16px,
+    #61422b 32px,
+    #8c6446 32px,
+    #8c6446 48px,
+    #6e4c32 48px,
+    #6e4c32 64px
+  );
+  border-bottom: 4px solid #181a1f;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.25);
+}
+
+/* Razor-Sharp MCPE Parchment Panel (0px pixel corners + inner bevel) */
+.mc-panel {
+  background-color: #f4f1ea;
+  border: 3px solid #14161a;
+  box-shadow:
+    inset 3px 3px 0 #ffffff,
+    inset -3px -3px 0 #cfc5b2,
+    6px 6px 0 rgba(20, 22, 26, 0.35);
+}
+
+.mc-panel-subtle {
+  background-color: #faf8f3;
+  border: 2px solid #2b2d34;
+  box-shadow:
+    inset 2px 2px 0 #ffffff,
+    inset -2px -2px 0 #dfd7c6;
+}
+
+/* MCPE Card Interactive Hover Lift & Block Snap */
+.mc-card-interactive {
+  transition: transform 0.14s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.14s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.mc-card-interactive:hover {
+  transform: translate(-2px, -3px);
+  box-shadow:
+    inset 3px 3px 0 #ffffff,
+    inset -3px -3px 0 #cfc5b2,
+    9px 9px 0 rgba(20, 22, 26, 0.44);
+}
+
+/* MCPE 3D Beveled Pixel Buttons with Glint Sweep */
+.mc-btn-emerald {
+  position: relative;
+  overflow: hidden;
+  background-color: #3b8526;
+  color: #ffffff;
+  border: 3px solid #14161a;
+  box-shadow:
+    inset 3px 3px 0 #6cd44a,
+    inset -3px -4px 0 #245715,
+    0 4px 0 #14161a;
+  text-shadow: 1px 1px 0 #1b4210;
+  transition: transform 0.1s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.1s, background-color 0.12s;
+}
+
+.mc-btn-emerald::after,
+.mc-btn-gold::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, transparent 30%, rgba(255, 255, 255, 0.28) 50%, transparent 70%);
+  transform: translateX(-120%);
+  transition: transform 0.35s ease;
+  pointer-events: none;
+}
+
+.mc-btn-emerald:hover:not(:disabled)::after,
+.mc-btn-gold:hover:not(:disabled)::after {
+  transform: translateX(120%);
+}
+
+.mc-btn-emerald:hover:not(:disabled) {
+  background-color: #469c2e;
+  transform: translateY(-2px);
+  box-shadow:
+    inset 3px 3px 0 #7ae359,
+    inset -3px -4px 0 #245715,
+    0 6px 0 #14161a;
+}
+
+.mc-btn-emerald:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow:
+    inset 2px 2px 0 #6cd44a,
+    inset -2px -1px 0 #245715,
+    0 1px 0 #14161a;
+}
+
+.mc-btn-emerald:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.mc-btn-gold {
+  position: relative;
+  overflow: hidden;
+  background-color: #ffd84d;
+  color: #14161a;
+  border: 3px solid #14161a;
+  box-shadow:
+    inset 3px 3px 0 #fff3ad,
+    inset -3px -4px 0 #c99400,
+    0 4px 0 #14161a;
+  transition: transform 0.1s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.1s, background-color 0.12s;
+}
+
+.mc-btn-gold:hover:not(:disabled) {
+  background-color: #ffe270;
+  transform: translateY(-2px);
+  box-shadow:
+    inset 3px 3px 0 #fff7c7,
+    inset -3px -4px 0 #c99400,
+    0 6px 0 #14161a;
+}
+
+.mc-btn-gold:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow:
+    inset 2px 2px 0 #fff3ad,
+    inset -2px -1px 0 #c99400,
+    0 1px 0 #14161a;
+}
+
+.mc-btn-stone {
+  background-color: #ded8cc;
+  color: #14161a;
+  border: 3px solid #14161a;
+  box-shadow:
+    inset 3px 3px 0 #f7f4ee,
+    inset -3px -4px 0 #a8a090,
+    0 4px 0 #14161a;
+  transition: transform 0.1s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.1s, background-color 0.12s;
+}
+
+.mc-btn-stone:hover:not(:disabled) {
+  background-color: #eae4d8;
+  transform: translateY(-2px);
+  box-shadow:
+    inset 3px 3px 0 #ffffff,
+    inset -3px -4px 0 #a8a090,
+    0 6px 0 #14161a;
+}
+
+.mc-btn-stone:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow:
+    inset 2px 2px 0 #f7f4ee,
+    inset -2px -1px 0 #a8a090,
+    0 1px 0 #14161a;
+}
+
+.mc-btn-dark {
+  background-color: #272b36;
+  color: #f4f1ea;
+  border: 3px solid #0b0c0f;
+  box-shadow:
+    inset 3px 3px 0 #464e61,
+    inset -3px -4px 0 #14161b,
+    0 4px 0 #090a0c;
+  transition: transform 0.1s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.1s, background-color 0.12s;
+}
+
+.mc-btn-dark:hover:not(:disabled) {
+  background-color: #313746;
+  transform: translateY(-2px);
+}
+
+.mc-btn-dark:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow:
+    inset 2px 2px 0 #464e61,
+    inset -2px -1px 0 #14161b,
+    0 1px 0 #090a0c;
+}
+
+/* MCPE Pixel Hotbar Slot */
+.mc-slot {
+  background-color: #262932;
+  border: 2px solid #0e1014;
+  box-shadow:
+    inset 2px 2px 0 #15171c,
+    inset -2px -2px 0 #454c5c;
+}
+
+/* Subtle XP Float Animation for Pixel Trophy/Icons */
+@keyframes mcFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+.mc-float {
+  animation: mcFloat 2.8s ease-in-out infinite;
+}
+
+/* Official Google Sign-in Button Styling */
+.gsi-material-button {
+  user-select: none;
+  background-color: #ffffff;
+  border: 3px solid #14161a;
+  color: #1f1f1f;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  height: 44px;
+  padding: 0 16px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  box-shadow: 0 4px 0 #14161a;
+  transition: background-color 0.15s, transform 0.1s;
+}
+.gsi-material-button:hover {
+  background-color: #f8fafc;
+  transform: translateY(-1px);
+}
+.gsi-material-button:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #14161a;
+}
+.gsi-material-button-content-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.gsi-material-button-icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

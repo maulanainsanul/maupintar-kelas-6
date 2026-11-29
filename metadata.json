@@ -1,0 +1,8 @@
+{
+  "name": "SAS Pintar - MauPintar Bimbingan Belajar",
+  "description": "Aplikasi persiapan ujian SAS Ganjil Kelas 6 SD (Kurikulum Merdeka) dengan bank soal 10 mata pelajaran, materi inti, audio dubbing, pengawas kejujuran, kartu nilai PNG, dan sinkronisasi Google Drive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
