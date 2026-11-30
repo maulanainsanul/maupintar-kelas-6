@@ -8,6 +8,7 @@ import {
   Layers,
   Lightbulb,
   Play,
+  Printer,
   ScrollText,
   Sparkles,
 } from 'lucide-react';
@@ -21,6 +22,7 @@ interface MateriIntiViewProps {
   onBack: () => void;
   onSwitchSubject: (subject: SubjectInfo) => void;
   onStartExam: (subject: SubjectInfo) => void;
+  onPrintAllMateri: () => void;
 }
 
 const BabCard: React.FC<{
@@ -138,6 +140,7 @@ export const MateriIntiView: React.FC<MateriIntiViewProps> = ({
   onBack,
   onSwitchSubject,
   onStartExam,
+  onPrintAllMateri,
 }) => {
   const { materi } = subject;
   const modulBab = materi.modulBab || [];
@@ -169,17 +172,28 @@ export const MateriIntiView: React.FC<MateriIntiViewProps> = ({
           <span>Kembali ke Daftar Mapel</span>
         </button>
 
-        <button
-          type="button"
-          onClick={() => {
-            playBlockClick();
-            onStartExam(subject);
-          }}
-          className="mc-btn-emerald px-5 py-2.5 text-xs sm:text-sm font-bold inline-flex items-center gap-2 whitespace-nowrap cursor-pointer"
-        >
-          <Play className="w-4 h-4" />
-          <span>Siap, Mulai Ujian {subject.shortName}</span>
-        </button>
+        <div className="flex flex-wrap items-center gap-2.5">
+          <button
+            type="button"
+            onClick={onPrintAllMateri}
+            className="mc-btn-gold px-4 py-2.5 text-xs sm:text-sm font-bold inline-flex items-center gap-2 whitespace-nowrap cursor-pointer"
+          >
+            <Printer className="w-4 h-4" />
+            <span>Print Out Semua Materi (.PDF)</span>
+          </button>
+
+          <button
+            type="button"
+            onClick={() => {
+              playBlockClick();
+              onStartExam(subject);
+            }}
+            className="mc-btn-emerald px-5 py-2.5 text-xs sm:text-sm font-bold inline-flex items-center gap-2 whitespace-nowrap cursor-pointer"
+          >
+            <Play className="w-4 h-4" />
+            <span>Siap, Mulai Ujian {subject.shortName}</span>
+          </button>
+        </div>
       </div>
 
       {/* Subject Switcher Strip */}

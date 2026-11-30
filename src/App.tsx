@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { BookOpen, GraduationCap, Home, ShieldCheck } from 'lucide-react';
+import { BookOpen, GraduationCap, Home, Printer, ShieldCheck } from 'lucide-react';
 import type {
   AnswerReviewItem,
   ExamMode,
@@ -15,12 +15,18 @@ import { HonestyModal } from './components/HonestyModal';
 import { ExamView } from './components/ExamView';
 import { ResultView } from './components/ResultView';
 import { TeacherPanelView } from './components/TeacherPanelView';
+import { PrintMateriModal } from './components/PrintMateriModal';
 import {
   computeCertificateSealCode,
   generateScoreCertificatePng,
   preloadCertificateLogo,
   triggerDownloadPng,
 } from './utils/certificatePng';
+import {
+  generateAllMateriPdf,
+  triggerDownloadMateriPdf,
+  type GeneratedMateriPdf,
+} from './utils/printMateriPdf';
 import { playBlockClick, stopSpeech } from './utils/sound';
 
 type AppPage = 'home' | 'materi' | 'exam' | 'result' | 'teacher';
@@ -68,6 +74,12 @@ export default function App() {
     fullscreen: true,
   });
   const [latestResult, setLatestResult] = useState<LocalExamResult | null>(null);
+
+  const [printModalOpen, setPrintModalOpen] = useState(false);
+  const [isGeneratingPdf, setIsGeneratingPdf] = useState(false);
+  const [pdfProgress, setPdfProgress] = useState({ current: 0, total: SUBJECTS.length, name: '' });
+  const [generatedPdf, setGeneratedPdf] = useState<GeneratedMateriPdf | null>(null);
+  const [pdfError, setPdfError] = useState('');
 
   // Preload MauPintar logo for instant zero-latency PNG stamping on finish
   useEffect(() => {
@@ -157,6 +169,38 @@ export default function App() {
     setModalSubject(null);
     setPage('exam');
     window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const handlePrintAllMateri = async () => {
+    if (page === 'exam' || isGeneratingPdf) return;
+    playBlockClick();
+    stopSpeech();
+    setPrintModalOpen(true);
+    setPdfError('');
+
+    // Reuse cached PDF if already generated this session and re-trigger download immediately
+    if (generatedPdf) {
+      triggerDownloadMateriPdf(generatedPdf.blob, generatedPdf.filename);
+      return;
+    }
+
+    setIsGeneratingPdf(true);
+    setPdfProgress({ current: 0, total: SUBJECTS.length, name: SUBJECTS[0].name });
+    try {
+      const result = await generateAllMateriPdf((current, total, subjectName) => {
+        setPdfProgress({ current, total, name: subjectName });
+      });
+      setGeneratedPdf(result);
+      triggerDownloadMateriPdf(result.blob, result.filename);
+    } catch (err) {
+      setPdfError(
+        err instanceof Error
+          ? err.message
+          : 'Gagal menyusun file PDF materi. Silakan coba lagi.'
+      );
+    } finally {
+      setIsGeneratingPdf(false);
+    }
   };
 
   const handleFinishExam = async (payload: {
@@ -376,10 +420,18 @@ export default function App() {
                 <BookOpen className="w-4 h-4" />
                 <span>Materi Inti</span>
               </button>
+              <button
+                type="button"
+                onClick={handlePrintAllMateri}
+                className="hover:text-[#ffd84d] transition-colors whitespace-nowrap shrink-0 cursor-pointer flex items-center gap-1.5 text-[#ffd84d]"
+              >
+                <Printer className="w-4 h-4" />
+                <span>Print Out Materi</span>
+              </button>
             </nav>
           )}
 
-          {/* Zone 3: 1 Primary Action */}
+          {/* Zone 3: Primary Actions */}
           <div className="flex items-center gap-2 shrink-0">
             {page === 'exam' ? (
               <span className="font-mono-tabular text-xs font-bold text-[#ffd84d] whitespace-nowrap">
@@ -398,18 +450,29 @@ export default function App() {
                 <span>Mode Siswa</span>
               </button>
             ) : (
-              <button
-                type="button"
-                onClick={() => {
-                  playBlockClick();
-                  stopSpeech();
-                  setPage('teacher');
-                }}
-                className="mc-btn-dark px-3.5 py-1.5 text-xs font-bold whitespace-nowrap cursor-pointer inline-flex items-center gap-1.5"
-              >
-                <ShieldCheck className="w-4 h-4 text-[#ffd84d]" />
-                <span>Panel Guru</span>
-              </button>
+              <>
+                <button
+                  type="button"
+                  onClick={handlePrintAllMateri}
+                  className="md:hidden mc-btn-gold px-2.5 py-1.5 text-xs font-bold whitespace-nowrap cursor-pointer inline-flex items-center gap-1"
+                  title="Print Out Materi Seluruh Mapel (.PDF)"
+                >
+                  <Printer className="w-4 h-4" />
+                  <span>Print</span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => {
+                    playBlockClick();
+                    stopSpeech();
+                    setPage('teacher');
+                  }}
+                  className="mc-btn-dark px-3.5 py-1.5 text-xs font-bold whitespace-nowrap cursor-pointer inline-flex items-center gap-1.5"
+                >
+                  <ShieldCheck className="w-4 h-4 text-[#ffd84d]" />
+                  <span>Panel Guru</span>
+                </button>
+              </>
             )}
           </div>
         </div>
@@ -435,6 +498,7 @@ export default function App() {
             bestScoreBySubject={mergedBest}
             onSelectSubjectForExam={handleRequestStartExam}
             onOpenMateri={handleOpenMateri}
+            onPrintAllMateri={handlePrintAllMateri}
           />
         )}
 
@@ -444,6 +508,7 @@ export default function App() {
             onBack={() => setPage('home')}
             onSwitchSubject={(subj) => setActiveSubject(subj)}
             onStartExam={handleRequestStartExam}
+            onPrintAllMateri={handlePrintAllMateri}
           />
         )}
 
@@ -487,6 +552,22 @@ export default function App() {
           onStartExam={handleBeginExamSession}
         />
       )}
+
+      {/* Print Out Materi Modal */}
+      <PrintMateriModal
+        isOpen={printModalOpen}
+        isGenerating={isGeneratingPdf}
+        progressCurrent={pdfProgress.current}
+        progressTotal={pdfProgress.total}
+        progressSubjectName={pdfProgress.name}
+        generatedPdf={generatedPdf}
+        errorMessage={pdfError}
+        onClose={() => setPrintModalOpen(false)}
+        onRetry={() => {
+          setGeneratedPdf(null);
+          void handlePrintAllMateri();
+        }}
+      />
 
       {/* Clean Grounded Footer */}
       <footer className="bg-[#181a1f] text-slate-300 border-t-4 border-[#0e1014] py-4 px-4 mt-8">

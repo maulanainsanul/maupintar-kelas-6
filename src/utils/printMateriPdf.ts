@@ -1,0 +1,1159 @@
+import { jsPDF } from 'jspdf';
+import { SUBJECTS } from '../data/subjects';
+import type { ModulBab, SubjectInfo } from '../types';
+import { preloadCertificateLogo } from './certificatePng';
+
+const A4_WIDTH_PX = 1240; // ~150 DPI A4 width
+const A4_HEIGHT_PX = 1754; // ~150 DPI A4 height
+const MARGIN_X = 48;
+const CONTENT_W = A4_WIDTH_PX - MARGIN_X * 2; // 1144 px
+const FOOTER_H = 44;
+
+const ARABIC_RUN_RE =
+  /([\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]+(?:\s+[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]+)*)/g;
+
+export const PRINT_MATERI_FILENAME = 'Modul_Print_Out_Lengkap_SAS_Kelas6_MauPintar.pdf';
+
+export interface SubjectPageSummary {
+  subjectId: string;
+  subjectCode: string;
+  subjectName: string;
+  pages: number;
+}
+
+export interface GeneratedMateriPdf {
+  blob: Blob;
+  filename: string;
+  totalPages: number;
+  subjectSummaries: SubjectPageSummary[];
+}
+
+export function cleanPrintText(raw: string): string {
+  if (!raw) return '';
+  return raw
+    .replace(/\$([^$]+)\$/g, (_, inner: string) =>
+      inner
+        .replace(/\\div/g, '÷')
+        .replace(/\\times/g, '×')
+        .replace(/\\implies/g, '⇒')
+        .replace(/\\le/g, '≤')
+        .replace(/\\ge/g, '≥')
+        .replace(/\\approx/g, '≈')
+        .replace(/\\text\{([^}]*)\}/g, '$1')
+        .replace(/\\\s+/g, ' ')
+        .replace(/O_2/g, 'O₂')
+        .replace(/CO_2/g, 'CO₂')
+        .replace(/H_2O/g, 'H₂O')
+        .replace(/N_2/g, 'N₂')
+        .trim()
+    )
+    .replace(/\\div/g, '÷')
+    .replace(/\\times/g, '×')
+    .replace(/\\implies/g, '⇒')
+    .replace(/O_2/g, 'O₂')
+    .replace(/CO_2/g, 'CO₂')
+    .replace(/H_2O/g, 'H₂O')
+    .replace(/N_2/g, 'N₂')
+    .replace(/->/g, '→')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+interface TextSegment {
+  text: string;
+  isArabic: boolean;
+}
+
+interface WrappedLine {
+  segments: TextSegment[];
+  width: number;
+}
+
+function splitMixedSegments(text: string): TextSegment[] {
+  const cleaned = cleanPrintText(text);
+  if (!cleaned) return [];
+  const rawParts = cleaned.split(ARABIC_RUN_RE);
+  const result: TextSegment[] = [];
+  for (const part of rawParts) {
+    if (!part) continue;
+    const isArabic = /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]/.test(
+      part
+    );
+    if (isArabic) {
+      result.push({ text: part.trim(), isArabic: true });
+    } else {
+      result.push({ text: part, isArabic: false });
+    }
+  }
+  return result;
+}
+
+function makeFont(fontPx: number, bold = false, isArabic = false, mono = false): string {
+  const weight = bold ? '700' : '500';
+  if (isArabic) {
+    return `600 ${Math.round(fontPx * 1.18)}px "Noto Naskh Arabic", "Times New Roman", serif`;
+  }
+  if (mono) {
+    return `${weight} ${fontPx}px "JetBrains Mono", monospace`;
+  }
+  return `${weight} ${fontPx}px "Plus Jakarta Sans", Arial, sans-serif`;
+}
+
+function tokenizeSegmentsForWrap(segments: TextSegment[]): TextSegment[] {
+  const tokens: TextSegment[] = [];
+  for (const seg of segments) {
+    if (seg.isArabic) {
+      tokens.push(seg);
+      continue;
+    }
+    const words = seg.text.split(/(\s+)/);
+    for (const w of words) {
+      if (w) tokens.push({ text: w, isArabic: false });
+    }
+  }
+  return tokens;
+}
+
+function measureAndWrapMixedText(
+  ctx: CanvasRenderingContext2D,
+  rawText: string,
+  maxWidth: number,
+  fontPx: number,
+  bold = false,
+  mono = false
+): WrappedLine[] {
+  const tokens = tokenizeSegmentsForWrap(splitMixedSegments(rawText));
+  if (tokens.length === 0) return [];
+
+  const lines: WrappedLine[] = [];
+  let currentSegments: TextSegment[] = [];
+  let currentWidth = 0;
+
+  const measureSeg = (seg: TextSegment): number => {
+    ctx.font = makeFont(fontPx, bold, seg.isArabic, mono);
+    const pad = seg.isArabic ? 6 : 0;
+    return ctx.measureText(seg.text).width + pad;
+  };
+
+  for (const token of tokens) {
+    const isSpaceOnly = !token.isArabic && /^\s+$/.test(token.text);
+    if (isSpaceOnly && currentSegments.length === 0) continue;
+
+    const tokenWidth = measureSeg(token);
+
+    if (currentSegments.length > 0 && currentWidth + tokenWidth > maxWidth) {
+      // Trim trailing whitespace segment before breaking line
+      while (
+        currentSegments.length > 0 &&
+        !currentSegments[currentSegments.length - 1].isArabic &&
+        /^\s+$/.test(currentSegments[currentSegments.length - 1].text)
+      ) {
+        const removed = currentSegments.pop()!;
+        currentWidth -= measureSeg(removed);
+      }
+      lines.push({ segments: currentSegments, width: Math.max(0, currentWidth) });
+      currentSegments = [];
+      currentWidth = 0;
+      if (isSpaceOnly) continue;
+    }
+
+    // Add spacing before standalone Arabic token if previous token was non-whitespace
+    if (token.isArabic && currentSegments.length > 0) {
+      const prev = currentSegments[currentSegments.length - 1];
+      if (prev.isArabic || !/\s$/.test(prev.text)) {
+        const sp: TextSegment = { text: ' ', isArabic: false };
+        const spW = measureSeg(sp);
+        currentSegments.push(sp);
+        currentWidth += spW;
+      }
+    }
+
+    currentSegments.push(token);
+    currentWidth += tokenWidth;
+  }
+
+  if (currentSegments.length > 0) {
+    while (
+      currentSegments.length > 0 &&
+      !currentSegments[currentSegments.length - 1].isArabic &&
+      /^\s+$/.test(currentSegments[currentSegments.length - 1].text)
+    ) {
+      const removed = currentSegments.pop()!;
+      currentWidth -= measureSeg(removed);
+    }
+    if (currentSegments.length > 0) {
+      lines.push({ segments: currentSegments, width: Math.max(0, currentWidth) });
+    }
+  }
+
+  return lines;
+}
+
+function drawWrappedLines(
+  ctx: CanvasRenderingContext2D,
+  lines: WrappedLine[],
+  startX: number,
+  startY: number,
+  lineHeight: number,
+  fontPx: number,
+  color: string,
+  bold = false,
+  mono = false,
+  arabicColor = '#064e3b'
+): void {
+  ctx.save();
+  ctx.textBaseline = 'top';
+  let y = startY;
+
+  for (const line of lines) {
+    let x = startX;
+    for (const seg of line.segments) {
+      ctx.font = makeFont(fontPx, bold, seg.isArabic, mono);
+      if (seg.isArabic) {
+        const m = ctx.measureText(seg.text).width;
+        ctx.fillStyle = arabicColor;
+        ctx.direction = 'rtl';
+        ctx.textAlign = 'right';
+        ctx.fillText(seg.text, x + m + 3, y - fontPx * 0.14);
+        ctx.direction = 'ltr';
+        ctx.textAlign = 'left';
+        x += m + 6;
+      } else {
+        ctx.fillStyle = color;
+        ctx.direction = 'ltr';
+        ctx.textAlign = 'left';
+        ctx.fillText(seg.text, x, y);
+        x += ctx.measureText(seg.text).width;
+      }
+    }
+    y += lineHeight;
+  }
+  ctx.restore();
+}
+
+// Atomic flow blocks so chapters can split gracefully at item boundaries across Page 1 -> Page 2
+type FlowBlock =
+  | { kind: 'overview'; text: string }
+  | { kind: 'bab_header'; babIndex: number; totalBabs: number; bab: ModulBab }
+  | { kind: 'bab_detail'; numLabel: string; text: string }
+  | { kind: 'bab_examples'; examples: Array<{ judul: string; isi: string }> }
+  | { kind: 'bab_rules'; babIndex: number; rules: string[] }
+  | { kind: 'poin_kunci'; points: string[] }
+  | { kind: 'rumus_pola'; rumus: string[]; pola: string[] }
+  | { kind: 'sumber_resmi'; sources: Array<{ title: string; publisher: string; url: string }> };
+
+function buildSubjectFlowBlocks(subject: SubjectInfo): FlowBlock[] {
+  const blocks: FlowBlock[] = [];
+  const { materi } = subject;
+
+  blocks.push({ kind: 'overview', text: materi.ringkasan });
+
+  const babs = materi.modulBab || [];
+  babs.forEach((bab, idx) => {
+    blocks.push({
+      kind: 'bab_header',
+      babIndex: idx,
+      totalBabs: babs.length,
+      bab,
+    });
+    bab.materiDetail.forEach((detail, dIdx) => {
+      blocks.push({
+        kind: 'bab_detail',
+        numLabel: String(dIdx + 1).padStart(2, '0'),
+        text: detail,
+      });
+    });
+    if (bab.contohNyata && bab.contohNyata.length > 0) {
+      blocks.push({
+        kind: 'bab_examples',
+        examples: bab.contohNyata,
+      });
+    }
+    if (bab.rumusAtauAturan && bab.rumusAtauAturan.length > 0) {
+      blocks.push({
+        kind: 'bab_rules',
+        babIndex: idx,
+        rules: bab.rumusAtauAturan,
+      });
+    }
+  });
+
+  if (materi.poinKunci.length > 0) {
+    blocks.push({ kind: 'poin_kunci', points: materi.poinKunci });
+  }
+
+  if (materi.rumusAturan.length > 0 || materi.polaPikir.length > 0) {
+    blocks.push({
+      kind: 'rumus_pola',
+      rumus: materi.rumusAturan,
+      pola: materi.polaPikir,
+    });
+  }
+
+  if (materi.sumberResmi.length > 0) {
+    blocks.push({ kind: 'sumber_resmi', sources: materi.sumberResmi });
+  }
+
+  return blocks;
+}
+
+interface RenderMetrics {
+  bodyPx: number;
+  lineH: number;
+  smallPx: number;
+  smallLineH: number;
+  titlePx: number;
+  pad: number;
+  gap: number;
+}
+
+function getMetrics(scale: number): RenderMetrics {
+  const bodyPx = Math.max(10.5, 16.5 * scale);
+  const smallPx = Math.max(9.5, 14.2 * scale);
+  return {
+    bodyPx,
+    lineH: Math.round(bodyPx * 1.34 * 10) / 10,
+    smallPx,
+    smallLineH: Math.round(smallPx * 1.32 * 10) / 10,
+    titlePx: Math.max(12, 18.5 * scale),
+    pad: Math.max(6, Math.round(11 * scale)),
+    gap: Math.max(5, Math.round(10 * scale)),
+  };
+}
+
+function measureOrDrawBlock(
+  ctx: CanvasRenderingContext2D,
+  block: FlowBlock,
+  x: number,
+  y: number,
+  w: number,
+  m: RenderMetrics,
+  subject: SubjectInfo,
+  draw: boolean
+): number {
+  const radiusPad = m.pad;
+
+  if (block.kind === 'overview') {
+    const headerH = Math.round(m.smallPx + 6);
+    const lines = measureAndWrapMixedText(ctx, block.text, w - radiusPad * 2, m.bodyPx, false);
+    const boxH = radiusPad * 2 + headerH + lines.length * m.lineH;
+
+    if (draw) {
+      ctx.fillStyle = '#faf8f3';
+      ctx.fillRect(x, y, w, boxH);
+      ctx.fillStyle = subject.blockColor;
+      ctx.fillRect(x, y, 6, boxH);
+      ctx.strokeStyle = '#2b2d34';
+      ctx.lineWidth = 2;
+      ctx.strokeRect(x, y, w, boxH);
+
+      ctx.fillStyle = subject.accentHex;
+      ctx.font = makeFont(m.smallPx * 0.92, true);
+      ctx.textBaseline = 'top';
+      ctx.fillText('GAMBARAN UMUM MODUL SEMESTER GANJIL', x + radiusPad + 4, y + radiusPad - 2);
+
+      drawWrappedLines(
+        ctx,
+        lines,
+        x + radiusPad + 4,
+        y + radiusPad + headerH,
+        m.lineH,
+        m.bodyPx,
+        '#1e2024',
+        false
+      );
+    }
+    return boxH;
+  }
+
+  if (block.kind === 'bab_header') {
+    const titleLines = measureAndWrapMixedText(
+      ctx,
+      block.bab.babTitle,
+      w - radiusPad * 2 - 110,
+      m.titlePx,
+      true
+    );
+    const subLines = measureAndWrapMixedText(
+      ctx,
+      block.bab.subtitle,
+      w - radiusPad * 2,
+      m.smallPx,
+      true
+    );
+    const ringkasLines = measureAndWrapMixedText(
+      ctx,
+      `Inti Bab: ${block.bab.ringkasanBab}`,
+      w - radiusPad * 2,
+      m.smallPx,
+      false
+    );
+
+    const bandH =
+      radiusPad * 1.4 +
+      titleLines.length * (m.titlePx * 1.25) +
+      subLines.length * (m.smallPx * 1.25);
+    const subBoxH = radiusPad * 1.3 + ringkasLines.length * m.smallLineH;
+    const totalH = bandH + subBoxH;
+
+    if (draw) {
+      // Colored chapter banner
+      ctx.fillStyle = subject.blockColor;
+      ctx.fillRect(x, y, w, bandH);
+      ctx.strokeStyle = '#181a1f';
+      ctx.lineWidth = 2.5;
+      ctx.strokeRect(x, y, w, bandH);
+
+      // Badge BAB X/Y top-right
+      const badgeW = 94;
+      const badgeH = Math.round(m.smallPx + 8);
+      ctx.fillStyle = '#181a1f';
+      ctx.fillRect(x + w - badgeW - radiusPad, y + radiusPad * 0.65, badgeW, badgeH);
+      ctx.strokeStyle = '#ffd84d';
+      ctx.lineWidth = 1.5;
+      ctx.strokeRect(x + w - badgeW - radiusPad, y + radiusPad * 0.65, badgeW, badgeH);
+
+      ctx.fillStyle = '#ffd84d';
+      ctx.font = makeFont(m.smallPx * 0.88, true, false, true);
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText(
+        `BAB ${block.babIndex + 1}/${block.totalBabs}`,
+        x + w - badgeW / 2 - radiusPad,
+        y + radiusPad * 0.65 + badgeH / 2
+      );
+      ctx.textAlign = 'left';
+
+      drawWrappedLines(
+        ctx,
+        titleLines,
+        x + radiusPad,
+        y + radiusPad * 0.65,
+        m.titlePx * 1.25,
+        m.titlePx,
+        '#ffffff',
+        true,
+        false,
+        '#ffd84d'
+      );
+
+      drawWrappedLines(
+        ctx,
+        subLines,
+        x + radiusPad,
+        y + radiusPad * 0.65 + titleLines.length * (m.titlePx * 1.25) + 2,
+        m.smallPx * 1.25,
+        m.smallPx,
+        '#fef08a',
+        true,
+        false,
+        '#fef08a'
+      );
+
+      // Ringkasan strip directly below band
+      ctx.fillStyle = '#f4f1ea';
+      ctx.fillRect(x, y + bandH, w, subBoxH);
+      ctx.strokeStyle = '#2b2d34';
+      ctx.lineWidth = 1.5;
+      ctx.strokeRect(x, y + bandH, w, subBoxH);
+
+      drawWrappedLines(
+        ctx,
+        ringkasLines,
+        x + radiusPad,
+        y + bandH + radiusPad * 0.65,
+        m.smallLineH,
+        m.smallPx,
+        '#181a1f',
+        false
+      );
+    }
+
+    return totalH;
+  }
+
+  if (block.kind === 'bab_detail') {
+    const badgeW = Math.max(26, Math.round(m.smallPx * 2.1));
+    const textW = w - radiusPad * 2 - badgeW - 10;
+    const lines = measureAndWrapMixedText(ctx, block.text, textW, m.bodyPx, false);
+    const minBadgeH = Math.round(m.smallPx + 8);
+    const contentH = Math.max(minBadgeH, lines.length * m.lineH);
+    const boxH = contentH + radiusPad * 1.1;
+
+    if (draw) {
+      ctx.fillStyle = '#ffffff';
+      ctx.fillRect(x, y, w, boxH);
+      ctx.strokeStyle = '#d1c8b7';
+      ctx.lineWidth = 1.5;
+      ctx.strokeRect(x, y, w, boxH);
+
+      // Left number chip
+      const chipY = y + radiusPad * 0.55;
+      ctx.fillStyle = '#181a1f';
+      ctx.fillRect(x + radiusPad * 0.8, chipY, badgeW, minBadgeH);
+      ctx.fillStyle = '#ffd84d';
+      ctx.font = makeFont(m.smallPx * 0.86, true, false, true);
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText(block.numLabel, x + radiusPad * 0.8 + badgeW / 2, chipY + minBadgeH / 2);
+      ctx.textAlign = 'left';
+
+      drawWrappedLines(
+        ctx,
+        lines,
+        x + radiusPad * 0.8 + badgeW + 10,
+        y + radiusPad * 0.52,
+        m.lineH,
+        m.bodyPx,
+        '#181a1f',
+        false
+      );
+    }
+    return boxH;
+  }
+
+  if (block.kind === 'bab_examples') {
+    const cols = block.examples.length > 1 ? 2 : 1;
+    const colGap = 10;
+    const colW = cols === 2 ? (w - colGap) / 2 : w;
+
+    const measuredCards = block.examples.map((ex) => {
+      const titleLines = measureAndWrapMixedText(ctx, ex.judul, colW - radiusPad * 1.6, m.smallPx, true);
+      const bodyLines = measureAndWrapMixedText(ctx, ex.isi, colW - radiusPad * 1.6, m.smallPx, false);
+      const h =
+        radiusPad * 1.2 +
+        titleLines.length * m.smallLineH +
+        4 +
+        bodyLines.length * m.smallLineH;
+      return { ex, titleLines, bodyLines, h };
+    });
+
+    let totalH = 0;
+    const rowCount = Math.ceil(measuredCards.length / cols);
+    for (let r = 0; r < rowCount; r += 1) {
+      const left = measuredCards[r * cols];
+      const right = cols === 2 ? measuredCards[r * cols + 1] : undefined;
+      const rowH = Math.max(left.h, right ? right.h : 0);
+      if (draw) {
+        const pair = right ? [left, right] : [left];
+        pair.forEach((card, cIdx) => {
+          const cx = x + cIdx * (colW + colGap);
+          const cy = y + totalH;
+          ctx.fillStyle = '#fefce8';
+          ctx.fillRect(cx, cy, colW, rowH);
+          ctx.strokeStyle = '#ca8a04';
+          ctx.lineWidth = 1.5;
+          ctx.strokeRect(cx, cy, colW, rowH);
+
+          drawWrappedLines(
+            ctx,
+            card.titleLines,
+            cx + radiusPad * 0.8,
+            cy + radiusPad * 0.55,
+            m.smallLineH,
+            m.smallPx,
+            '#854d0e',
+            true
+          );
+          drawWrappedLines(
+            ctx,
+            card.bodyLines,
+            cx + radiusPad * 0.8,
+            cy + radiusPad * 0.55 + card.titleLines.length * m.smallLineH + 3,
+            m.smallLineH,
+            m.smallPx,
+            '#1e2024',
+            false
+          );
+        });
+      }
+      totalH += rowH + (r < rowCount - 1 ? 8 : 0);
+    }
+    return totalH;
+  }
+
+  if (block.kind === 'bab_rules') {
+    const headerH = Math.round(m.smallPx * 1.3);
+    const wrappedRules = block.rules.map((r) =>
+      measureAndWrapMixedText(ctx, `▸ ${r}`, w - radiusPad * 2, m.smallPx, true)
+    );
+    const rulesLinesH = wrappedRules.reduce((acc, ls) => acc + ls.length * m.smallLineH + 2, 0);
+    const boxH = radiusPad * 1.2 + headerH + rulesLinesH;
+
+    if (draw) {
+      ctx.fillStyle = '#fffbeb';
+      ctx.fillRect(x, y, w, boxH);
+      ctx.strokeStyle = '#b45309';
+      ctx.lineWidth = 1.8;
+      ctx.strokeRect(x, y, w, boxH);
+
+      ctx.fillStyle = '#92400e';
+      ctx.font = makeFont(m.smallPx * 0.9, true);
+      ctx.textBaseline = 'top';
+      ctx.fillText(`RUMUS & CATATAN KUNCI BAB ${block.babIndex + 1}`, x + radiusPad, y + radiusPad * 0.5);
+
+      let ry = y + radiusPad * 0.5 + headerH;
+      for (const ls of wrappedRules) {
+        drawWrappedLines(ctx, ls, x + radiusPad, ry, m.smallLineH, m.smallPx, '#451a03', true);
+        ry += ls.length * m.smallLineH + 2;
+      }
+    }
+    return boxH;
+  }
+
+  if (block.kind === 'poin_kunci') {
+    const titleH = Math.round(m.smallPx * 1.45);
+    const colGap = 10;
+    const colW = (w - colGap) / 2;
+    const badgeW = Math.max(22, Math.round(m.smallPx * 1.8));
+    const textW = colW - radiusPad * 1.5 - badgeW - 8;
+
+    const items = block.points.map((pt, idx) => {
+      const lines = measureAndWrapMixedText(ctx, pt, textW, m.smallPx, false);
+      const h = Math.max(m.smallLineH + 4, lines.length * m.smallLineH) + radiusPad * 0.95;
+      return { num: String(idx + 1).padStart(2, '0'), lines, h };
+    });
+
+    let rowsH = 0;
+    const rowCount = Math.ceil(items.length / 2);
+    const rowHeights: number[] = [];
+    for (let r = 0; r < rowCount; r += 1) {
+      const a = items[r * 2];
+      const b = items[r * 2 + 1];
+      const rh = Math.max(a.h, b ? b.h : 0);
+      rowHeights.push(rh);
+      rowsH += rh + (r < rowCount - 1 ? 6 : 0);
+    }
+
+    const totalH = titleH + 6 + rowsH;
+
+    if (draw) {
+      ctx.fillStyle = '#3b8526';
+      ctx.fillRect(x, y, w, titleH);
+      ctx.fillStyle = '#ffffff';
+      ctx.font = makeFont(m.smallPx * 0.96, true);
+      ctx.textBaseline = 'middle';
+      ctx.fillText('RANGKUMAN KILAT: POIN WAJIB HAFAL SEBELUM SAS', x + 10, y + titleH / 2);
+
+      let cy = y + titleH + 6;
+      for (let r = 0; r < rowCount; r += 1) {
+        const rh = rowHeights[r];
+        const pair = [items[r * 2], items[r * 2 + 1]].filter(Boolean);
+        pair.forEach((it, cIdx) => {
+          const cx = x + cIdx * (colW + colGap);
+          ctx.fillStyle = '#ffffff';
+          ctx.fillRect(cx, cy, colW, rh);
+          ctx.strokeStyle = '#86efac';
+          ctx.lineWidth = 1.5;
+          ctx.strokeRect(cx, cy, colW, rh);
+
+          ctx.fillStyle = '#166534';
+          ctx.fillRect(cx + 6, cy + 6, badgeW, Math.round(m.smallPx + 6));
+          ctx.fillStyle = '#ffffff';
+          ctx.font = makeFont(m.smallPx * 0.82, true, false, true);
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText(it.num, cx + 6 + badgeW / 2, cy + 6 + (m.smallPx + 6) / 2);
+          ctx.textAlign = 'left';
+
+          drawWrappedLines(
+            ctx,
+            it.lines,
+            cx + 6 + badgeW + 8,
+            cy + radiusPad * 0.45,
+            m.smallLineH,
+            m.smallPx,
+            '#181a1f',
+            false
+          );
+        });
+        cy += rh + 6;
+      }
+    }
+
+    return totalH;
+  }
+
+  if (block.kind === 'rumus_pola') {
+    const colGap = 12;
+    const colW = (w - colGap) / 2;
+    const headerH = Math.round(m.smallPx * 1.4);
+
+    const rumusWrapped = block.rumus.map((r) =>
+      measureAndWrapMixedText(ctx, `• ${r}`, colW - radiusPad * 1.6, m.smallPx, false)
+    );
+    const polaWrapped = block.pola.map((p) =>
+      measureAndWrapMixedText(ctx, `✓ ${p}`, colW - radiusPad * 1.6, m.smallPx, false)
+    );
+
+    const hLeft =
+      radiusPad * 1.2 +
+      headerH +
+      rumusWrapped.reduce((s, ls) => s + ls.length * m.smallLineH + 3, 0);
+    const hRight =
+      radiusPad * 1.2 +
+      headerH +
+      polaWrapped.reduce((s, ls) => s + ls.length * m.smallLineH + 3, 0);
+    const boxH = Math.max(hLeft, hRight);
+
+    if (draw) {
+      // Left: Rumus & Aturan Inti
+      ctx.fillStyle = '#fffbeb';
+      ctx.fillRect(x, y, colW, boxH);
+      ctx.strokeStyle = '#b45309';
+      ctx.lineWidth = 1.8;
+      ctx.strokeRect(x, y, colW, boxH);
+      ctx.fillStyle = '#78350f';
+      ctx.font = makeFont(m.smallPx * 0.94, true);
+      ctx.textBaseline = 'top';
+      ctx.fillText('RUMUS & ATURAN INTI', x + radiusPad * 0.8, y + radiusPad * 0.55);
+
+      let ly = y + radiusPad * 0.55 + headerH;
+      for (const ls of rumusWrapped) {
+        drawWrappedLines(ctx, ls, x + radiusPad * 0.8, ly, m.smallLineH, m.smallPx, '#451a03', false);
+        ly += ls.length * m.smallLineH + 3;
+      }
+
+      // Right: Pola Pikir & Trik SAS
+      const rx = x + colW + colGap;
+      ctx.fillStyle = '#f0fdf4';
+      ctx.fillRect(rx, y, colW, boxH);
+      ctx.strokeStyle = '#166534';
+      ctx.lineWidth = 1.8;
+      ctx.strokeRect(rx, y, colW, boxH);
+      ctx.fillStyle = '#14532d';
+      ctx.font = makeFont(m.smallPx * 0.94, true);
+      ctx.textBaseline = 'top';
+      ctx.fillText('POLA PIKIR & TRIK MENJAWAB SAS', rx + radiusPad * 0.8, y + radiusPad * 0.55);
+
+      let ry = y + radiusPad * 0.55 + headerH;
+      for (const ls of polaWrapped) {
+        drawWrappedLines(ctx, ls, rx + radiusPad * 0.8, ry, m.smallLineH, m.smallPx, '#14532d', false);
+        ry += ls.length * m.smallLineH + 3;
+      }
+    }
+
+    return boxH;
+  }
+
+  // block.kind === 'sumber_resmi'
+  const headerH = Math.round(m.smallPx * 1.35);
+  const rows = block.sources.map((src) => {
+    const lineText = `${src.title} (${src.publisher}) — ${src.url}`;
+    const ls = measureAndWrapMixedText(ctx, `• ${lineText}`, w - radiusPad * 1.8, m.smallPx * 0.9, false);
+    return ls;
+  });
+  const totalLinesH = rows.reduce((acc, ls) => acc + ls.length * (m.smallLineH * 0.92) + 2, 0);
+  const boxH = radiusPad * 1.1 + headerH + totalLinesH;
+
+  if (draw) {
+    ctx.fillStyle = '#f8fafc';
+    ctx.fillRect(x, y, w, boxH);
+    ctx.strokeStyle = '#334155';
+    ctx.lineWidth = 1.6;
+    ctx.strokeRect(x, y, w, boxH);
+
+    ctx.fillStyle = '#0f172a';
+    ctx.font = makeFont(m.smallPx * 0.88, true);
+    ctx.textBaseline = 'top';
+    ctx.fillText(
+      'SUMBER BUKU RESMI KEMENDIKBUD / KEMENAG & REFERENSI TERPERCAYA',
+      x + radiusPad * 0.9,
+      y + radiusPad * 0.5
+    );
+
+    let sy = y + radiusPad * 0.5 + headerH;
+    for (const ls of rows) {
+      drawWrappedLines(
+        ctx,
+        ls,
+        x + radiusPad * 0.9,
+        sy,
+        m.smallLineH * 0.92,
+        m.smallPx * 0.9,
+        '#334155',
+        false
+      );
+      sy += ls.length * (m.smallLineH * 0.92) + 2;
+    }
+  }
+  return boxH;
+}
+
+function drawPageHeader(
+  ctx: CanvasRenderingContext2D,
+  subject: SubjectInfo,
+  subjectIndex: number,
+  pageWithinSubject: number,
+  totalSubjectPages: number,
+  logo: HTMLImageElement | null
+): number {
+  if (pageWithinSubject === 1) {
+    const headerH = 104;
+    // Top crisp header bar
+    ctx.fillStyle = '#181a1f';
+    ctx.fillRect(0, 0, A4_WIDTH_PX, headerH);
+
+    // Subject color accent strip below header
+    ctx.fillStyle = subject.blockColor;
+    ctx.fillRect(0, headerH, A4_WIDTH_PX, 10);
+
+    // Logo badge on left
+    if (logo) {
+      ctx.fillStyle = '#ffffff';
+      ctx.fillRect(MARGIN_X, 16, 72, 72);
+      ctx.strokeStyle = '#ffd84d';
+      ctx.lineWidth = 3;
+      ctx.strokeRect(MARGIN_X, 16, 72, 72);
+      ctx.drawImage(logo, MARGIN_X + 4, 20, 64, 64);
+    }
+
+    const textStartX = MARGIN_X + (logo ? 90 : 0);
+    ctx.fillStyle = '#ffd84d';
+    ctx.font = makeFont(14, true);
+    ctx.textBaseline = 'top';
+    ctx.fillText(
+      `MAUPINTAR BIMBINGAN BELAJAR  ·  MODUL CETAK SAS GANJIL KELAS 6 SD (KURIKULUM MERDEKA)`,
+      textStartX,
+      18
+    );
+
+    ctx.fillStyle = '#ffffff';
+    ctx.font = makeFont(30, true);
+    ctx.fillText(
+      `${String(subjectIndex + 1).padStart(2, '0')}. ${subject.name.toUpperCase()}`,
+      textStartX,
+      44
+    );
+
+    // Right page pill badge
+    const badgeW = 190;
+    ctx.fillStyle = subject.blockColor;
+    ctx.fillRect(A4_WIDTH_PX - MARGIN_X - badgeW, 24, badgeW, 56);
+    ctx.strokeStyle = '#ffd84d';
+    ctx.lineWidth = 2.5;
+    ctx.strokeRect(A4_WIDTH_PX - MARGIN_X - badgeW, 24, badgeW, 56);
+
+    ctx.fillStyle = '#ffffff';
+    ctx.font = makeFont(14, true);
+    ctx.textAlign = 'center';
+    ctx.fillText('KODE ' + subject.code, A4_WIDTH_PX - MARGIN_X - badgeW / 2, 33);
+    ctx.fillStyle = '#ffd84d';
+    ctx.font = makeFont(16, true, false, true);
+    ctx.fillText(
+      `HALAMAN ${pageWithinSubject} / ${totalSubjectPages}`,
+      A4_WIDTH_PX - MARGIN_X - badgeW / 2,
+      54
+    );
+    ctx.textAlign = 'left';
+
+    return headerH + 26;
+  }
+
+  // Continuation Page 2 compact crisp header
+  const headerH = 58;
+  ctx.fillStyle = '#181a1f';
+  ctx.fillRect(0, 0, A4_WIDTH_PX, headerH);
+  ctx.fillStyle = subject.blockColor;
+  ctx.fillRect(0, headerH, A4_WIDTH_PX, 7);
+
+  ctx.fillStyle = '#ffd84d';
+  ctx.font = makeFont(15, true);
+  ctx.textBaseline = 'middle';
+  ctx.fillText(
+    `MODUL CETAK MAUPINTAR  ·  ${String(subjectIndex + 1).padStart(2, '0')}. ${subject.name.toUpperCase()} (LANJUTAN)`,
+    MARGIN_X,
+    headerH / 2
+  );
+
+  ctx.fillStyle = '#ffffff';
+  ctx.font = makeFont(15, true, false, true);
+  ctx.textAlign = 'right';
+  ctx.fillText(
+    `HALAMAN ${pageWithinSubject} / ${totalSubjectPages}`,
+    A4_WIDTH_PX - MARGIN_X,
+    headerH / 2
+  );
+  ctx.textAlign = 'left';
+
+  return headerH + 20;
+}
+
+function drawPageFooter(
+  ctx: CanvasRenderingContext2D,
+  subject: SubjectInfo,
+  subjectIndex: number,
+  pageWithinSubject: number,
+  totalSubjectPages: number,
+  globalPageNum: number
+): void {
+  const y = A4_HEIGHT_PX - FOOTER_H;
+  ctx.strokeStyle = '#cbd5e1';
+  ctx.lineWidth = 1.5;
+  ctx.beginPath();
+  ctx.moveTo(MARGIN_X, y);
+  ctx.lineTo(A4_WIDTH_PX - MARGIN_X, y);
+  ctx.stroke();
+
+  ctx.fillStyle = '#475569';
+  ctx.font = makeFont(12.5, true);
+  ctx.textBaseline = 'middle';
+  ctx.fillText(
+    `SAS Pintar · MauPintar Bimbingan Belajar · Mapel ${subjectIndex + 1}/10: ${subject.name} (Hal. ${pageWithinSubject}/${totalSubjectPages})`,
+    MARGIN_X,
+    y + FOOTER_H / 2
+  );
+
+  ctx.textAlign = 'right';
+  ctx.font = makeFont(12.5, true, false, true);
+  ctx.fillText(`Hal. Dokumen #${globalPageNum}`, A4_WIDTH_PX - MARGIN_X, y + FOOTER_H / 2);
+  ctx.textAlign = 'left';
+}
+
+interface PaginatedSubjectPlan {
+  scale: number;
+  pages: Array<{ blocks: FlowBlock[] }>;
+}
+
+function computeSubjectPagination(
+  ctx: CanvasRenderingContext2D,
+  subject: SubjectInfo,
+  blocks: FlowBlock[]
+): PaginatedSubjectPlan {
+  const scaleSteps = [0.96, 0.9, 0.85, 0.8, 0.75, 0.71, 0.67, 0.63, 0.59, 0.55, 0.51];
+  const p1MaxY = A4_HEIGHT_PX - FOOTER_H - 14;
+  const p2MaxY = A4_HEIGHT_PX - FOOTER_H - 14;
+  const p1StartY = 130;
+  const p2StartY = 78;
+
+  for (const scale of scaleSteps) {
+    const m = getMetrics(scale);
+    const pages: Array<{ blocks: FlowBlock[] }> = [{ blocks: [] }];
+    let pageIdx = 0;
+    let curY = p1StartY;
+    let maxY = p1MaxY;
+    let fitsTwoPages = true;
+
+    for (let i = 0; i < blocks.length; i += 1) {
+      const b = blocks[i];
+      const bHeight = measureOrDrawBlock(ctx, b, MARGIN_X, curY, CONTENT_W, m, subject, false);
+
+      // Avoid stranding a bab_header at the very bottom of Page 1 without at least its first detail
+      let extraLookahead = 0;
+      if (b.kind === 'bab_header' && i + 1 < blocks.length) {
+        extraLookahead =
+          m.gap +
+          measureOrDrawBlock(ctx, blocks[i + 1], MARGIN_X, curY, CONTENT_W, m, subject, false);
+      }
+
+      if (pages[pageIdx].blocks.length > 0 && curY + bHeight + extraLookahead > maxY) {
+        pageIdx += 1;
+        if (pageIdx >= 2) {
+          fitsTwoPages = false;
+          break;
+        }
+        pages.push({ blocks: [] });
+        curY = p2StartY;
+        maxY = p2MaxY;
+      }
+
+      pages[pageIdx].blocks.push(b);
+      curY += bHeight + m.gap;
+    }
+
+    if (fitsTwoPages && curY <= maxY + 4) {
+      return { scale, pages };
+    }
+  }
+
+  // Absolute safety fallback: distribute across 2 pages cleanly at compact scale 0.50
+  const fallbackScale = 0.5;
+  const m = getMetrics(fallbackScale);
+  const p1: FlowBlock[] = [];
+  const p2: FlowBlock[] = [];
+  let y = p1StartY;
+  let onSecond = false;
+  for (const b of blocks) {
+    const h = measureOrDrawBlock(ctx, b, MARGIN_X, y, CONTENT_W, m, subject, false);
+    if (!onSecond && p1.length > 0 && y + h > p1MaxY) {
+      onSecond = true;
+    }
+    if (!onSecond) {
+      p1.push(b);
+      y += h + m.gap;
+    } else {
+      p2.push(b);
+    }
+  }
+  return { scale: fallbackScale, pages: p2.length > 0 ? [{ blocks: p1 }, { blocks: p2 }] : [{ blocks: p1 }] };
+}
+
+export async function generateAllMateriPdf(
+  onProgress?: (current: number, total: number, subjectName: string) => void
+): Promise<GeneratedMateriPdf> {
+  if (typeof document !== 'undefined' && document.fonts?.ready) {
+    try {
+      await Promise.race([
+        document.fonts.ready,
+        new Promise((resolve) => window.setTimeout(resolve, 1800)),
+      ]);
+    } catch {
+      // Proceed cleanly if font API rejects
+    }
+  }
+
+  const logo = await preloadCertificateLogo();
+
+  const canvas = document.createElement('canvas');
+  canvas.width = A4_WIDTH_PX;
+  canvas.height = A4_HEIGHT_PX;
+  const ctx = canvas.getContext('2d');
+  if (!ctx) {
+    throw new Error('Gagal membuat kanvas PDF.');
+  }
+
+  const doc = new jsPDF({
+    orientation: 'portrait',
+    unit: 'mm',
+    format: 'a4',
+    compress: true,
+  });
+
+  const subjectSummaries: SubjectPageSummary[] = [];
+  let globalPageCount = 0;
+
+  for (let sIdx = 0; sIdx < SUBJECTS.length; sIdx += 1) {
+    const subject = SUBJECTS[sIdx];
+    onProgress?.(sIdx + 1, SUBJECTS.length, subject.name);
+
+    // Let browser paint progress UI smoothly
+    await new Promise((resolve) => window.setTimeout(resolve, 12));
+
+    const blocks = buildSubjectFlowBlocks(subject);
+    const plan = computeSubjectPagination(ctx, subject, blocks);
+    const totalSubjectPages = Math.min(2, plan.pages.length);
+    const m = getMetrics(plan.scale);
+
+    for (let pIdx = 0; pIdx < totalSubjectPages; pIdx += 1) {
+      if (globalPageCount > 0) {
+        doc.addPage('a4', 'portrait');
+      }
+      globalPageCount += 1;
+
+      // Crisp clean white printable page background
+      ctx.fillStyle = '#ffffff';
+      ctx.fillRect(0, 0, A4_WIDTH_PX, A4_HEIGHT_PX);
+
+      let y = drawPageHeader(
+        ctx,
+        subject,
+        sIdx,
+        pIdx + 1,
+        totalSubjectPages,
+        logo
+      );
+
+      for (const block of plan.pages[pIdx].blocks) {
+        const usedH = measureOrDrawBlock(
+          ctx,
+          block,
+          MARGIN_X,
+          y,
+          CONTENT_W,
+          m,
+          subject,
+          true
+        );
+        y += usedH + m.gap;
+      }
+
+      drawPageFooter(
+        ctx,
+        subject,
+        sIdx,
+        pIdx + 1,
+        totalSubjectPages,
+        globalPageCount
+      );
+
+      const pageDataUrl = canvas.toDataURL('image/jpeg', 0.9);
+      doc.addImage(pageDataUrl, 'JPEG', 0, 0, 210, 297, undefined, 'FAST');
+    }
+
+    subjectSummaries.push({
+      subjectId: subject.id,
+      subjectCode: subject.code,
+      subjectName: subject.name,
+      pages: totalSubjectPages,
+    });
+  }
+
+  const blob = doc.output('blob');
+  return {
+    blob,
+    filename: PRINT_MATERI_FILENAME,
+    totalPages: globalPageCount,
+    subjectSummaries,
+  };
+}
+
+export function triggerDownloadMateriPdf(
+  blob: Blob,
+  filename: string = PRINT_MATERI_FILENAME
+): boolean {
+  if (typeof document === 'undefined' || typeof URL === 'undefined') return false;
+  try {
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+    link.style.display = 'none';
+    link.rel = 'noopener';
+    link.href = url;
+    link.download = filename;
+    document.body.appendChild(link);
+    link.click();
+    window.setTimeout(() => {
+      if (link.parentNode) link.parentNode.removeChild(link);
+      URL.revokeObjectURL(url);
+    }, 30000);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+export function canSharePdfFile(): boolean {
+  try {
+    if (typeof navigator === 'undefined' || !navigator.share || !navigator.canShare) {
+      return false;
+    }
+    const testFile = new File([new Uint8Array([37, 80, 68, 70])], 'test.pdf', {
+      type: 'application/pdf',
+    });
+    return navigator.canShare({ files: [testFile] });
+  } catch {
+    return false;
+  }
+}
+
+export async function shareOrSavePdfOnMobile(
+  blob: Blob,
+  filename: string = PRINT_MATERI_FILENAME
+): Promise<'shared' | 'downloaded' | 'cancelled'> {
+  if (canSharePdfFile()) {
+    try {
+      const file = new File([blob], filename, { type: 'application/pdf' });
+      await navigator.share({
+        files: [file],
+        title: 'Modul Print Out Materi SAS Kelas 6 - MauPintar',
+        text: 'Paket lengkap 10 Mapel Materi Inti Kelas 6 SD Kurikulum Merdeka (Maks. 2 halaman/mapel).',
+      });
+      return 'shared';
+    } catch (err) {
+      if (err instanceof Error && err.name === 'AbortError') {
+        return 'cancelled';
+      }
+    }
+  }
+  triggerDownloadMateriPdf(blob, filename);
+  return 'downloaded';
+}

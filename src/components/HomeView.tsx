@@ -1,5 +1,5 @@
 import React from 'react';
-import { BookOpen, Play, UserCheck, Compass, Sparkles } from 'lucide-react';
+import { BookOpen, Play, Printer, UserCheck, Compass, Sparkles } from 'lucide-react';
 import type { SubjectInfo } from '../types';
 import { SUBJECTS } from '../data/subjects';
 import { playBlockClick } from '../utils/sound';
@@ -12,6 +12,7 @@ interface HomeViewProps {
   bestScoreBySubject: Record<string, number>;
   onSelectSubjectForExam: (subject: SubjectInfo) => void;
   onOpenMateri: (subject: SubjectInfo) => void;
+  onPrintAllMateri: () => void;
 }
 
 export const HomeView: React.FC<HomeViewProps> = ({
@@ -22,6 +23,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
   bestScoreBySubject,
   onSelectSubjectForExam,
   onOpenMateri,
+  onPrintAllMateri,
 }) => {
   const completedSubjectsCount = Object.keys(attemptsBySubject).filter(
     (id) => (attemptsBySubject[id] || 0) > 0
@@ -141,8 +143,18 @@ export const HomeView: React.FC<HomeViewProps> = ({
               Pelajari Modul Belajar per bab terlebih dahulu atau langsung klik Mulai Ujian pada mapel pilihanmu.
             </p>
           </div>
-          <div className="text-xs font-bold text-[#14161a] bg-[#ffd84d] px-3 py-1.5 border-2 border-[#14161a] whitespace-nowrap shrink-0">
-            Soal & pilihan A/B/C/D diacak setiap sesi
+          <div className="flex flex-wrap items-center gap-2.5 shrink-0">
+            <button
+              type="button"
+              onClick={onPrintAllMateri}
+              className="mc-btn-gold px-4 py-2 text-xs font-bold inline-flex items-center gap-2 whitespace-nowrap cursor-pointer"
+            >
+              <Printer className="w-4 h-4 shrink-0" />
+              <span>Print Out Semua Materi (.PDF)</span>
+            </button>
+            <div className="text-xs font-bold text-[#14161a] bg-white px-3 py-1.5 border-2 border-[#14161a] whitespace-nowrap">
+              1 File · Maks. 2 Hal/Mapel
+            </div>
           </div>
         </div>
 

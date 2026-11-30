@@ -167,10 +167,10 @@ export const SUBJECTS: SubjectInfo[] = [
           ringkasanBab:
             'Mempelajari nama-nama sayuran dalam bahasa Inggris, ciri fisik warna dan kandungan gizinya, serta dialog menanyakan dan menyatakan kesukaan.',
           materiDetail: [
-            'Sayuran Populer: Carrot (wortel — panjang berwarna oranye cerah, kaya Vitamin A untuk kesehatan mata/eyes), Spinach (bayam), Cabbage (kubis/kol), Lettuce (selada), Cucumber (mentimun), Tomato (tomat), Cauliflower (kembang kol), Broccoli (brokoli).',
-            'Sayuran yang Umumnya Dimasak Sebelum Dimakan: Potato (kentang — harus dimasak terlebih dahulu), Eggplant / Aubergine (terong ungu panjang), Corn (jagung kuning manis), Pumpkin (labu bulat besar berwarna oranye).',
-            'Bumbu Dapur: Onion (bawang bombay — beraroma tajam yang dapat membuat mata berair saat diiris), Garlic (bawang putih), Chili (cabai).',
-            'Pola Dialog Likes/Dislikes: "Do you like broccoli?" -> "Yes, I do." atau "No, I don\'t." | Menyatakan alasan: "I don\'t like onions because they make me cry." | Menyatakan kesamaan: kalimat positif memakai "too", kalimat negatif memakai "either".'
+            'Sayuran Populer: Carrot (wortel — panjang berwarna oranye cerah, kaya Vitamin A untuk kesehatan mata/eyes), Spinach (bayam), Cabbage (kubis/kol — daun berlapis bulat), Lettuce (selada), Cucumber (mentimun), Tomato (tomat), Cauliflower (kembang kol), Broccoli (brokoli).',
+            'Sayuran yang Umumnya Dimasak & Ciri Fisiknya: Potato (kentang — umumnya tidak dimakan mentah, harus dimasak dulu), Eggplant / Aubergine (terong ungu panjang, lembut saat dimasak balado), Corn (jagung kuning manis, lezat dibakar/grilled), Pumpkin (labu bulat besar berkulit oranye tebal, cocok untuk sup manis atau pai).',
+            'Bumbu Dapur: Onion (bawang bombay/merah — beraroma tajam yang dapat membuat mata berair saat diiris/make eyes water), Garlic (bawang putih), Chili (cabai).',
+            'Pola Dialog Likes/Dislikes: "Do you like broccoli?" -> "Yes, I do." atau "No, I don\'t." | Menyatakan alasan: "I don\'t like onions because they make me cry." | Menyatakan kesamaan: kalimat positif memakai "too", kalimat negatif memakai "either" ("I don\'t like raw onions, either").'
           ],
           contohNyata: [
             {
@@ -190,9 +190,9 @@ export const SUBJECTS: SubjectInfo[] = [
             'Menggunakan kosakata alat serta rutinitas kebersihan diri dan kata kerja bantu "should" untuk memberikan saran hidup sehat.',
           materiDetail: [
             'Brush my teeth (menggosok gigi dengan toothbrush dan toothpaste): dianjurkan minimal dua kali sehari (twice a day — pagi setelah sarapan dan malam sebelum tidur).',
-            'Wash my hands (mencuci tangan memakai sabun/soap dan air mengalir): wajib dilakukan terutama sebelum makan (before eating) dan setelah menggunakan toilet (after using the toilet) agar bebas kuman (free from germs).',
-            'Cut my nails (memotong kuku dengan nail clipper): dilakukan secara teratur seminggu sekali (once a week) agar kuman tidak bersembunyi di bawah kuku.',
-            'Comb my hair (menyisir rambut dengan comb), Wash my hair (keramas menggunakan shampoo), dan Take a bath / Take a shower (mandi setiap hari).'
+            'Wash my hands (mencuci tangan memakai sabun/soap dan air mengalir): wajib dilakukan terutama sebelum makan (before eating) dan setelah menggunakan toilet (after using the toilet) agar bebas kuman berbahaya (free from harmful germs).',
+            'Cut my nails (memotong kuku dengan nail clipper): dilakukan secara teratur seminggu sekali (once a week) agar kuman dan kotoran tidak bersembunyi di bawah kuku.',
+            'Comb my hair (menyisir rambut dengan comb di depan cermin), Wash my hair (keramas mencuci rambut menggunakan shampoo agar kulit kepala bersih), dan Take a bath / Take a shower (mandi setiap hari).'
           ],
           contohNyata: [
             {
@@ -211,20 +211,20 @@ export const SUBJECTS: SubjectInfo[] = [
           ringkasanBab:
             'Menceritakan kegiatan atau pengalaman masa lampau (yesterday, last night, last Sunday, two days ago) menggunakan Simple Past Tense dan urutan waktu cerita.',
           materiDetail: [
-            'Irregular Verbs (Kata Kerja Tak Beraturan -> Verb 2): go -> went, see -> saw, eat -> ate, buy -> bought, feel -> felt, give -> gave, make -> made, have -> had, do -> did, take -> took, come -> came, meet -> met.',
+            'Irregular Verbs (Kata Kerja Tak Beraturan -> Verb 2): go -> went, see -> saw, eat -> ate, buy -> bought, feel -> felt, give -> gave (bukan gived!), make -> made, have -> had, do -> did, take -> took, come -> came, meet -> met.',
             'Regular Verbs (Kata Kerja Beraturan +ed): study -> studied, visit -> visited, walk -> walked, play -> played, look -> looked.',
-            'To Be Masa Lampau (Nominal Past): gunakan "was" untuk subjek tunggal (I, He, She, It) dan "were" untuk subjek jamak atau You (You, We, They), misalnya: "I was in Bali last week."',
-            'Aturan Penting Kalimat Negatif & Tanya Past Tense: gunakan "didn\'t + Verb 1" dan "Did + subjek + Verb 1?" (kata kerja kembali ke bentuk dasar Verb 1, bukan Verb 2!). Jawaban singkat: "Yes, I did." / "No, I didn\'t."',
-            'Kata Tanya (WH-Questions): Where (tempat tujuan), Who (orang), When (waktu), What (kegiatan/benda), How (perasaan/cara). Time Order Words: First (pertama) -> Next / Then (kemudian) -> After that (setelah itu) -> Finally (akhirnya).'
+            'To Be Masa Lampau (Nominal Past): gunakan "was" untuk subjek tunggal (I, He, She, It) dan "were" untuk subjek jamak atau You (You, We, They), misalnya: "Yesterday, Dimas was very happy, and all the elephants were very big."',
+            'Aturan Penting Kalimat Negatif & Tanya Past Tense: gunakan "didn\'t + Verb 1" ("She didn\'t go to school") dan "Did + subjek + Verb 1?" ("Did you take pictures? Yes, I did / No, I didn\'t"). Kata kerja kembali ke Verb 1!',
+            'Kata Tanya (WH-Questions): Who (siapa yang menemani), Where (tempat tujuan), When (waktu), What (kegiatan/benda), Why (alasan, misalnya "because feeding animals was forbidden" = dilarang). Time Order Words: First (pertama) -> Next / Then (kemudian) -> After that (setelah itu) -> Finally (akhirnya).'
           ],
           contohNyata: [
             {
-              judul: 'Kalimat Positif vs Negatif Simple Past',
-              isi: 'Positif (memakai Verb 2): "Last Sunday, Siti ATE ice cream and BOUGHT a souvenir." | Negatif (memakai didn\'t + Verb 1): "Rina didn\'t GO to the zoo yesterday."'
+              judul: 'Teks Recount Singkat: A Trip to the Zoo',
+              isi: '"Yesterday, Edo went to the zoo. First, he bought a ticket. Next, he saw two big tigers sleeping under a tree. He didn\'t feed the animals because it was forbidden. Finally, he went home happily."'
             },
             {
-              judul: 'Urutan Cerita Logis',
-              isi: 'First, we bought tickets -> Then, we walked to the lion area -> After that, we visited the elephant cages -> Finally, we ate lunch and went home.'
+              judul: 'Kalimat Positif vs Negatif Simple Past',
+              isi: 'Positif (memakai Verb 2): "Last Sunday, Siti ATE ice cream and BOUGHT a souvenir." | Negatif (memakai didn\'t + Verb 1): "Rina didn\'t GO to the zoo yesterday."'
             }
           ],
           rumusAtauAturan: [
@@ -234,10 +234,10 @@ export const SUBJECTS: SubjectInfo[] = [
         }
       ],
       poinKunci: [
-        'Carrot kaya Vitamin A untuk mata (eyes); Potato perlu dimasak dahulu sebelum dimakan.',
-        'Hygiene: brush teeth twice a day, wash hands before eating & after using the toilet, cut nails once a week.',
-        'Simple Past Verb 2: go-went, see-saw, eat-ate, buy-bought, feel-felt, give-gave, visit-visited; kalimat negatif memakai didn\'t + Verb 1.',
-        'Time Order Words: First -> Next / Then -> After that -> Finally.'
+        'Carrot kaya Vitamin A untuk mata (eyes); Potato perlu dimasak dahulu; Pumpkin bulat besar kulit oranye; Eggplant/Aubergine terong ungu.',
+        'Hygiene: brush teeth twice a day, wash hands before eating & after using the toilet, cut nails once a week, wash hair = keramas.',
+        'Simple Past Verb 2: go-went, see-saw, eat-ate, buy-bought, feel-felt, give-gave, make-made, have-had, visit-visited; negatif = didn\'t + Verb 1.',
+        'Time Order Words: First -> Next / Then -> After that -> Finally; Who (siapa), forbidden (dilarang).'
       ],
       rumusAturan: [
         'Past Positif = S + Verb 2 | Past Negatif = S + didn\'t + Verb 1 | Past Tanya = Did + S + Verb 1?',
@@ -245,18 +245,23 @@ export const SUBJECTS: SubjectInfo[] = [
       ],
       polaPikir: [
         'Periksa penanda waktu lampau ("yesterday", "last Sunday", "last week"): gunakan Verb 2 pada kalimat positif, namun kembalikan ke Verb 1 jika sudah ada "did" atau "didn\'t".',
-        'Manfaatkan tombol "Bacakan Soal" berbahasa Inggris untuk melatih pemahaman menyimak.'
+        'Gunakan "either" pada akhir kalimat negatif ("I don\'t like..., either") dan "too" pada kalimat positif.'
       ],
       sumberResmi: [
         {
-          title: 'Buku My Next Words Grade 6 (Kurikulum Merdeka)',
-          publisher: 'Sistem Informasi Perbukuan Kemendikbudristek',
+          title: "My Next Words Grade 6 - Student's Book (Kurikulum Merdeka)",
+          publisher: 'EYLC Team, Sistem Informasi Perbukuan Kemendikbudristek',
           url: 'https://buku.kemdikbud.go.id/katalog/my-next-words-grade-6-students-book-for-elementary-school'
         },
         {
-          title: 'Katalog Buku Bahasa Inggris SD Kemendikbud',
-          publisher: 'Kemendikbudristek RI',
-          url: 'https://buku.kemdikbud.go.id/'
+          title: "Teacher's Book - My Next Words Grade 6",
+          publisher: 'Sistem Informasi Perbukuan Kemendikbudristek',
+          url: 'https://buku.kemdikbud.go.id/katalog/teachers-book-my-next-words-grade-6'
+        },
+        {
+          title: 'Grammar Reference: Past Simple & Health Vocabulary',
+          publisher: 'British Council LearnEnglish Kids',
+          url: 'https://learnenglishkids.britishcouncil.org/grammar-vocabulary'
         }
       ]
     }
@@ -301,7 +306,7 @@ export const SUBJECTS: SubjectInfo[] = [
           babTitle: 'Pasinaon 2: Tembang Macapat & Tembang Pangkur',
           subtitle: 'Guru Gatra, Guru Wilangan, Guru Lagu, lan Nggancarake Tembang',
           ringkasanBab:
-            'Ing kasusastran Jawa ana 11 jinis tembang macapat kang kaiket dening 3 paugeran baku.',
+            'Ing kasusastran Jawa ana 11 jinis tembang macapat (Maskumambang, Mijil, Sinom, Kinanthi, Asmaradana, Gambuh, Dhandhanggula, Durma, Pangkur, Megatruh, lan Pocung) kang kaiket dening 3 paugeran baku.',
           materiDetail: [
             'Guru Gatra: cacahing larik utawa baris ing saben sak pada (bait).',
             'Guru Wilangan: cacahing wanda (suku kata) ing saben sak gatra/larik.',
@@ -323,12 +328,12 @@ export const SUBJECTS: SubjectInfo[] = [
           babTitle: 'Pasinaon 3: Basa Rinengga',
           subtitle: 'Paribasan, Bebasan, Saloka, Panyandra, lan Panyendhu',
           ringkasanBab:
-            'Basa rinengga yaiku basa kang dipaesi utawa dipacaki supaya katon luwih endah lan ngresepake. (Cathetan: teks pawarta ora klebu basa rinengga).',
+            'Basa rinengga yaiku basa kang dipaesi utawa dipacaki supaya katon luwih endah lan ngresepake. (Cathetan: teks pawarta ing koran nganggo basa lugas saengga ora klebu basa rinengga).',
           materiDetail: [
             'Paribasan: unen-unen kang ajeg panganggone, nduweni teges wantah (apa anane, ora ngemu surasa pepindhan). Tuladha: "Becik ketitik ala ketara" (tumindak becik lan ala mesthi bakal ketara tembe mburine), "Jer basuki mawa beya" (saben gegayuhan mbutuhake ragad utawa pangurbanan), "Adigang, adigung, adiguna" (ngendelake kekuwatan, kaluhuran/pangkat, lan kepinterane dhewe).',
-            'Bebasan: unen-unen kang ajeg panganggone, nduweni teges entar (kiasan) ngemu pepindhan tumrap kahanan, sipat, utawa tumindake manungsa. Tuladha: "Ngundhuh wohing pakarti" (nampa piwales saka tumindake dhewe), "Kaya banyu karo lenga" (ora bisa rukun).',
-            'Saloka: unen-unen kang ajeg panganggone, nduweni teges entar (kiasan) kang ngemu pepindhan marang kewan utawa samubarang. Tuladha: "Kebo nusu gudel" (wong tuwa njaluk wuruk marang wong enom), "Gajah alingan suket teki" (wong gedhe utawa nduweni pangkat kang nyoba ndhelikake kaluputane).',
-            'Panyandra: ukara basa rinengga kanggo ngalembana (memuji) kaendahan perangan awak utawa alam (tuladha: "Alise nanggal sepisan" tegese njlirit mlengkung tipis endah kaya rembulan tanggal siji; "Drijine mucuk eri"). Kosok baline yaiku Panyendhu kanggo nyacad utawa nyemomi.'
+            'Bebasan: unen-unen kang ajeg panganggone, nduweni teges entar (kiasan) ngemu pepindhan tumrap kahanan, sipat, utawa tumindake manungsa. Tuladha: "Ngundhuh wohing pakarti" (nampa piwales saka tumindake dhewe), "Kaya banyu karo lenga" (sedulur utawa wong loro kang ora bisa rukun).',
+            'Saloka: unen-unen kang ajeg panganggone, nduweni teges entar (kiasan) kang ngemu pepindhan marang kewan utawa samubarang. Tuladha: "Kebo nusu gudel" (wong tuwa njaluk wuruk marang wong enom), "Gajah alingan suket teki" (wong gedhe utawa nduweni pangkat kang nyoba ndhelikake kaluputane nanging tetep ketara).',
+            'Panyandra: ukara basa rinengga kanggo ngalembana (memuji) kaendahan perangan awak utawa alam (tuladha: "Alise nanggal sepisan" tegese njlirit mlengkung tipis endah kaya rembulan tanggal siji; "Drijine mucuk eri" tegese lincip alus). Kosok baline yaiku Panyendhu kanggo nyacad utawa nyemomi perangan awak/tumindak (tuladha: irunge pesek, lambene ndomble).'
           ],
           contohNyata: [
             {
@@ -344,7 +349,7 @@ export const SUBJECTS: SubjectInfo[] = [
           babTitle: 'Pasinaon 4: Unggah-Ungguh Basa Jawa',
           subtitle: 'Tata Krama Basa Ngoko lan Basa Krama Alus/Inggil',
           ringkasanBab:
-            'Ngulinakake tata krama sopan santun nalika guneman karo kanca sebaya, wong tuwa, utawa Bapak Ibu Guru tanpa nyampur ragam ngoko lan krama.',
+            'Ngulinakake tata krama sopan santun lan nguri-uri budaya Jawa nalika guneman karo kanca sebaya, wong tuwa, utawa Bapak Ibu Guru tanpa nyampur ragam ngoko lan krama.',
           materiDetail: [
             'Basa Ngoko: digunakake nalika guneman karo kanca sabangku utawa kanca raket kang wis kulina.',
             'Basa Krama (Krama Alus): wajib digunakake siswa nalika matur marang Bapak Ibu Guru, wong tuwa, utawa tamu kang diajeni.',
@@ -353,7 +358,7 @@ export const SUBJECTS: SubjectInfo[] = [
           contohNyata: [
             {
               judul: 'Tabel Tembung Ngoko -> Krama Lugu/Madya (Kanggo Kula) -> Krama Inggil (Kanggo Guru/Wong Tuwa)',
-              isi: 'Mangan -> nedha (kula) / dhahar (Ibu/Bapak) | Ngombe -> nginum (kula) / ngunjuk (Bapak) | Turu -> tilem (kula) / sare (Bapak) | Lunga -> kesah (kula) / tindak (Guru) | Ngomong -> matur marang wong tuwa utawa sanjang (kula) / ngendika (Guru).'
+              isi: 'Mangan -> nedha (kula) / dhahar (Ibu/Bapak) | Ngombe -> nginum (kula) / ngunjuk (Bapak) | Turu -> tilem (kula) / sare (Bapak) | Lunga -> kesah (kula) / tindak (Guru) | Ngomong -> matur marang wong tuwa utawa sanjang (kula) / ngendika (Ibu Guru).'
             },
             {
               judul: 'Ukara Unggah-Ungguh Kang Trep',
@@ -366,9 +371,9 @@ export const SUBJECTS: SubjectInfo[] = [
         }
       ],
       poinKunci: [
-        'Teks pawarta = fakta 5W+1H; Teks persuasi = ajakan ("Ayo...").',
-        'Paugeran Macapat Pangkur: 7 gatra (8a - 11i - 8u - 7a - 12u - 8a - 8i).',
-        'Paribasan (Becik ketitik ala ketara), Bebasan (Ngundhuh wohing pakarti), Saloka (Kebo nusu gudel, Gajah alingan suket teki), Panyandra (Alise nanggal sepisan).',
+        'Teks pawarta = fakta 5W+1H (media cetak: koran/majalah/buku); Teks persuasi = ajakan ("Ayo...").',
+        'Paugeran Macapat Pangkur: 7 gatra (8a - 11i - 8u - 7a - 12u - 8a - 8i); 11 tembang macapat Jawa.',
+        'Paribasan (Becik ketitik ala ketara), Bebasan (Ngundhuh wohing pakarti), Saloka (Kebo nusu gudel, Gajah alingan suket teki), Panyandra (Alise nanggal sepisan) x Panyendhu.',
         'Unggah-ungguh: Bapak/Ibu/Guru = dhahar, ngunjuk, sare, tindak, ngendika; Kula = nedha, nginum, tilem, kesah, matur.'
       ],
       rumusAturan: [
@@ -381,14 +386,19 @@ export const SUBJECTS: SubjectInfo[] = [
       ],
       sumberResmi: [
         {
-          title: 'Portal Buku Kurikulum Merdeka & Muatan Lokal',
-          publisher: 'Sistem Informasi Perbukuan Kemendikbudristek',
-          url: 'https://buku.kemdikbud.go.id/'
+          title: 'Buku Tantri Basa Kelas VI SD/MI (Bahasa Jawa Jawa Timur)',
+          publisher: 'Dinas Pendidikan Provinsi Jawa Timur',
+          url: 'https://dindik.jatimprov.go.id/'
         },
         {
-          title: 'Pelestarian Bahasa Daerah & Sastra Nusantara',
-          publisher: 'Badan Bahasa Kemendikbudristek',
+          title: 'Pelestarian Bahasa Daerah & Sastra Jawa',
+          publisher: 'Badan Pengembangan dan Pembinaan Bahasa Kemendikbudristek',
           url: 'https://badanbahasa.kemdikbud.go.id/'
+        },
+        {
+          title: 'Balai Bahasa Provinsi Jawa Timur (Kamus & Kesusastraan)',
+          publisher: 'Kemendikbudristek Provinsi Jawa Timur',
+          url: 'https://balaibahasajatim.kemdikbud.go.id/'
         }
       ]
     }
@@ -436,15 +446,15 @@ export const SUBJECTS: SubjectInfo[] = [
           materiDetail: [
             'Mad Lazim Mutsaqqal Kilmi (6 harakat): Mad Thabi\'i bertemu huruf bertanda TASYDID (ـّ) dalam satu kata (contoh: وَلَا الضَّالِّيْنَ، الْحَاقَّةُ).',
             'Mad Lazim Mukhaffaf Kilmi (6 harakat): Mad Thabi\'i bertemu huruf bersukun asli dalam satu kata tanpa tasydid. Di seluruh Al-Qur\'an hanya terdapat pada kata آلْآنَ (aal-aana) dalam Surah Yunus ayat 51 dan 91.',
-            'Mad Lazim Harfi Musyba\' (6 harakat): Huruf pembuka surah (Fawatihus Suwar) dari kelompok نَقَصَ عَسَلُكُمْ (ن، ق، ص، ع، س، ل، ك، م) yang dieja tiga huruf dan dibaca 6 harakat, misalnya pada الۤمّۤ dan طٰسۤمّۤ (yang diidghamkan seperti huruf Lam pada الۤمّۤ disebut Mutsaqqal Harfi, sedangkan yang tidak diidghamkan disebut Mukhaffaf Harfi 6 harakat).',
-            'Mad Lazim Mukhaffaf Harfi / Mad Thabi\'i Harfi (2 harakat): Huruf pembuka surah yang tergabung dalam kalimat حَيٌّ طَهُرَ (ح، ي، ط، هـ، ر) yang dieja dua huruf dan dibaca 2 harakat, contoh: طٰهٰ dan huruf Ya pada يٰسۤ.',
+            'Mad Lazim Mutsaqqal Harfi / Harfi Musyba\' (6 harakat): Huruf pembuka surah (Fawatihus Suwar) dari kelompok نَقَصَ عَسَلُكُمْ (ن، ق، ص، ع، س، ل، ك، م) yang dieja tiga huruf dan diidghamkan (dilebur bertasydid ke huruf sesudahnya), contohnya huruf Lam pada الۤمّۤ dan huruf Sin pada طٰسۤمّۤ. (Jika dieja 3 huruf tanpa diidghamkan seperti huruf Mim di akhir الۤمّۤ disebut Mukhaffaf Harfi 6 harakat).',
+            'Mad Lazim Mukhaffaf Harfi / Mad Thabi\'i Harfi (2 harakat): Huruf pembuka surah yang tergabung dalam kalimat حَيٌّ طَهُرَ (ح، ي، ط، هـ، ر) yang dieja dua huruf dan dibaca 2 harakat, contoh: طٰهٰ (Thaa Haa) dan huruf Ya pada يٰسۤ.',
             'Mad \'Arid Lissukun (2, 4, atau 6 harakat): Mad Thabi\'i diikuti huruf hidup yang disukunkan karena berhenti (waqaf) di akhir ayat (contoh: إِلٰهِ النَّاسِ، رَبِّ الْعَالَمِيْنَ).',
             'Mad Layyin / Lin (2, 4, atau 6 harakat): Wau sukun (وْ) atau Ya sukun (يْ) didahului harakat fathah lalu diikuti huruf hidup yang diwaqafkan (contoh: مِنْ خَوْفٍ، قُرَيْشٍ، الصَّيْفِ).'
           ],
           contohNyata: [
             {
               judul: 'Pengecualian Unik dalam Mushaf',
-              isi: 'Mad Lazim Mukhaffaf Kilmi terdapat pada kata آلْآنَ (QS Yunus: 51 & 91). Huruf pembuka surah 2 harakat ingat rumus: حَيٌّ طَهُرَ.'
+              isi: 'Mad Lazim Mukhaffaf Kilmi hanya ada pada kata آلْآنَ (QS Yunus: 51 & 91). Huruf pembuka surah 2 harakat ingat rumus: حَيٌّ طَهُرَ (seperti طٰهٰ); huruf 6 harakat diidghamkan: نَقَصَ عَسَلُكُمْ (Mutsaqqal Harfi).'
             }
           ],
           rumusAtauAturan: [
@@ -462,7 +472,7 @@ export const SUBJECTS: SubjectInfo[] = [
             'Mad Silah Qasirah (2 harakat): Huruf Ha\' dhamir (ـهٗ / ـهٖ) diapit dua huruf berharakat hidup dan TIDAK bertemu hamzah (contoh: لَهٗ مَا، إِنَّهٗ كَانَ).',
             'Mad Silah Tawilah (4–5 harakat): Ha\' dhamir diapit dua huruf berharakat hidup dan BERTEMU Hamzah pada kata berikutnya (contoh: بِهٖ أَحَدٌ، مَالَهٗ أَخْلَدَهٗ).',
             'Mad Tamkin (2 harakat): Pertemuan dua huruf Ya dalam satu kata, Ya pertama kasrah bertasydid (يِّ) dan Ya kedua sukun (يْ) (contoh: حُيِّيْتُمْ، النَّبِيِّيْنَ).',
-            'Mad Farqi (6 harakat): Mad Badal (hamzah tanya/istifham) bertemu tasydid untuk membedakan kalimat tanya dan kalimat berita (contoh: قُلْ آلذَّكَرَيْنِ). Dalam buku tajwid BTQ, contoh khusus Mad Farqi terdapat di 4 tempat pada 3 surah (Al-An\'am 143–144, Yunus 59, dan An-Naml 59).'
+            'Mad Farqi (6 harakat): Mad Badal (hamzah tanya/istifham) bertemu tasydid alif-lam untuk membedakan kalimat tanya dan kalimat berita (contoh: قُلْ آلذَّكَرَيْنِ). Dalam buku tajwid BTQ, bacaan Mad Farqi hanya terdapat di 4 tempat dalam Al-Qur\'an (QS Al-An\'am 143–144, Yunus 59, dan An-Naml 59).'
           ],
           contohNyata: [
             {
@@ -471,7 +481,7 @@ export const SUBJECTS: SubjectInfo[] = [
             }
           ],
           rumusAtauAturan: [
-            'Mad Farqi = 6 harakat (membedakan kalimat tanya dan kalimat berita).'
+            'Mad Farqi = 6 harakat (4 tempat di Al-Qur\'an, membedakan kalimat tanya dan kalimat berita).'
           ]
         },
         {
@@ -480,17 +490,17 @@ export const SUBJECTS: SubjectInfo[] = [
           ringkasanBab:
             'Memahami makna, jumlah ayat, sejarah turunnya, serta hukum tajwid pada Surah Al-Qadr (ke-97) dan Surah Al-\'Alaq (ke-96).',
           materiDetail: [
-            'Surah Al-Qadr (surah ke-97, 5 ayat, Makkiyah): artinya Kemuliaan (malam Lailatul Qadar). Kemuliaan beribadah pada Lailatul Qadar lebih baik daripada seribu bulan (ayat 3).',
+            'Surah Al-Qadr (surah ke-97, 5 ayat, Makkiyah): artinya Kemuliaan (malam Lailatul Qadar). Kemuliaan beribadah pada Lailatul Qadar lebih baik daripada seribu bulan (ayat 3: خَيْرٌ مِّنْ اَلْفِ شَهْرٍ).',
             'Pada ayat 4 Surah Al-Qadr, lafaz وَالرُّوْحُ (Ar-Ruh) yang turun bersama malaikat adalah Malaikat Jibril a.s. Kata الْمَلٰئِكَةُ mengandung Mad Wajib Muttasil; ayat 1 إِنَّا أَنْزَلْنٰهُ mengandung Mad Jaiz Munfasil.',
             'Ayat 5 penutup Surah Al-Qadr: سَلٰمٌ هِيَ حَتّٰى مَطْلَعِ الْفَجْرِ artinya "Sejahteralah (malam itu) sampai terbit fajar".',
-            'Surah Al-\'Alaq (surah ke-96, 19 ayat, Makkiyah): artinya Segumpal Darah. Ayat 1–5 adalah WAHYU PERTAMA kepada Nabi Muhammad saw. di Gua Hira dengan kata pertama اِقْرَأْ (Iqra\' = Bacalah!) — mengajarkan pentingnya membaca dan menuntut ilmu dengan perantaraan pena/kalam (الَّذِيْ عَلَّمَ بِالْقَلَمِ).',
-            'Ayat 3 Surah Al-\'Alaq (اِقْرَأْ وَرَبُّكَ الْأَكْرَمُ) tidak mengandung hukum bacaan mad. Ayat 5 berbunyi عَلَّمَ الْإِنْسَانَ مَا لَمْ يَعْلَمْ.',
+            'Surah Al-\'Alaq (surah ke-96, 19 ayat, Makkiyah): artinya Segumpal Darah. Ayat 1–5 adalah WAHYU PERTAMA kepada Nabi Muhammad saw. di Gua Hira dengan kata pertama اِقْرَأْ (Iqra\' = Bacalah!) — mengajarkan pentingnya membaca dan menuntut ilmu dengan perantaraan pena/kalam (ayat 4: الَّذِيْ عَلَّمَ بِالْقَلَمِ).',
+            'Ayat 3 Surah Al-\'Alaq (اِقْرَأْ وَرَبُّكَ الْأَكْرَمُ) tidak mengandung hukum bacaan mad sama sekali. Ayat 5 berbunyi عَلَّمَ الْإِنْسَانَ مَا لَمْ يَعْلَمْ (Dia mengajarkan manusia apa yang tidak diketahuinya).',
             'Ayat 6–19 mengecam manusia yang melampaui batas (seperti Abu Jahal yang melarang Nabi salat di sisi Ka\'bah), dan ditutup ayat 19: "كَلَّا لَا تُطِعْهُ وَاسْجُدْ وَاقْتَرِبْ" (perintah bersujud dan mendekatkan diri kepada Allah).'
           ],
           contohNyata: [
             {
-              judul: 'Cek Tajwid Ayat Pilihan',
-              isi: 'لَيَطْغٰى (ayat 6) & يَتَوَلّٰى (ayat 13) memiliki tanda fathah berdiri di huruf akhir -> hukum bacaannya Mad Thabi\'i (2 harakat).'
+              judul: 'Cek Tajwid Ayat Pilihan Al-\'Alaq',
+              isi: 'لَيَطْغٰى (ayat 6) & يَتَوَلّٰى (ayat 13) memiliki tanda fathah berdiri di huruf akhir -> hukum bacaannya Mad Thabi\'i (2 harakat). Ayat 3 اِقْرَأْ وَرَبُّكَ الْأَكْرَمُ -> tidak ada bacaan mad.'
             }
           ],
           rumusAtauAturan: [
@@ -500,22 +510,27 @@ export const SUBJECTS: SubjectInfo[] = [
       ],
       poinKunci: [
         'Wajib Muttasil (hamzah 1 kata, 4–5h), Jaiz Munfasil (hamzah lain kata), Mutsaqqal Kilmi (tasydid 1 kata, 6h).',
-        'Mukhaffaf Kilmi pada آلْآنَ (6h); Fawatihus Suwar: حَيٌّ طَهُرَ (2h) vs نَقَصَ عَسَلُكُمْ (6h); Mad Farqi 4 tempat (6h).',
-        'Surah Al-Qadr (97, 5 ayat): Lailatul Qadar > 1000 bulan, Ar-Ruh = Malaikat Jibril a.s.',
-        'Surah Al-\'Alaq (96, 19 ayat): Wahyu pertama (1–5) perintah membaca & belajar dengan kalam; ayat 3 tanpa mad.'
+        'Mukhaffaf Kilmi pada آلْآنَ (6h); Fawatihus Suwar: حَيٌّ طَهُرَ (2h) vs نَقَصَ عَسَلُكُمْ (6h Mutsaqqal Harfi); Mad Farqi 4 tempat (6h).',
+        'Surah Al-Qadr (97, 5 ayat): Lailatul Qadar > 1000 bulan, Ar-Ruh = Malaikat Jibril a.s., ayat 5 = sejahtera sampai terbit fajar.',
+        'Surah Al-\'Alaq (96, 19 ayat): Wahyu pertama (1–5) perintah membaca & belajar dengan kalam; ayat 3 tanpa mad; ayat 19 wasjud waqtarib.'
       ],
       rumusAturan: [
         'Mad Badal = 2h | Mad \'Iwad = 2h | Silah Qasirah = 2h | Silah Tawilah = 4–5h | Tamkin = 2h | Farqi = 6h.'
       ],
       polaPikir: [
         'Periksa letak huruf hamzah, sukun, atau tasydid terhadap huruf mad sebelum menentukan nama hukum mad.',
-        'Ingat ciri khas ayat-ayat Surah Al-Qadr dan Al-\'Alaq agar tidak tertukar terjemahan ayatnya.'
+        'Ingat ciri khas ayat-ayat Surah Al-Qadr dan Al-\'Alaq agar tidak tertukar terjemahan maupun hukum tajwidnya.'
       ],
       sumberResmi: [
         {
           title: "Al-Qur'an Digital Resmi Kemenag RI (Surah Al-Qadr & Al-'Alaq)",
-          publisher: 'Lajnah Pentashihan Mushaf Al-Qur\'an Kemenag RI',
+          publisher: "Lajnah Pentashihan Mushaf Al-Qur'an Kemenag RI",
           url: 'https://quran.kemenag.go.id/'
+        },
+        {
+          title: "Pedoman Ilmu Tajwid & Baca Tulis Al-Qur'an",
+          publisher: 'Kementerian Agama Republik Indonesia',
+          url: 'https://bimasislam.kemenag.go.id/'
         },
         {
           title: 'Portal Perbukuan Pendidikan Agama Islam',
@@ -572,15 +587,15 @@ export const SUBJECTS: SubjectInfo[] = [
           ringkasanBab:
             'Mempelajari alasan kedatangan bangsa Eropa, perubahan strategi perlawanan dari kedaerahan ke pergerakan nasional, detik-detik Proklamasi 17 Agustus 1945, serta tokoh pahlawan yang berjasa mempertahankan kemerdekaan.',
           materiDetail: [
-            'Kedatangan Bangsa Asing (Portugis, Spanyol, Belanda, Inggris): didorong mencari rempah-rempah bernilai tinggi dengan semboyan 3G: Gold (mencari kekayaan), Glory (mencapai kejayaan), dan Gospel (menyebarkan agama). Belanda mendirikan kongsi dagang VOC dengan hak monopoli serta menerapkan sistem Tanam Paksa (Cultuurstelsel) yang menyengsarakan rakyat.',
-            'Perlawanan Daerah & Pergerakan Nasional: tokoh perlawanan fisik kedaerahan seperti Pangeran Diponegoro (Perang Jawa), Tuanku Imam Bonjol (Perang Padri), Pattimura (Maluku), dan Cut Nyak Dien (Aceh). Sejak 1908 (Budi Utomo) dan Sumpah Pemuda 28 Oktober 1928, perjuangan berubah menggunakan organisasi persatuan nasional dan pendidikan (Ki Hajar Dewantara mendirikan Taman Siswa 1922 dengan semboyan "Ing Ngarso Sung Tulodo, Ing Madyo Mangun Karso, Tut Wuri Handayani", serta R.A. Kartini pelopor kesetaraan pendidikan perempuan dengan buku "Habis Gelap Terbitlah Terang").',
-            'Proklamasi Kemerdekaan 17 Agustus 1945: didahului Peristiwa Rengasdengklok (golongan muda mendesak Soekarno-Hatta segera memproklamasikan kemerdekaan tanpa campur tangan Jepang). Naskah dirumuskan di rumah Laksamana Maeda, diketik oleh Sayuti Melik, bendera Merah Putih dijahit oleh Ibu Fatmawati, dan dibacakan Ir. Soekarno didampingi Drs. Mohammad Hatta di Jalan Pegangsaan Timur No. 56 Jakarta.',
-            'Mempertahankan Kemerdekaan & Tokoh Jawa Timur/Sidoarjo: KH. Hasyim Asy\'ari mencetuskan Resolusi Jihad (22 Oktober 1945); Bung Tomo membakar semangat rakyat pada Pertempuran Surabaya 10 November 1945 (Hari Pahlawan); di Sidoarjo dikenal pejuang kemerdekaan HR. Mohammad Mangoendiprodjo dan pahlawan nasional Ir. H. Djuanda Kartawidjaja (namanya diabadikan sebagai Bandara Internasional Juanda di Sedati, Sidoarjo).'
+            'Kedatangan Bangsa Asing (Portugis, Spanyol, Belanda, Inggris): didorong mencari rempah-rempah bernilai tinggi (cengkih, pala, lada) dengan semboyan 3G: Gold (kekayaan), Glory (kejayaan), dan Gospel (penyebaran agama). Belanda mendirikan VOC dan melalui Gubernur Jenderal Johannes van den Bosch menerapkan sistem Tanam Paksa (Cultuurstelsel) yang menyengsarakan rakyat.',
+            'Perlawanan Daerah & Pergerakan Nasional: perlawanan kedaerahan oleh Pangeran Diponegoro (Perang Jawa), Tuanku Imam Bonjol (Perang Padri), Pattimura (Maluku), dan Cut Nyak Dien (Aceh). Sejak Budi Utomo (1908) dan Sumpah Pemuda (28 Oktober 1928), perjuangan beralih melalui organisasi persatuan nasional dan pendidikan: Ki Hajar Dewantara mendirikan Taman Siswa (1922) dengan semboyan "Ing Ngarso Sung Tulodo, Ing Madyo Mangun Karso, Tut Wuri Handayani", R.A. Kartini dengan buku "Habis Gelap Terbitlah Terang", serta komponis W.R. Supratman pencipta lagu "Indonesia Raya" dan "Ibu Kita Kartini".',
+            'Proklamasi Kemerdekaan 17 Agustus 1945: didahului Peristiwa Rengasdengklok (16 Agustus 1945, golongan muda mengamankan Soekarno-Hatta agar segera memproklamasikan kemerdekaan). Naskah dirumuskan di rumah Laksamana Tadashi Maeda, diketik oleh Sayuti Melik, bendera dijahit Ibu Fatmawati, dan dibacakan Ir. Soekarno didampingi Drs. Mohammad Hatta di Jalan Pegangsaan Timur No. 56 Jakarta.',
+            'Mempertahankan Kemerdekaan & Tokoh Jawa Timur/Sidoarjo: KH. Hasyim Asy\'ari mencetuskan Resolusi Jihad (22 Oktober 1945); Bung Tomo membakar semangat arek-arek Suroboyo pada Pertempuran Surabaya 10 November 1945 (Hari Pahlawan); tokoh pejuang asal Jawa Timur HR. Mohammad Mangoendiprodjo serta pahlawan nasional Ir. H. Djuanda Kartawidjaja (namanya diabadikan sebagai Bandara Internasional Juanda di Sedati, Sidoarjo).'
           ],
           contohNyata: [
             {
               judul: 'Tokoh dan Peristiwa Kunci Menuju Kemerdekaan',
-              isi: '1908 = Budi Utomo | 28 Okt 1928 = Sumpah Pemuda | 17 Agu 1945 = Proklamasi (Soekarno-Hatta, diketik Sayuti Melik) | 22 Okt 1945 = Resolusi Jihad | 10 Nov 1945 = Pertempuran Surabaya.'
+              isi: '1908 = Budi Utomo | 28 Okt 1928 = Sumpah Pemuda | 16 Agu 1945 = Rengasdengklok | 17 Agu 1945 = Proklamasi (Jl. Pegangsaan Timur No. 56) | 22 Okt 1945 = Resolusi Jihad | 10 Nov 1945 = Pertempuran Surabaya.'
             }
           ],
           rumusAtauAturan: [
@@ -594,8 +609,8 @@ export const SUBJECTS: SubjectInfo[] = [
             'Mengenal enam benua yang membentuk permukaan daratan Bumi serta bagaimana negara-negara dunia memanfaatkan kondisi geografisnya untuk kesejahteraan rakyat.',
           materiDetail: [
             'Enam Benua di Dunia (pembagian model enam benua di Buku IPAS Kelas VI): Benua Asia, Benua Afrika, Benua Amerika (terbagi Amerika Utara & Amerika Selatan), Benua Eropa, Benua Australia (Oseania), dan Benua Antartika.',
-            'Ciri Khas Benua: Asia adalah benua terluas dan berpenduduk terbanyak di dunia (Indonesia terletak di Asia Tenggara); Afrika dijuluki Benua Hitam dengan Gurun Sahara terluas dan Sungai Nil terpanjang; Amerika membentang dari kutub utara ke selatan; Eropa memiliki banyak negara maju dan beriklim subtropis/sedang; Australia benua terkecil sekaligus satu negara; Antartika tertutup salju abadi di Kutub Selatan dan tidak dihuni penduduk tetap.',
-            'Pemanfaatan Kondisi Geografis Negara: Mesir memanfaatkan kesuburan lembah Sungai Nil untuk pertanian di tengah gurun; Jepang sebagai negara kepulauan di Cincin Api Pasifik mengembangkan teknologi perikanan laut dan bangunan tahan gempa; Belanda membangun tanggul/polder dan kincir angin karena sebagian wilayahnya berada di bawah permukaan laut.'
+            'Ciri Khas Benua: Asia adalah benua terluas dan berpenduduk terbanyak di dunia (Indonesia terletak di Asia Tenggara); Afrika dijuluki Benua Hitam dengan Gurun Sahara terluas dan Sungai Nil terpanjang; Amerika membentang dari kutub utara ke selatan; Eropa memiliki banyak negara maju dan beriklim subtropis/sedang; Australia benua terkecil sekaligus satu negara; Antartika tertutup salju abadi di Kutub Selatan dan tidak dihuni penduduk tetap (hanya stasiun peneliti ilmiah).',
+            'Pemanfaatan Kondisi Geografis Negara: Mesir memanfaatkan kesuburan lembah Sungai Nil untuk pertanian di tengah gurun; Jepang sebagai negara kepulauan di Cincin Api Pasifik (Ring of Fire) mengembangkan teknologi bangunan tahan gempa dan perikanan laut modern; Belanda membangun tanggul, sistem polder, dan kincir angin karena sebagian daratannya berada di bawah permukaan laut.'
           ],
           contohNyata: [
             {
@@ -613,10 +628,10 @@ export const SUBJECTS: SubjectInfo[] = [
           ringkasanBab:
             'Indonesia menjalin hubungan saling menguntungkan dengan negara lain dalam perdagangan, organisasi internasional, serta melestarikan budaya Nusantara yang diakui dunia.',
           materiDetail: [
-            'Hubungan Antarnegara & Globalisasi: tidak ada negara yang dapat memenuhi seluruh kebutuhannya sendiri. Kegiatan menjual barang ke luar negeri disebut EKSPOR (contoh: Indonesia mengekspor kopi, sawit, tekstil, kerajinan), sedangkan membeli barang dari luar negeri disebut IMPOR.',
-            'Kerja Sama Internasional: Indonesia menjadi salah satu negara pendiri ASEAN (bersama Malaysia, Singapura, Thailand, Filipina pada Deklarasi Bangkok 1967) dan aktif menjadi anggota PBB dalam misi perdamaian dunia.',
+            'Hubungan Antarnegara & Globalisasi: tidak ada negara yang dapat memenuhi seluruh kebutuhannya sendiri. Menjual barang ke luar negeri disebut EKSPOR (kopi, kelapa sawit, tekstil -> mendatangkan devisa), sedangkan membeli barang dari luar negeri disebut IMPOR.',
+            'Kerja Sama Internasional: Indonesia menjadi salah satu dari lima negara pendiri ASEAN (bersama Malaysia, Singapura, Thailand, Filipina melalui Deklarasi Bangkok 8 Agustus 1967) serta aktif dalam misi perdamaian PBB dan kerja sama UNESCO.',
             'Warisan Budaya Indonesia yang Diakui UNESCO: Batik, Wayang Kulit, Keris, Angklung, Tari Saman, Noken Papua, Kapal Pinisi, Sistem Irigasi Subak Bali, serta situs Candi Borobudur, Prambanan, dan Taman Nasional Komodo.',
-            'Sikap Bijak di Era Globalisasi: mencintai dan bangga memakai produk dalam negeri (seperti batik Sidoarjo), menyaring budaya asing sesuai nilai Pancasila, dan terus menuntut ilmu.'
+            'Dampak Positif Globalisasi & Sikap Bijak Pelajar: kemajuan teknologi memudahkan siswa mengakses sumber belajar digital, kamus bahasa asing, dan berita dunia secara cepat. Sikap bijak kita: mencintai produk dalam negeri (seperti batik Sidoarjo) serta menyaring budaya asing sesuai nilai Pancasila.'
           ],
           contohNyata: [
             {
@@ -625,34 +640,39 @@ export const SUBJECTS: SubjectInfo[] = [
             }
           ],
           rumusAtauAturan: [
-            'Ekspor = jual ke luar negeri | Impor = beli dari luar negeri.'
+            'Ekspor = jual ke luar negeri | Impor = beli dari luar negeri | Pendiri ASEAN = Deklarasi Bangkok 8 Agustus 1967.'
           ]
         }
       ],
       poinKunci: [
-        'Rangka = alat gerak pasif; Otot = alat gerak aktif (lurik, polos, jantung); Sendi = engsel, peluru, putar, pelana, geser.',
-        'Kedatangan asing (3G), perlawanan daerah & nasional, Rengasdengklok -> Proklamasi 17 Agustus 1945, & 10 November 1945.',
+        'Rangka = alat gerak pasif; Otot = alat gerak aktif (kontraksi=memendek/menegang, relaksasi=memanjang; lurik, polos, jantung); Sendi = engsel, peluru, putar, pelana, geser.',
+        'Kedatangan asing (3G, Tanam Paksa Van den Bosch), Budi Utomo 1908, Sumpah Pemuda 1928, Rengasdengklok -> Proklamasi 17 Agu 1945, & 10 Nov 1945.',
         'Enam Benua: Asia (terluas), Afrika (Gurun Sahara & Sungai Nil), Amerika, Eropa, Australia (terkecil), Antartika (kutub selatan).',
-        'Ekspor-Impor, ASEAN/PBB, dan Warisan Budaya UNESCO (Batik, Angklung, Wayang, Subak, Borobudur).'
+        'Ekspor-Impor, ASEAN (Deklarasi Bangkok 1967), Warisan Budaya UNESCO (Batik, Angklung, Wayang, Subak, Borobudur), & sikap bijak globalisasi.'
       ],
       rumusAturan: [
         'Skoliosis = melengkung ke samping (S) | Kifosis = bungkuk | Lordosis = melengkung ke depan.',
         'Ekspor = keluar negeri | Impor = masuk dari luar negeri.'
       ],
       polaPikir: [
-        'Pada soal sistem gerak, bedakan dengan teliti fungsi tulang (pasif/pelindung), sendi (arah gerak), otot (aktif/kontraksi), dan saraf (pengendali).',
+        'Pada soal sistem gerak, bedakan dengan teliti fungsi tulang (pasif/pelindung), sendi (arah gerak), otot (aktif/kontraksi), dan saraf (otak=sadar, sumsum tulang belakang=refleks).',
         'Pada soal sejarah kemerdekaan, urutkan peristiwa secara kronologis sebelum dan sesudah Proklamasi 17 Agustus 1945.'
       ],
       sumberResmi: [
         {
-          title: 'Buku IPAS Kelas VI SD/MI (Kurikulum Merdeka)',
-          publisher: 'Sistem Informasi Perbukuan Kemendikbudristek',
+          title: 'Buku Ilmu Pengetahuan Alam dan Sosial (IPAS) Kelas VI SD',
+          publisher: 'Amalia Fitri dkk., Sistem Informasi Perbukuan Kemendikbudristek',
           url: 'https://buku.kemdikbud.go.id/katalog/ilmu-pengetahuan-alam-dan-sosial-untuk-sdmi-kelas-vi'
         },
         {
-          title: 'Katalog Buku Resmi Kemendikbudristek',
-          publisher: 'Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi RI',
-          url: 'https://buku.kemdikbud.go.id/'
+          title: 'Buku Panduan Guru IPAS Kelas VI SD (Kurikulum Merdeka)',
+          publisher: 'Sistem Informasi Perbukuan Kemendikbudristek',
+          url: 'https://buku.kemdikbud.go.id/katalog/buku-panduan-guru-ilmu-pengetahuan-alam-dan-sosial-untuk-sdmi-kelas-vi'
+        },
+        {
+          title: 'Portal Warisan Budaya Takbenda Indonesia (UNESCO & Kemendikbud)',
+          publisher: 'Direktorat Jenderal Kebudayaan Kemendikbudristek',
+          url: 'https://warisanbudaya.kemdikbud.go.id/'
         }
       ]
     }
@@ -704,15 +724,15 @@ export const SUBJECTS: SubjectInfo[] = [
           ringkasanBab:
             'Memahami nilai tempat di belakang koma serta menyamakan bentuk pecahan dan desimal sebelum membandingkan atau melakukan operasi hitung.',
           materiDetail: [
-            'Nilai Tempat pada "3,4": angka 3 menempati nilai tempat SATUAN, sedangkan angka 4 di belakang koma menempati nilai tempat PERSEPULUHAN ($4/10$). Angka kedua di belakang koma menempati nilai tempat PERSERATUSAN ($/100$).',
-            'Mengubah Pecahan ke Desimal: ubah penyebutnya menjadi 10, 100, atau 1.000 (contoh: $3/5 = 6/10 = 0,6$ dan $1/4 = 25/100 = 0,25$).',
+            'Nilai Tempat pada "3,4": angka 3 menempati nilai tempat SATUAN, angka 4 di belakang koma menempati PERSEPULUHAN ($4/10$). Angka kedua di belakang koma menempati PERSERATUSAN ($/100$), dan angka ketiga PERSERIBUAN ($/1.000$).',
+            'Mengubah Pecahan ke Desimal: ubah penyebutnya menjadi 10, 100, atau 1.000 (contoh: $3/5 = 6/10 = 0,6$; $4/5 = 8/10 = 0,8$; $1/4 = 25/100 = 0,25$).',
             'Mengubah Desimal ke Pecahan Campuran: $2,5 = 25/10 = 5/2 = 2\\ 1/2$.',
-            'Membandingkan Desimal & Pecahan: bandingkan angka depan koma terlebih dahulu, lalu persepuluhan, kemudian perseratusan. Untuk membandingkan $0,5$ dan $1/4$, samakan menjadi $0,50 > 0,25$.'
+            'Membandingkan & Mengurutkan Desimal dan Pecahan: bandingkan angka depan koma dulu, lalu persepuluhan ($4,7 > 4,2$ karena $7 > 2$), kemudian perseratusan. Urutan $1,8; 0,9; 2,4; 1,2$ dari terkecil adalah $0,9 ; 1,2 ; 1,8 ; 2,4$. Untuk membandingkan $0,5$ dan $1/4$, samakan menjadi $0,50 > 0,25$.'
           ],
           contohNyata: [
             {
               judul: 'Operasi Campuran Pecahan & Desimal',
-              isi: 'Hitung $2 \\times 3/4 + 0,5$: $2 \\times 3/4 = 6/4 = 1,5$, lalu $1,5 + 0,5 = 2,0$.'
+              isi: 'Hitung $2 \\times 3/4 + 0,5$: selesaikan perkalian dahulu $2 \\times 3/4 = 6/4 = 1,5$, lalu $1,5 + 0,5 = 2,0$. Penjumlahan: $4/5 + 0,6 = 0,8 + 0,6 = 1,4$.'
             }
           ],
           rumusAtauAturan: [
@@ -725,10 +745,10 @@ export const SUBJECTS: SubjectInfo[] = [
           ringkasanBab:
             'Rasio membandingkan dua besaran atau lebih dalam bentuk paling sederhana menggunakan FPB, baik untuk besaran sejenis maupun besaran berbeda jenis pada rasio satuan.',
           materiDetail: [
-            'Konsep & Urutan Rasio: Rasio dapat membandingkan dua besaran sejenis (seperti banyak kelereng merah dan biru) maupun dua besaran berbeda jenis pada rasio satuan (seperti jarak tempuh per liter bensin atau harga per satu buku). Penulisan harus mengikuti urutan yang ditanyakan: "rasio air terhadap sirup" berarti air ditulis di DEPAN dan sirup di BELAKANG ($4 : 1$).',
-            'Menyamakan Satuan Besaran Sejenis: Jika dua besaran bertipe sama masih berbeda satuan (misal menit vs jam), WAJIB disamakan satuannya dahulu! Contoh: 45 menit dibanding $1,5$ jam -> ubah $1,5\\text{ jam} = 90\\text{ menit}$ -> sederhanakan $45 : 90 = 1 : 2$. Contoh: 30 detik dibanding 2 menit -> ubah $2\\text{ menit} = 120\\text{ detik}$ -> $30 : 120 = 1 : 4$.',
-            'Rasio Bagian terhadap Keseluruhan: Hitung jumlah total seluruh item terlebih dahulu! (Misal 6 apel + 9 jeruk = 15 total -> rasio apel terhadap seluruh buah = $6 : 15 = 2 : 5$).',
-            'Rasio Satuan: Cari nilai untuk 1 satuan dahulu (contoh: harga 5 buku Rp20.000 -> harga 1 buku Rp4.000 -> harga 8 buku Rp32.000).'
+            'Konsep, Urutan, & Kesamaan Rasio Senilai: Penulisan rasio mengikuti urutan yang ditanyakan ("rasio air terhadap sirup" = air di depan, $4 : 1$). Sederhanakan dengan FPB (contoh: $12 : 18 \\div 6 = 2 : 3$). Mencari suku belum diketahui pada rasio senilai ($2 : 3 = 8 : n$): $8 \\div 2 = 4$, maka $n = 3 \\times 4 = 12$.',
+            'Menyamakan Satuan Besaran Sejenis: Jika dua besaran bertipe sama masih berbeda satuan, WAJIB disamakan satuannya dahulu! Contoh: 45 menit dibanding $1,5\\text{ jam} \\implies 45 : 90 = 1 : 2$; 30 detik dibanding 2 menit $\\implies 30 : 120 = 1 : 4$.',
+            'Rasio Bagian terhadap Keseluruhan: Hitung jumlah total seluruh item dahulu! (Misal 6 apel + 9 jeruk = 15 total -> rasio apel terhadap seluruh buah = $6 : 15 = 2 : 5$; 16 bola + 24 bulutangkis = 40 -> $24 : 40 = 3 : 5$).',
+            'Rasio Satuan & Diketahui Satu Bagian: Cari nilai untuk 1 satuan dahulu (contoh: harga 5 buku Rp20.000 -> 1 buku Rp4.000 -> 8 buku Rp32.000; 120 km / 3 liter = 40 km/liter; mesin 180 lembar / 3 menit = 60 lembar/menit -> 5 menit = 300 lembar). Jika diketahui satu bagian (ayam : bebek = $7 : 4$, ayam 35 -> bebek = $(4/7) \\times 35 = 20$).'
           ],
           contohNyata: [
             {
@@ -737,16 +757,16 @@ export const SUBJECTS: SubjectInfo[] = [
             }
           ],
           rumusAtauAturan: [
-            'Diketahui Jumlah = $[Rasio\\ Ditanya / (Jumlah\\ Rasio)] \\times Total$.',
-            'Diketahui Selisih = $[Rasio\\ Ditanya / (Selisih\\ Rasio)] \\times Selisih$.'
+            'Diketahui Jumlah = $[Rasio\\ Ditanya / (Jumlah\\ Rasio)] \\times Total$ | Diketahui Selisih = $[Rasio\\ Ditanya / (Selisih\\ Rasio)] \\times Selisih$.',
+            'Diketahui Satu Bagian: Nilai Ditanya = $(Rasio\\ Ditanya / Rasio\\ Diketahui) \\times Nilai\\ Diketahui$.'
           ]
         }
       ],
       poinKunci: [
         'Perkalian pecahan memakai coret silang bila ada faktor sama; pembagian pecahan memakai bilangan kebalikan.',
-        'Pada desimal, angka pertama di belakang koma adalah persepuluhan ($/10$) dan angka kedua adalah perseratusan ($/100$).',
+        'Pada desimal, angka pertama di belakang koma adalah persepuluhan ($/10$) dan angka kedua perseratusan ($/100$); samakan bentuk saat membandingkan.',
         'Untuk besaran bertipe sama (waktu/panjang/berat), samakan satuannya dahulu (1 jam = 60 menit; 1 menit = 60 detik) lalu sederhanakan dengan FPB.',
-        'Perhatikan rasio diketahui jumlah ($+$) vs diketahui selisih ($-$), serta urutan bagian terhadap bagian atau bagian terhadap keseluruhan.'
+        'Kuasai 4 tipe rasio: kesamaan senilai ($2:3 = 8:n$), rasio satuan, bagian terhadap keseluruhan, diketahui jumlah/selisih/satu bagian.'
       ],
       rumusAturan: [
         '$(a/b) \\div c = (a/b) \\times (1/c)$ | $a \\div (b/c) = a \\times (c/b)$.',
@@ -759,13 +779,18 @@ export const SUBJECTS: SubjectInfo[] = [
       sumberResmi: [
         {
           title: 'Buku Matematika SD/MI Kelas VI (Kurikulum Merdeka)',
-          publisher: 'Sistem Informasi Perbukuan Kemendikbudristek',
+          publisher: 'Dicky Susanto dkk., Sistem Informasi Perbukuan Kemendikbudristek',
           url: 'https://buku.kemdikbud.go.id/katalog/matematika-untuk-sdmi-kelas-vi'
         },
         {
-          title: 'Katalog Perbukuan Matematika Kemendikbud',
-          publisher: 'Kemendikbudristek RI',
-          url: 'https://buku.kemdikbud.go.id/'
+          title: 'Buku Panduan Guru Matematika SD/MI Kelas VI',
+          publisher: 'Sistem Informasi Perbukuan Kemendikbudristek',
+          url: 'https://buku.kemdikbud.go.id/katalog/buku-panduan-guru-matematika-untuk-sdmi-kelas-vi'
+        },
+        {
+          title: 'Modul Belajar Numerasi Sekolah Dasar',
+          publisher: 'Direktorat Sekolah Dasar Kemendikbudristek',
+          url: 'https://ditpsd.kemdikbud.go.id/'
         }
       ]
     }
@@ -855,10 +880,10 @@ export const SUBJECTS: SubjectInfo[] = [
           ringkasanBab:
             'Mempelajari keteladanan dua khalifah pertama setelah wafatnya Nabi Muhammad saw. yang jujur, dermawan, tegas, adil, dan sederhana.',
           materiDetail: [
-            'Abu Bakar As-Siddiq r.a. (Khalifah ke-1, 11–13 H / 632–634 M): nama lengkap Abdullah bin Abu Quhafah (sebelum masuk Islam bernama Abdul Ka\'bah, juga dikenal dengan julukan mulia Atiq). Gelar "As-Siddiq" (yang membenarkan) diberikan ketika beliau langsung membenarkan peristiwa Isra\' dan Mi\'raj Nabi.',
-            'Jasa Besar Abu Bakar: menyetujui usulan Umar untuk mengumpulkan & membukukan ayat Al-Qur\'an dalam satu mushaf (penghimpunan Al-Qur\'an masa Khalifah Abu Bakar), serta menumpas gerakan murtad (Perang Riddah) dan nabi palsu Musailamah Al-Kazzab.',
-            'Umar bin Khattab r.a. (Khalifah ke-2, 13–23 H / 634–644 M): bergelar "Al-Faruq" (pemisah tegas antara yang hak/benar dan batil/salah) dan menjadi pemimpin pertama yang memakai gelar resmi "Amirul Mukminin".',
-            'Jasa Besar Umar: menetapkan sistem penanggalan Kalender Hijriah (dimulai dari peristiwa hijrah Nabi) serta melembagakan dan mengembangkan Baitul Mal secara formal dan teratur untuk mengelola keuangan negara dan bantuan rakyat miskin. Beliau sangat adil, sederhana, dan sering berkeliling malam hari di Kota Madinah membantu rakyatnya yang kelaparan.'
+            'Abu Bakar As-Siddiq r.a. (Khalifah ke-1, 11–13 H / 632–634 M): nama lengkap Abdullah bin Abu Quhafah (sebelum masuk Islam bernama Abdul Ka\'bah, juga dikenal dengan julukan mulia Atiq). Gelar "As-Siddiq" (yang membenarkan) diberikan ketika beliau langsung membenarkan peristiwa Isra\' dan Mi\'raj Nabi. Beliau terkenal lembut hati dan dermawan.',
+            'Jasa Besar Abu Bakar: menyetujui usulan Umar bin Khattab setelah banyak penghafal Al-Qur\'an gugur pada Perang Yamamah, lalu menugaskan Zaid bin Tsabit mengumpulkan & membukukan ayat Al-Qur\'an dalam satu mushaf, serta menumpas gerakan murtad (Perang Riddah) dan nabi palsu Musailamah Al-Kazzab.',
+            'Umar bin Khattab r.a. (Khalifah ke-2, 13–23 H / 634–644 M): bergelar "Al-Faruq" (pemisah tegas antara yang hak/benar dan batil/salah) dan menjadi pemimpin pertama yang memakai gelar resmi "Amirul Mukminin" menggantikan sebutan "Khalifatu Khalifati Rasulillah".',
+            'Jasa Besar Umar: menetapkan sistem penanggalan Kalender Hijriah (dimulai dari peristiwa hijrah Nabi) serta melembagakan dan mengembangkan Baitul Mal secara formal dan teratur untuk mengelola keuangan negara dan bantuan rakyat miskin. Beliau sangat tegas, adil, pemberani, sederhana, dan sering berkeliling malam hari di Kota Madinah membantu rakyatnya yang kelaparan.'
           ],
           contohNyata: [
             {
@@ -867,15 +892,15 @@ export const SUBJECTS: SubjectInfo[] = [
             }
           ],
           rumusAtauAturan: [
-            'Abu Bakar = As-Siddiq, Penghimpunan Mushaf Al-Qur\'an, Perang Riddah | Umar = Al-Faruq, Amirul Mukminin, Kalender Hijriah, Baitul Mal.'
+            'Abu Bakar = As-Siddiq, Penghimpunan Mushaf Al-Qur\'an (Zaid bin Tsabit), Perang Riddah | Umar = Al-Faruq, Amirul Mukminin, Kalender Hijriah, Baitul Mal.'
           ]
         }
       ],
       poinKunci: [
         'QS Ad-Duha (93, 11 ayat): turun setelah Al-Fajr; larangan menyakiti anak yatim dan membentak peminta; syukuri nikmat Allah.',
         'Asmaulhusna: Al-Ghaffaar (Pengampun), Al-\'Afuw (Pemaaf penghapus dosa), Al-Waahid (Maha Esa), As-Shamad (Tempat Bergantung).',
-        'Infak (harta) vs Sedekah (harta & non-harta seperti senyum) vs Hadiah (penghargaan/kado).',
-        'Abu Bakar As-Siddiq (11–13 H, mushaf Al-Qur\'an) & Umar bin Khattab (13–23 H, Al-Faruq, Amirul Mukminin, Hijriah, Baitul Mal).'
+        'Infak (harta) vs Sedekah (harta & non-harta seperti senyum) vs Hadiah (penghargaan/kado ulang tahun); QS Al-Mumtahanah: 8 (berbuat baik & adil kepada tetangga nonmuslim).',
+        'Abu Bakar As-Siddiq (11–13 H, mushaf Al-Qur\'an bersama Zaid bin Tsabit) & Umar bin Khattab (13–23 H, Al-Faruq, Amirul Mukminin, Hijriah, Baitul Mal).'
       ],
       rumusAturan: [
         'Keimanan sejati = kesalehan ibadah kepada Allah + akhlak mulia kepada sesama manusia.'
@@ -886,13 +911,18 @@ export const SUBJECTS: SubjectInfo[] = [
       sumberResmi: [
         {
           title: 'Buku PAI dan Budi Pekerti Kelas VI SD (Kurikulum Merdeka)',
-          publisher: 'Sistem Informasi Perbukuan Kemendikbudristek & Kemenag RI',
+          publisher: 'Nazirwan & Kholili Abdullah, Kemendikbudristek & Kemenag RI',
           url: 'https://buku.kemdikbud.go.id/katalog/pendidikan-agama-islam-dan-budi-pekerti-untuk-sd-kelas-vi'
         },
         {
-          title: "Al-Qur'an Digital Kemenag RI (Surah Ad-Duha)",
+          title: "Al-Qur'an Digital Kemenag RI (Surah Ad-Duha & Al-Mumtahanah)",
           publisher: 'Kementerian Agama Republik Indonesia',
           url: 'https://quran.kemenag.go.id/'
+        },
+        {
+          title: 'Portal Pendidikan Agama Islam Kementerian Agama RI',
+          publisher: 'Direktorat PAI Kemenag RI',
+          url: 'https://pendis.kemenag.go.id/'
         }
       ]
     }
@@ -1036,11 +1066,16 @@ export const SUBJECTS: SubjectInfo[] = [
       sumberResmi: [
         {
           title: 'Buku Panduan Guru PJOK SD/MI Kelas VI (Kurikulum Merdeka)',
-          publisher: 'Sistem Informasi Perbukuan Kemendikbudristek',
+          publisher: 'Muhajir & Agus Gunawan, Sistem Informasi Perbukuan Kemendikbudristek',
           url: 'https://buku.kemdikbud.go.id/katalog/buku-panduan-guru-pendidikan-jasmani-olahraga-dan-kesehatan-untuk-sdmi-kelas-vi'
         },
         {
-          title: 'Katalog Perbukuan PJOK Kemendikbud',
+          title: 'Portal Pembelajaran & Gerak Dasar SD',
+          publisher: 'Direktorat Sekolah Dasar Kemendikbudristek',
+          url: 'https://ditpsd.kemdikbud.go.id/'
+        },
+        {
+          title: 'Katalog Perbukuan Resmi PJOK Kemendikbud',
           publisher: 'Kemendikbudristek RI',
           url: 'https://buku.kemdikbud.go.id/'
         }
@@ -1166,13 +1201,18 @@ export const SUBJECTS: SubjectInfo[] = [
       sumberResmi: [
         {
           title: 'Buku Pendidikan Pancasila SD/MI Kelas VI (Kurikulum Merdeka)',
-          publisher: 'Sistem Informasi Perbukuan Kemendikbudristek & BPIP',
+          publisher: 'Mohamad Alwi Lutfi dkk., Kemendikbudristek & BPIP',
           url: 'https://buku.kemdikbud.go.id/katalog/pendidikan-pancasila-untuk-sdmi-kelas-vi'
         },
         {
-          title: 'Portal Buku Resmi Kemendikbudristek',
-          publisher: 'Kemendikbudristek RI',
-          url: 'https://buku.kemdikbud.go.id/'
+          title: 'Buku Panduan Guru Pendidikan Pancasila SD/MI Kelas VI',
+          publisher: 'Sistem Informasi Perbukuan Kemendikbudristek',
+          url: 'https://buku.kemdikbud.go.id/katalog/buku-panduan-guru-pendidikan-pancasila-untuk-sdmi-kelas-vi'
+        },
+        {
+          title: 'Portal Edukasi & Nilai Kebangsaan Pancasila',
+          publisher: 'Badan Pembinaan Ideologi Pancasila (BPIP RI)',
+          url: 'https://bpip.go.id/'
         }
       ]
     }
@@ -1198,7 +1238,7 @@ export const SUBJECTS: SubjectInfo[] = [
           ringkasanBab:
             'Karya seni rupa yang indah tersusun dari perpaduan unsur rupa dan prinsip pengorganisasiannya, terutama penciptaan irama atau ritme.',
           materiDetail: [
-            'Unsur Seni Rupa: (1) Garis (jejak titik yang bergerak: lurus, lengkung, zig-zag, diagonal), (2) Warna (3 warna primer/pokok: MERAH, BIRU, KUNING), (3) Bidang/Bentuk, (4) Ruang (kesan kedalaman jarak pada gambar 2D lewat perspektif, ukuran dekat-besar jauh-kecil, dan tumpang tindih), (5) Tekstur (nyata saat diraba vs TEKSTUR SEMU/visual yang tampak kasar pada lukisan namun terasa halus rata saat disentuh), (6) Gelap-Terang / Value (perbedaan intensitas cahaya & arsiran agar objek tampak bervolume 3D).',
+            'Unsur Seni Rupa: (1) Garis (jejak titik yang bergerak: lurus, lengkung, zig-zag, diagonal), (2) Warna (3 warna primer/pokok: MERAH yang memberi kesan hangat/bersemangat, BIRU yang memberi kesan dingin/tenang, dan KUNING), (3) Bidang/Bentuk, (4) Ruang (kesan kedalaman jarak pada gambar 2D lewat perspektif, ukuran dekat-besar jauh-kecil, dan tumpang tindih), (5) Tekstur (nyata saat diraba vs TEKSTUR SEMU/visual yang tampak kasar pada lukisan namun terasa halus rata saat disentuh), (6) Gelap-Terang / Value (perbedaan intensitas cahaya & arsiran agar objek tampak bervolume 3D).',
             'Prinsip Seni Rupa: Penekanan / Emphasis (menonjolkan satu bagian sebagai pusat perhatian/focal point), Proporsi & Harmoni (perbandingan ukuran antarbagian yang serasi dan wajar), Kesatuan (unity), Keseimbangan, dan Ritme (irama).',
             'Tiga Penataan Ritme (Buku Seni Rupa Kemendikbud): (1) Repetisi / Berulang = pengulangan unsur atau motif yang sama secara teratur; (2) Transisi / Gradasi = perubahan bertahap pada ukuran, warna, atau jarak (misal kecil -> sedang -> besar); (3) Oposisi / Berselang = penyusunan kontras atau pengulangan dua motif berbeda secara bergantian (misal lingkaran-segitiga-lingkaran-segitiga).',
             'Langkah Pertama Menggambar Motif Ritme: menentukan motif dasar yang akan diulang secara teratur (contoh nyata: motif kain batik, pagar berulang, barisan pohon).'
@@ -1240,18 +1280,18 @@ export const SUBJECTS: SubjectInfo[] = [
           babTitle: 'Bab 3: Aneka Anyaman untuk Suvenir (Unit 5–6)',
           subtitle: 'Bahan Alami vs Sintetis, Ragam Motif, & Penyelesaian Tepi',
           ringkasanBab:
-            'Menganyam adalah teknik mengaitkan atau menyilangkan (tumpang-tindih) helaian bahan lentur secara bergantian membentuk benda hias atau fungsional.',
+            'Menganyam adalah teknik mengaitkan atau menyilangkan (tumpang-tindih) helaian lungsi dan pakan bahan lentur secara bergantian membentuk benda hias atau fungsional.',
           materiDetail: [
             'Bahan Alami Anyaman: daun pandan, rotan, bambu, mendong, dan eceng gondok. Sebelum dianyam wajib direndam air atau dijemur sesuai aturan agar LENTUR, lemas, dan tidak mudah patah.',
-            'Bahan Sintetis (Buatan): kertas warna, pita satin, tali plastik, dan benang.',
-            'Ragam Motif & Arah Sumbu: motif polos, kepang, berlubang, geometris, dan bunga. Berdasarkan arah sumbu: anyaman tunggal, anyaman ganda, dan anyaman tiga sumbu.',
-            'Penyelesaian Tepi (Finishing): melipat, menyelipkan, atau mengikat tepi helaian agar susunan anyaman terkunci kuat dan tidak mudah terurai. Agar bernilai jual tinggi dapat ditambah pita, manik-manik, atau sentuhan cat.',
-            'Contoh Suvenir Anyaman Praktis: tatakan gelas (coaster), tempat pensil, gantungan kunci, dan tas mini.'
+            'Bahan Sintetis (Buatan): kertas warna, pita satin, tali plastik, dan benang sintetis.',
+            'Ragam Motif & Arah Sumbu (persilangan lungsi dan pakan): motif polos (sasag/bilik), kepang, berlubang, geometris, dan bunga. Berdasarkan arah sumbu: anyaman tunggal, anyaman ganda, dan anyaman tiga sumbu.',
+            'Penyelesaian Tepi (Finishing): melipat, menyelipkan, atau mengikat tepi helaian agar susunan anyaman terkunci kuat dan tidak mudah terurai. Agar bernilai jual tinggi dapat ditambah hiasan pita, manik-manik, atau sentuhan cat.',
+            'Contoh Suvenir Anyaman Praktis: tatakan gelas (coaster), tempat pensil, gantungan kunci, dan tas mini. Membina ketelitian, kesabaran, kreativitas, dan rasa bangga terhadap kerajinan Nusantara.'
           ],
           contohNyata: [
             {
               judul: 'Perbedaan Makrame (Bab 2) vs Anyaman (Bab 3)',
-              isi: 'Makrame = mengikat & menyimpul untaian tali | Anyaman = menyilangkan tumpang-tindih helaian bahan lentur.'
+              isi: 'Makrame = mengikat & menyimpul untaian tali | Anyaman = menyilangkan tumpang-tindih helaian lungsi dan pakan bahan lentur.'
             }
           ],
           rumusAtauAturan: [
@@ -1260,10 +1300,10 @@ export const SUBJECTS: SubjectInfo[] = [
         }
       ],
       poinKunci: [
-        'Warna primer: merah, biru, kuning; Tekstur semu = terlihat kasar pada lukisan tetapi halus saat diraba.',
+        'Warna primer: merah (hangat), biru (tenang), kuning; Tekstur semu = terlihat kasar pada lukisan tetapi halus saat diraba.',
         'Penataan Ritme: Repetisi (berulang sama), Transisi/Gradasi (bertahap), Oposisi/Berselang (kontras/bergantian); Emphasis = pusat perhatian.',
         'Makrame: Ikatan (tali ke penyangga lewat simpul kepala) vs Simpul (tunggal, ganda/datar, rantai); panjang tali 4–8× panjang karya jadi.',
-        'Anyaman: menyilangkan bahan alami (pandan, rotan, bambu, mendong, eceng gondok) atau sintetis (kertas, pita, plastik).'
+        'Anyaman: menyilangkan lungsi & pakan bahan alami (pandan, rotan, bambu, mendong, eceng gondok) atau sintetis (kertas, pita, plastik).'
       ],
       rumusAturan: [
         'Panjang tali makrame = 4–8 × panjang karya jadi.',
@@ -1280,9 +1320,14 @@ export const SUBJECTS: SubjectInfo[] = [
           url: 'https://buku.kemdikbud.go.id/katalog/buku-panduan-guru-seni-rupa-untuk-sdmi-kelas-vi'
         },
         {
-          title: 'Portal Buku Seni Budaya Kemendikbud',
-          publisher: 'Kemendikbudristek RI',
-          url: 'https://buku.kemdikbud.go.id/'
+          title: 'Portal Direktorat Sekolah Dasar Kemendikbudristek',
+          publisher: 'Direktorat SD Kemendikbudristek RI',
+          url: 'https://ditpsd.kemdikbud.go.id/'
+        },
+        {
+          title: 'Warisan Kriya Anyaman & Budaya Nusantara',
+          publisher: 'Direktorat Jenderal Kebudayaan Kemendikbudristek',
+          url: 'https://warisanbudaya.kemdikbud.go.id/'
         }
       ]
     }
