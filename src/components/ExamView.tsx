@@ -484,8 +484,8 @@ export const ExamView: React.FC<ExamViewProps> = ({
           </div>
 
           {/* Question Text */}
-          <div className="text-base sm:text-lg font-semibold text-[#181a1f] leading-relaxed whitespace-pre-line">
-            <RichText text={currentQuestion.question} />
+          <div className="text-base sm:text-lg font-semibold text-[#181a1f] leading-relaxed">
+            <RichText text={currentQuestion.question} className="whitespace-pre-line" />
           </div>
 
           {/* Options A B C D */}

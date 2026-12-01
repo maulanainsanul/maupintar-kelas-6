@@ -5,131 +5,131 @@ export const BAHASA_INDONESIA_QUESTIONS: ExamQuestion[] = [
     id: 'bahasa-indonesia-1',
     number: 1,
     question:
-      'Dalam Bab 1 Buku Bahasa Indonesia Kelas VI ("Bangga Menjadi Anak Indonesia"), siswa menelaah unsur intrinsik cerita pendek. Unsur intrinsik yang berisi pesan moral atau nasihat kebaikan yang ingin disampaikan penulis kepada pembaca disebut ....',
+      'Bacalah cuplikan kisah "Aku Anak Indonesia" (Buku Bahasa Indonesia Kelas VI Bab 1):\n"Hana anak pindahan dari Kyoto yang awalnya ragu menggunakan bahasa Indonesia di sekolah barunya di Jakarta. Berkat dukungan teman-teman sekelas dan Bu Pertiwi, Hana akhirnya berani tampil membacakan puisi tentang keberanian dan persahabatan di depan kelas."\n\nUnsur intrinsik cerita yang berupa pesan moral atau nasihat kebaikan yang ingin disampaikan pengarang kepada pembaca melalui kisah Hana disebut ....',
     options: [
-      'amanat atau pesan moral',
-      'latar tempat dan waktu',
-      'alur maju atau mundur',
-      'penokohan tokoh utama'
+      'amanat atau pesan moral cerita',
+      'latar tempat dan waktu kejadian',
+      'alur maju atau alur campuran',
+      'penokohan sifat tokoh utama'
     ],
     correctIndex: 0,
     explanation:
-      'Unsur intrinsik cerpen meliputi tokoh, watak/penokohan, latar, alur, dan amanat. Amanat adalah pesan moral atau nasihat kebaikan yang ingin disampaikan penulis.'
+      'Amanat adalah pesan moral atau nasihat kebaikan yang ingin disampaikan penulis kepada pembaca (seperti sikap berani, ramah menerima teman baru, dan bangga berbahasa Indonesia).'
   },
   {
     id: 'bahasa-indonesia-2',
     number: 2,
     question:
-      'Kepala SD Negeri di Kabupaten Sidoarjo menerbitkan surat undangan rapat wali murid kelas VI lengkap dengan kop surat, nomor surat, perihal, tanda tangan, dan stempel sekolah. Ditinjau dari ciri dan bahasanya, surat tersebut termasuk jenis ....',
+      'Perhatikan tabel perbandingan dua jenis surat yang dipelajari pada Bab 1 Buku Bahasa Indonesia Kelas VI berikut:\n\n| Unsur Surat | Surat X | Surat Y |\n| :--- | :--- | :--- |\n| Kop & Nomor Surat | Ada (resmi lembaga) | Tidak ada |\n| Ragam Bahasa | Bahasa Indonesia baku | Bahasa santai akrab |\n| Contoh Pengirim | Kepala SD Negeri Sidoarjo | Sepupu dari luar kota |\n\nBerdasarkan ciri pada tabel tersebut, Surat X dan Surat Y secara berurutan adalah ....',
     options: [
-      'surat resmi menggunakan bahasa baku',
-      'surat pribadi menggunakan bahasa santai',
-      'catatan harian pribadi siswa',
-      'formulir pendaftaran lomba olahraga'
+      'surat pribadi dan surat dinas',
+      'surat resmi dan surat pribadi',
+      'formulir daftar dan surel resmi',
+      'surat edaran dan catatan harian'
     ],
-    correctIndex: 0,
+    correctIndex: 1,
     explanation:
-      'Surat resmi dikeluarkan oleh instansi/lembaga sehingga memiliki kop surat, nomor surat, perihal, tanda tangan, stempel, dan menggunakan bahasa Indonesia yang baku.'
+      'Surat resmi (Surat X) dikeluarkan lembaga dengan kop, nomor surat, perihal, dan bahasa baku; sedangkan surat pribadi (Surat Y) ditulis perorangan dengan bahasa akrab.'
   },
   {
     id: 'bahasa-indonesia-3',
     number: 3,
     question:
-      'Berbeda dengan surat dinas sekolah, apabila kamu menulis surat kepada sepupu yang tinggal di luar kota untuk menceritakan pengalaman liburan sekolah dengan bahasa yang santai dan akrab tanpa nomor surat, surat tersebut termasuk ....',
+      'Saat ingin mengirim surat elektronik (surel / e-mail) kepada wali kelas VI untuk meminta izin tidak masuk sekolah karena sakit, bagian penting pada kotak "Subjek / Subject" surel sebaiknya diisi dengan ....',
     options: [
-      'surat pribadi',
-      'surat resmi lembaga',
-      'surat edaran dinas',
-      'formulir keanggotaan'
+      'seluruh isi cerita liburan panjang keluarga',
+      'alamat lengkap rumah teman satu bangku',
+      'judul singkat maksud pesan secara jelas',
+      'daftar nama seluruh siswa di kelas enam'
     ],
-    correctIndex: 0,
+    correctIndex: 2,
     explanation:
-      'Surat pribadi ditulis perorangan untuk teman atau keluarga menggunakan bahasa akrab dan santai tanpa kop maupun nomor surat resmi.'
+      'Bagian subjek pada surel berfungsi menuliskan judul atau maksud pesan secara singkat dan jelas (misalnya: Permohonan Izin Tidak Masuk Sekolah - Nama Siswa).'
   },
   {
     id: 'bahasa-indonesia-4',
     number: 4,
     question:
-      'Ketika mendaftar sebagai anggota perpustakaan daerah, siswa diminta mengisi lembar isian resmi berisi nama lengkap, alamat, dan data diri secara jujur. Pada kolom "Tempat, Tanggal Lahir", cara penulisan yang paling baku dan tepat pada formulir adalah ....',
+      'Ketika mendaftar sebagai anggota Perpustakaan Daerah Kabupaten Sidoarjo, siswa diminta mengisi formulir pendaftaran yang memuat kolom nama lengkap, tempat tanggal lahir, dan alamat. Penulisan kolom "Tempat, Tanggal Lahir" yang paling baku dan tepat adalah ....',
     options: [
-      'Sidoarjo, 14 Mei 2014',
-      'sda/14-05-14',
-      'dekat alun-alun sidoarjo, mei',
-      'Sidoarjo, bulan kelima dua ribu empat belas'
+      'sda/14-05-2014 (singkat)',
+      'dekat alun-alun sidoarjo',
+      'sidoarjo bulan kelima 14',
+      'Sidoarjo, 14 Mei 2014'
     ],
-    correctIndex: 0,
+    correctIndex: 3,
     explanation:
-      'Pengisian formulir resmi pada kolom Tempat, Tanggal Lahir harus ditulis lengkap dan baku tanpa singkatan tidak resmi, misalnya: Sidoarjo, 14 Mei 2014.'
+      'Pengisian formulir resmi pada kolom Tempat, Tanggal Lahir ditulis lengkap tanpa singkatan tidak baku, misalnya: Sidoarjo, 14 Mei 2014.'
   },
   {
     id: 'bahasa-indonesia-5',
     number: 5,
     question:
-      'Dalam Bab 2 ("Musisi Indonesia di Pentas Dunia"), siswa membaca artikel biografi tokoh berprestasi lalu memetakan gagasan pokok di tengah serta menghubungkannya ke subtopik penting menggunakan bagan bercabang. Bagan ringkasan informasi tersebut dinamakan ....',
+      'Bacalah cuplikan biografi tokoh pada Bab 2 Buku Bahasa Indonesia Kelas VI ("Musisi Indonesia di Pentas Dunia") berikut:\n"Joey Alexander mulai belajar bermain piano secara otodidak sejak usia enam tahun. Pada usia sebelas tahun, pianis muda asal Indonesia ini tampil memukau dan masuk nominasi Grammy Awards di Amerika Serikat."\n\nUntuk merangkum gagasan pokok tentang prestasi Joey Alexander dalam bagan bercabang dengan topik utama di bagian tengah, siswa sebaiknya membuat ....',
     options: [
-      'peta pikiran (mind map)',
-      'daftar pustaka buku',
-      'salinan naskah dialog',
-      'formulir daftar hadir'
+      'peta pikiran (mind map) bercabang',
+      'daftar pustaka buku referensi',
+      'salinan naskah dialog drama',
+      'formulir daftar hadir peserta'
     ],
     correctIndex: 0,
     explanation:
-      'Peta pikiran (mind map) adalah bagan bercabang yang menempatkan topik utama di tengah dan menghubungkannya ke gagasan-gagasan penting agar mudah dipahami.'
+      'Peta pikiran (mind map) adalah bagan bercabang yang menempatkan gagasan utama di tengah lalu menghubungkannya ke subtopik penting dari teks biografi.'
   },
   {
     id: 'bahasa-indonesia-6',
     number: 6,
     question:
-      'Untuk menggali informasi secara langsung dari seorang perajin batik tulis Sidoarjo mengenai sejarah usahanya, siswa menyusun daftar pertanyaan wawancara berdasarkan pedoman enam kata tanya. Akronim pedoman daftar pertanyaan wawancara tersebut adalah ....',
+      'Dalam mempersiapkan wawancara dengan perajin Batik Tulis Jetis khas Sidoarjo mengenai sejarah berdirinya sentra batik, siswa menyusun enam kata tanya pokok agar informasi yang diperoleh lengkap. Akronim pedoman daftar pertanyaan wawancara tersebut adalah ....',
     options: [
-      'ADIKSIMBA (Apa, Di mana, Kapan, Siapa, Mengapa, Bagaimana)',
       'SPOK (Subjek, Predikat, Objek, Keterangan)',
-      'EYD (Ejaan Bahasa Indonesia yang Disempurnakan)',
-      'KBBI (Kamus Besar Bahasa Indonesia)'
+      'ADIKSIMBA (Apa, Di mana, Kapan, Siapa, Mengapa, Bagaimana)',
+      'KBBI (Kamus Besar Bahasa Indonesia Resmi)',
+      'EYD (Ejaan Bahasa Indonesia yang Disempurnakan)'
     ],
-    correctIndex: 0,
+    correctIndex: 1,
     explanation:
-      'Pedoman menyusun pertanyaan wawancara adalah ADIKSIMBA: Apa, Di mana, Kapan, Siapa, Mengapa, dan Bagaimana.'
+      'Pedoman menyusun pertanyaan wawancara lengkap adalah ADIKSIMBA: Apa, Di mana, Kapan, Siapa, Mengapa, dan Bagaimana.'
   },
   {
     id: 'bahasa-indonesia-7',
     number: 7,
     question:
-      'Perhatikan kalimat tanya berikut: "Selamat pagi, Pak. Kapan Bapak mulai merintis usaha kerajinan batik Sidoarjo ini, dan bagaimana cara menjaga kualitas warnanya?" Dalam kegiatan wawancara, orang yang berperan menjawab pertanyaan tersebut disebut ....',
+      'Perhatikan kutipan wawancara berikut:\n"Selamat pagi, Pak. Kapan Bapak mulai merintis usaha kerajinan batik Sidoarjo ini, dan bagaimana cara menjaga ketahanan warnanya?"\n\nDalam kegiatan wawancara tersebut, pihak yang bertugas menjawab pertanyaan serta memberikan informasi fakta karena keahlian atau pengalamannya disebut ....',
     options: [
-      'narasumber',
-      'pewawancara',
-      'pengarang cerita',
-      'moderator debat'
+      'pewawancara pencatat dialog',
+      'pengarang cerita rakyat fiksi',
+      'narasumber pemberi informasi',
+      'moderator pembaca tata tertib'
     ],
-    correctIndex: 0,
+    correctIndex: 2,
     explanation:
-      'Orang yang ahli atau mengetahui peristiwa dan bertugas memberi informasi dalam wawancara disebut narasumber, sedangkan yang bertanya disebut pewawancara.'
+      'Orang yang ahli atau mengalami peristiwa dan bertugas memberi informasi dalam wawancara disebut narasumber, sedangkan yang bertanya disebut pewawancara.'
   },
   {
     id: 'bahasa-indonesia-8',
     number: 8,
     question:
-      'Pada Bab 3 ("Taman Nasional dan Situs Warisan Dunia"), siswa mempelajari ragam cerita rakyat Nusantara. Cerita rakyat yang diyakini masyarakat pernah terjadi pada masa lampau dan berkaitan dengan asal-usul suatu tempat (seperti Sangkuriang dan Danau Toba) disebut ....',
+      'Pada Bab 3 Buku Bahasa Indonesia Kelas VI ("Taman Nasional dan Situs Warisan Dunia"), siswa mengenal ragam cerita rakyat Nusantara. Cerita rakyat yang diyakini masyarakat pernah terjadi pada masa lampau serta berkaitan dengan asal-usul suatu tempat (seperti Sangkuriang dan Danau Toba) disebut ....',
     options: [
-      'legenda',
-      'fabel',
-      'mite',
-      'biografi'
+      'fabel cerita hewan',
+      'mite cerita gaib',
+      'biografi kisah tokoh',
+      'legenda asal tempat'
     ],
-    correctIndex: 0,
+    correctIndex: 3,
     explanation:
-      'Legenda adalah cerita rakyat yang dianggap pernah terjadi pada masa lampau dan sering dikaitkan dengan asal-usul terjadinya suatu tempat.'
+      'Legenda adalah cerita rakyat yang dianggap pernah terjadi pada masa lampau dan berkaitan dengan asal-usul suatu tempat atau tokoh daerah.'
   },
   {
     id: 'bahasa-indonesia-9',
     number: 9,
     question:
-      'Sedangkan cerita rakyat yang berkaitan erat dengan kepercayaan terhadap dewa, roh halus, atau kekuatan gaib serta dianggap suci oleh masyarakat pendukungnya disebut ....',
+      'Sedangkan cerita rakyat tradisional yang isinya berkaitan erat dengan kepercayaan terhadap dewa-dewi, roh halus, atau kekuatan gaib serta dianggap suci oleh masyarakat pendukungnya disebut ....',
     options: [
       'mite atau mitos',
       'fabel dunia hewan',
-      'surat pribadi sahabat',
+      'surat pribadi keluarga',
       'teks eksplanasi ilmiah'
     ],
     correctIndex: 0,
@@ -140,14 +140,14 @@ export const BAHASA_INDONESIA_QUESTIONS: ExamQuestion[] = [
     id: 'bahasa-indonesia-10',
     number: 10,
     question:
-      'Kisah "Si Kancil dan Buaya" serta "Kura-Kura dan Kelinci" sangat digemari siswa SD karena tokoh-tokohnya berupa binatang yang dapat berbicara, berpikir, dan berperilaku layaknya manusia. Jenis cerita rakyat tersebut dinamakan ....',
+      'Kisah "Si Kancil dan Buaya" serta "Kura-Kura dan Kelinci" sangat digemari anak sekolah dasar karena tokoh-tokohnya berupa binatang yang dapat berbicara, berpikir, dan berinteraksi layaknya manusia. Jenis cerita rakyat tersebut dinamakan ....',
     options: [
-      'fabel',
-      'mite',
-      'legenda',
-      'laporan pengamatan'
+      'mite kisah gaib',
+      'fabel cerita hewan',
+      'legenda asal tempat',
+      'laporan hasil amatan'
     ],
-    correctIndex: 0,
+    correctIndex: 1,
     explanation:
       'Fabel adalah cerita fiksi dengan tokoh hewan yang berperilaku seperti manusia untuk menyampaikan pesan moral.'
   },
@@ -155,14 +155,14 @@ export const BAHASA_INDONESIA_QUESTIONS: ExamQuestion[] = [
     id: 'bahasa-indonesia-11',
     number: 11,
     question:
-      'Cerita rakyat "Bawang Merah dan Bawang Putih" serta "Timun Mas" merupakan cerita khayalan yang bertujuan menghibur sekaligus menanamkan pesan budi pekerti kepada pembacanya. Kedua cerita rakyat tersebut termasuk jenis ....',
+      'Cerita rakyat "Bawang Merah dan Bawang Putih" serta "Timun Mas" merupakan kisah khayalan turun-temurun yang bertujuan menghibur sekaligus menanamkan pesan budi pekerti kepada pembacanya. Kedua cerita rakyat tersebut termasuk jenis ....',
     options: [
+      'teks eksplanasi ilmiah alam',
+      'laporan hasil wawancara tokoh',
       'dongeng rakyat Nusantara',
-      'teks eksplanasi ilmiah',
-      'laporan hasil wawancara',
-      'surat resmi pemerintahan'
+      'surat resmi kedinasan negara'
     ],
-    correctIndex: 0,
+    correctIndex: 2,
     explanation:
       'Bawang Merah dan Bawang Putih serta Timun Mas termasuk dongeng rakyat Nusantara yang sarat pesan budi pekerti.'
   },
@@ -170,44 +170,44 @@ export const BAHASA_INDONESIA_QUESTIONS: ExamQuestion[] = [
     id: 'bahasa-indonesia-12',
     number: 12,
     question:
-      'Dalam kisah "Malin Kundang" dari Sumatra Barat, diceritakan seorang anak yang durhaka dan tidak mengakui ibu kandungnya yang miskin sehingga mendapat akibat buruk. Nilai moral utama yang dapat dipetik dari kisah tersebut adalah ....',
+      'Dalam kisah legenda "Malin Kundang" dari Sumatra Barat, diceritakan seorang anak perantau yang menjadi kaya raya tetapi durhaka tidak mau mengakui ibu kandungnya yang tua dan miskin sehingga mendapat petaka. Nilai moral utama yang dapat dipetik siswa dari kisah tersebut adalah ....',
     options: [
-      'kewajiban menghormati dan berbakti kepada kedua orang tua',
-      'kesombongan ketika sudah memiliki harta kekayaan berlimpah',
+      'kesombongan saat sudah memiliki harta kekayaan berlimpah',
       'kebiasaan melupakan keluarga setelah pergi merantau jauh',
-      'keberanian membantah nasihat ibu di hadapan banyak orang'
+      'keberanian membantah nasihat ibu di depan banyak orang',
+      'kewajiban menghormati dan berbakti kepada orang tua'
     ],
-    correctIndex: 0,
+    correctIndex: 3,
     explanation:
-      'Legenda Malin Kundang menanamkan nilai moral tentang kewajiban berbakti dan tidak durhaka kepada orang tua.'
+      'Legenda Malin Kundang menanamkan nilai moral tentang kewajiban berbakti, menghormati, dan tidak durhaka kepada orang tua.'
   },
   {
     id: 'bahasa-indonesia-13',
     number: 13,
     question:
-      'Di antara empat kalimat berikut mengenai Taman Nasional Komodo, pernyataan yang tergolong FAKTA karena dapat dibuktikan kebenarannya secara objektif adalah ....',
+      'Bacalah kutipan catatan perjalanan pada Bab 3 Buku Bahasa Indonesia Kelas VI tentang Taman Nasional Tanjung Puting:\n(1) Taman Nasional Tanjung Puting terletak di Semenanjung Kumai, Provinsi Kalimantan Tengah.\n(2) Tempat ini menjadi pusat rehabilitasi orangutan terbesar di dunia.\n(3) Menurut saya, perjalanan menyusuri sungai naik perahu klotok pasti lebih seru daripada pergi ke mal.\n(4) Sepertinya orangutan merasa paling senang jika disapa wisatawan.\n\nBerdasarkan tabel klasifikasi kalimat berikut, pernyataan yang termasuk FAKTA ditunjukkan oleh nomor ....\n\n| Nomor | Jenis Informasi | Ciri Kalimat |\n| :--- | :--- | :--- |\n| (1) & (2) | ... | Data tempat & status nyata terukur |\n| (3) & (4) | Opini | Mengandung kata "menurut saya / sepertinya" |',
     options: [
-      'Taman Nasional Komodo terletak di Provinsi Nusa Tenggara Timur dan ditetapkan sebagai situs warisan dunia UNESCO.',
-      'Menurut pendapat saya, berlibur ke Taman Nasional Komodo jauh lebih seru dibandingkan ke gunung mana pun.',
-      'Sepertinya komodo akan merasa sangat kesepian apabila tidak banyak wisatawan yang datang berkunjung.',
-      'Alangkah indahnya jika seluruh siswa kelas enam dapat menginap di Pulau Komodo setiap bulan.'
+      'kalimat (1) dan (2) karena memuat data nyata',
+      'kalimat (1) dan (3) karena menyebut perahu klotok',
+      'kalimat (2) dan (4) karena membahas orangutan',
+      'kalimat (3) dan (4) karena berisi pendapat pribadi'
     ],
     correctIndex: 0,
     explanation:
-      'Fakta berupa kenyataan dan data terukur yang dapat dibuktikan (lokasi di NTT dan penetapan UNESCO), sedangkan kalimat lainnya berisi pendapat atau dugaan (opini).'
+      'Kalimat (1) dan (2) berisi fakta yang dapat dibuktikan secara objektif (letak geografis dan status pusat rehabilitasi), sedangkan (3) dan (4) merupakan pendapat atau dugaan (opini).'
   },
   {
     id: 'bahasa-indonesia-14',
     number: 14,
     question:
-      'Perhatikan kalimat berikut: "Pada malam hari, angin laut berbisik lembut membelai dedaunan bakau di pesisir timur Sidoarjo." Gaya bahasa (majas) yang menggambarkan benda mati seolah-olah memiliki sifat atau perilaku seperti manusia tersebut adalah majas ....',
+      'Perhatikan kalimat deskripsi alam berikut: "Pada malam hari, angin laut berbisik lembut membelai pucuk dedaunan bakau di pesisir timur Sidoarjo." Gaya bahasa (majas) yang menggambarkan benda mati seakan-akan hidup dan berperilaku seperti manusia disebut ....',
     options: [
-      'majas personifikasi',
       'majas metafora',
+      'majas personifikasi',
       'majas hiperbola',
-      'majas asosiasi (simile)'
+      'majas asosiasi'
     ],
-    correctIndex: 0,
+    correctIndex: 1,
     explanation:
       'Majas personifikasi memberikan sifat atau perilaku manusia kepada benda mati atau alam ("angin berbisik lembut membelai dedaunan").'
   },
@@ -215,74 +215,74 @@ export const BAHASA_INDONESIA_QUESTIONS: ExamQuestion[] = [
     id: 'bahasa-indonesia-15',
     number: 15,
     question:
-      'Perhatikan kalimat langsung berikut: Ibu berkata, "Kamu harus belajar dengan giat sebelum ujian sekolah." Apabila kalimat tersebut diubah menjadi KALIMAT TIDAK LANGSUNG dengan kata ganti dan tanda baca yang benar, hasilnya adalah ....',
+      'Perhatikan kalimat langsung berikut:\nIbu berkata, "Kamu harus belajar dengan giat sebelum ujian sekolah."\n\nApabila kalimat tersebut diubah menjadi KALIMAT TIDAK LANGSUNG dengan penyesuaian kata ganti dan tanda baca yang baku, hasilnya adalah ....',
     options: [
-      'Ibu berkata bahwa aku harus belajar dengan giat sebelum ujian sekolah.',
       'Ibu berkata bahwa "Kamu harus belajar dengan giat sebelum ujian sekolah."',
       'Ibu berkata, aku harus belajar dengan giat sebelum ujian sekolah.',
+      'Ibu berkata bahwa aku harus belajar dengan giat sebelum ujian sekolah.',
       'Aku berkata bahwa ibu harus belajar dengan giat sebelum ujian sekolah.'
     ],
-    correctIndex: 0,
+    correctIndex: 2,
     explanation:
-      'Mengubah kalimat langsung menjadi kalimat tidak langsung dilakukan dengan menghilangkan tanda petik ("), menambahkan kata penghubung "bahwa", dan menyesuaikan kata ganti ("kamu" menjadi "aku").'
+      'Mengubah kalimat langsung ke tidak langsung dilakukan dengan menghilangkan tanda petik ("), menambah kata hubung "bahwa", dan menyesuaikan kata ganti ("kamu" menjadi "aku").'
   },
   {
     id: 'bahasa-indonesia-16',
     number: 16,
     question:
-      'Dalam Bab 4 Buku Bahasa Indonesia Kelas VI ("Jeda untuk Iklim"), siswa mempelajari teks yang menjelaskan proses terjadinya suatu fenomena alam, sosial, atau ilmiah secara runtut berdasarkan hubungan sebab dan akibat. Jenis teks yang menjawab pertanyaan "mengapa" dan "bagaimana" suatu peristiwa terjadi disebut ....',
+      'Dalam Bab 4 Buku Bahasa Indonesia Kelas VI ("Jeda untuk Iklim"), siswa membaca artikel tentang krisis iklim dan aksi pelajar menjaga Bumi. Jenis teks nonfiksi yang menjelaskan proses terjadinya suatu fenomena alam atau sosial secara runtut berdasarkan hubungan sebab-akibat ("mengapa" dan "bagaimana") disebut ....',
     options: [
-      'teks eksplanasi ilmiah',
       'teks fabel hewan',
-      'teks iklan penawaran',
-      'surat pribadi keluarga'
+      'teks iklan niaga',
+      'surat pribadi sahabat',
+      'teks eksplanasi ilmiah'
     ],
-    correctIndex: 0,
+    correctIndex: 3,
     explanation:
-      'Teks eksplanasi ilmiah menjelaskan proses sebab-akibat terjadinya suatu fenomena alam, sosial, atau ilmu pengetahuan secara runtut dan faktual.'
+      'Teks eksplanasi ilmiah menjelaskan proses sebab-akibat terjadinya suatu fenomena alam, sosial, atau ilmiah secara runtut dan faktual.'
   },
   {
     id: 'bahasa-indonesia-17',
     number: 17,
     question:
-      'Salah satu ciri utama yang membedakan teks eksplanasi ilmiah dengan karya fiksi seperti cerpen atau dongeng adalah sifat isi informasinya. Informasi yang disajikan di dalam teks eksplanasi wajib bersifat ....',
+      'Salah satu ciri pembeda utama antara teks eksplanasi ilmiah dengan cerita fiksi seperti dongeng atau legenda adalah sifat kebenaran isinya. Seluruh informasi yang disajikan di dalam teks eksplanasi ilmiah wajib bersifat ....',
     options: [
-      'faktual dan ilmiah berdasarkan kenyataan yang dapat dibuktikan',
-      'khayalan bebas dan rekaan imajinasi penulis cerita',
-      'dugaan subjektif tanpa data pendukung yang jelas',
-      'bujukan halus agar pembaca membeli barang dagangan'
+      'faktual dan ilmiah sesuai kenyataan terukur',
+      'khayalan bebas dan rekaan imajinasi penulis',
+      'dugaan pribadi tanpa data pendukung jelas',
+      'bujukan halus agar pembaca membeli barang'
     ],
     correctIndex: 0,
     explanation:
-      'Teks eksplanasi termasuk teks nonfiksi sehingga isinya harus bersifat faktual dan ilmiah berdasarkan kenyataan.'
+      'Teks eksplanasi tergolong teks nonfiksi sehingga isinya harus bersifat faktual dan ilmiah berdasarkan kenyataan.'
   },
   {
     id: 'bahasa-indonesia-18',
     number: 18,
     question:
-      'Struktur teks eksplanasi ilmiah tersusun secara sistematis agar pembaca mudah memahami proses terjadinya fenomena. Urutan tiga bagian struktur teks eksplanasi yang tepat adalah ....',
+      'Agar pembaca mudah memahami urutan sebab-akibat suatu peristiwa alam, teks eksplanasi ilmiah ditulis mengikuti tiga bagian struktur baku secara berurutan yaitu ....',
     options: [
-      'pernyataan umum -> deretan penjelas -> penutup/simpulan (interpretasi)',
       'orientasi -> komplikasi -> resolusi -> koda cerita',
-      'kop surat -> nomor surat -> isi surat -> tanda tangan',
-      'tujuan -> alat dan bahan -> langkah-langkah kerja'
+      'pernyataan umum -> deretan penjelas -> penutup/simpulan',
+      'kop surat -> nomor surat -> isi -> tanda tangan',
+      'tujuan -> alat dan bahan -> langkah kerja'
     ],
-    correctIndex: 0,
+    correctIndex: 1,
     explanation:
-      'Struktur teks eksplanasi terdiri atas: (1) Pernyataan Umum, (2) Deretan Penjelas (sebab-akibat), dan (3) Penutup/Simpulan (Interpretasi).'
+      'Struktur teks eksplanasi terdiri atas: (1) Pernyataan Umum, (2) Deretan Penjelas (rangkaian sebab-akibat), dan (3) Penutup/Simpulan (Interpretasi).'
   },
   {
     id: 'bahasa-indonesia-19',
     number: 19,
     question:
-      'Perhatikan kalimat eksplanasi berikut: "Pemanasan global terjadi ... meningkatnya gas rumah kaca di atmosfer akibat pembakaran bahan bakar fosil secara berlebihan." Kata hubung (konjungsi) yang paling tepat untuk menunjukkan hubungan SEBAB adalah ....',
+      'Perhatikan tabel jenis kata penghubung (konjungsi) dalam teks eksplanasi "Jeda untuk Iklim" berikut:\n\n| Fungsi Konjungsi | Contoh Kata Hubung |\n| :--- | :--- |\n| Menyatakan Sebab | ..., sebab |\n| Menyatakan Akibat | sehingga, maka |\n| Menyatakan Syarat | jika, apabila |\n\nUntuk melengkapi bagian kosong konjungsi sebab dalam kalimat: "Pemanasan global terjadi ... meningkatnya gas rumah kaca di atmosfer", kata yang paling tepat adalah ....',
     options: [
-      'karena',
-      'sehingga',
-      'maka',
-      'namun'
+      'kata hubung sehingga',
+      'kata hubung namun',
+      'kata hubung karena',
+      'kata hubung maka'
     ],
-    correctIndex: 0,
+    correctIndex: 2,
     explanation:
       'Konjungsi "karena" dan "sebab" berfungsi menyatakan hubungan sebab terjadinya suatu peristiwa.'
   },
@@ -290,14 +290,14 @@ export const BAHASA_INDONESIA_QUESTIONS: ExamQuestion[] = [
     id: 'bahasa-indonesia-20',
     number: 20,
     question:
-      'Perhatikan kalimat berikut: "Aliran sungai tersumbat tumpukan sampah plastik, ... air hujan meluap ke jalan raya di sekitar permukiman." Konjungsi yang tepat untuk menyatakan hubungan AKIBAT pada kalimat tersebut adalah ....',
+      'Bacalah kalimat eksplanasi lingkungan berikut: "Aliran sungai tersumbat tumpukan sampah plastik rumah tangga, ... air hujan meluap ke jalan raya di sekitar permukiman warga." Konjungsi yang tepat untuk menyatakan hubungan AKIBAT pada kalimat tersebut adalah ....',
     options: [
-      'sehingga',
-      'sebab',
-      'apabila',
-      'meskipun'
+      'kata hubung sebab',
+      'kata hubung apabila',
+      'kata hubung meskipun',
+      'kata hubung sehingga'
     ],
-    correctIndex: 0,
+    correctIndex: 3,
     explanation:
       'Konjungsi "sehingga" dan "maka" berfungsi menyatakan hubungan akibat dari peristiwa sebelumnya.'
   },
@@ -305,12 +305,12 @@ export const BAHASA_INDONESIA_QUESTIONS: ExamQuestion[] = [
     id: 'bahasa-indonesia-21',
     number: 21,
     question:
-      'Konjungsi "jika" dan "apabila" sering muncul pada bagian deretan penjelas dalam teks eksplanasi ilmiah. Fungsi utama penggunaan konjungsi "jika" dan "apabila" di dalam kalimat adalah untuk menyatakan ....',
+      'Perhatikan penggunaan kata hubung dalam kutipan kampanye "Jeda untuk Iklim" berikut: "Apabila anak-anak di seluruh dunia kompak mengurangi penggunaan plastik sekali pakai, maka timbunan sampah di lautan akan berkurang." Kata hubung "apabila" dan "jika" berfungsi menyatakan ....',
     options: [
-      'syarat atau kondisi terjadinya suatu peristiwa',
-      'tambahan informasi pelengkap pada paragraf',
-      'pertentangan antara dua keadaan yang berlawanan',
-      'simpulan akhir yang merangkum seluruh bacaan'
+      'syarat atau kondisi terjadinya peristiwa',
+      'tambahan informasi pelengkap pada kalimat',
+      'pertentangan antara dua hal berlawanan',
+      'simpulan akhir yang merangkum bacaan'
     ],
     correctIndex: 0,
     explanation:
@@ -320,52 +320,52 @@ export const BAHASA_INDONESIA_QUESTIONS: ExamQuestion[] = [
     id: 'bahasa-indonesia-22',
     number: 22,
     question:
-      'Perhatikan kalimat berikut: "Penanaman pohon bakau di pesisir Sidoarjo dapat menahan abrasi pantai. ..., hutan bakau juga menjadi habitat alami bagi ikan dan kepiting." Konjungsi penambah informasi yang tepat untuk melengkapi bagian rumpang tersebut adalah ....',
+      'Perhatikan paragraf eksplanasi berikut: "Penanaman pohon bakau di pesisir timur Sidoarjo dapat menahan abrasi pantai. ..., hutan bakau juga menjadi habitat alami bagi ikan dan kepiting." Konjungsi penambah informasi yang paling tepat melengkapi kalimat kedua adalah ....',
     options: [
-      'Selain itu',
       'Karena itu',
+      'Selain itu',
       'Sebaliknya',
       'Padahal'
     ],
-    correctIndex: 0,
+    correctIndex: 1,
     explanation:
-      'Konjungsi "Selain itu" dan "juga" berfungsi menambahkan informasi yang sejalan dengan kalimat sebelumnya.'
+      'Konjungsi "Selain itu" berfungsi menambahkan informasi yang sejalan dan mendukung kalimat sebelumnya.'
   },
   {
     id: 'bahasa-indonesia-23',
     number: 23,
     question:
-      'Perhatikan penggalan teks berikut: "Pelangi terjadi karena pembiasan cahaya matahari oleh butiran-butiran air hujan di langit. Cahaya matahari yang melewati tetesan air hujan akan dibelokkan sehingga terurai menjadi berbagai spektrum warna." Pertanyaan yang jawabannya terdapat pada paragraf tersebut adalah ....',
+      'Bacalah teks eksplanasi singkat berikut:\n"Pelangi terjadi karena pembiasan cahaya matahari oleh butiran-butiran air hujan di langit. Cahaya matahari yang melewati tetesan air hujan akan dibelokkan sehingga terurai menjadi tujuh spektrum warna indah."\n\nPertanyaan yang jawabannya terdapat secara tepat di dalam paragraf tersebut adalah ....',
     options: [
-      'Mengapa dan bagaimana proses terjadinya pelangi di langit?',
       'Siapakah ilmuwan penemu lampu pijar pertama di dunia?',
-      'Di manakah lokasi Taman Nasional Komodo berada?',
-      'Kapan waktu terbaik mengisi formulir pendaftaran perpustakaan?'
+      'Di manakah letak Taman Nasional Komodo dan Tanjung Puting?',
+      'Mengapa dan bagaimana proses terjadinya pelangi di langit?',
+      'Kapan waktu terbaik mengisi formulir pendaftaran sekolah?'
     ],
-    correctIndex: 0,
+    correctIndex: 2,
     explanation:
-      'Paragraf tersebut menjelaskan penyebab dan proses pembiasan cahaya yang menghasilkan pelangi (mengapa dan bagaimana pelangi terbentuk).'
+      'Paragraf tersebut menjelaskan penyebab dan proses pembiasan cahaya oleh butiran air hujan yang membentuk pelangi (mengapa dan bagaimana pelangi terjadi).'
   },
   {
     id: 'bahasa-indonesia-24',
     number: 24,
     question:
-      'Dalam meringkas informasi penting dari sebuah teks eksplanasi yang panjang, langkah terakhir yang tepat setelah menentukan topik utama dan menandai kata kunci sebab-akibat pada setiap paragraf adalah ....',
+      'Saat menyusun ringkasan dari sebuah artikel teks eksplanasi ilmiah yang terdiri atas beberapa paragraf, langkah akhir paling tepat setelah membaca keseluruhan teks dan menandai kata kunci sebab-akibat setiap paragraf adalah ....',
     options: [
-      'menyusun ringkasan singkat satu sampai dua kalimat per paragraf dengan kata sendiri',
-      'menyalin ulang seluruh kalimat dalam teks dari awal hingga akhir tanpa pengurangan',
-      'menghapus seluruh kata hubung sehingga antarkalimat tidak berkaitan',
-      'menambahkan cerita rekaan agar bacaan ilmiah terasa seperti dongeng'
+      'menyalin ulang seluruh kalimat teks dari awal sampai akhir',
+      'menghapus seluruh kata hubung sehingga antar kalimat terputus',
+      'menambahkan cerita khayalan agar bacaan terasa seperti fabel',
+      'merangkai kata kunci menjadi satu dua kalimat dengan kata sendiri'
     ],
-    correctIndex: 0,
+    correctIndex: 3,
     explanation:
-      'Meringkas teks dilakukan dengan merangkai kata kunci setiap paragraf menjadi satu sampai dua kalimat padu menggunakan bahasa sendiri tanpa mengubah makna asli.'
+      'Meringkas teks dilakukan dengan merangkai kata kunci tiap paragraf menjadi 1–2 kalimat padu menggunakan bahasa sendiri tanpa mengubah makna asli.'
   },
   {
     id: 'bahasa-indonesia-25',
     number: 25,
     question:
-      'Perhatikan pernyataan berikut: "Penggunaan plastik sekali pakai memberikan dampak buruk bagi kelestarian laut, sehingga masyarakat diimbau lebih hemat dalam memakai kemasan plastik." Sinonim kata "dampak" dan antonim kata "hemat" secara berurutan menurut KBBI adalah ....',
+      'Perhatikan kalimat berita lingkungan berikut: "Penggunaan plastik sekali pakai memberikan dampak buruk bagi kelestarian laut, sehingga pelajar diimbau lebih hemat memakai kemasan plastik." Sinonim kata "dampak" dan antonim kata "hemat" secara berurutan adalah ....',
     options: [
       'akibat dan boros',
       'sebab dan irit',
@@ -374,50 +374,50 @@ export const BAHASA_INDONESIA_QUESTIONS: ExamQuestion[] = [
     ],
     correctIndex: 0,
     explanation:
-      'Sinonim (persamaan makna) dari "dampak" adalah "akibat/pengaruh", sedangkan antonim (lawan kata) dari "hemat" adalah "boros".'
+      'Sinonim (persamaan makna) dari "dampak" adalah "akibat", sedangkan antonim (lawan kata) dari "hemat" adalah "boros".'
   },
   {
     id: 'bahasa-indonesia-26',
     number: 26,
     question:
-      'Dalam pemahaman kosakata bahasa Indonesia, makna kata dibedakan menjadi makna denotatif dan makna konotatif. Pengertian dari makna DENOTATIF yang paling tepat adalah ....',
+      'Dalam kaidah kosakata bahasa Indonesia, makna kata dibedakan menjadi makna denotatif dan makna konotatif. Pengertian dari makna DENOTATIF suatu kata menurut KBBI adalah ....',
     options: [
-      'makna kata yang sebenarnya atau lugas sesuai arti kamus',
-      'makna kiasan yang mengandung nilai rasa tambahan tertentu',
-      'makna tersembunyi yang hanya dimengerti pengarang lagu',
-      'makna kebalikan dari kata sifat yang sedang dibahas'
+      'makna kiasan yang mengandung nilai rasa tambahan',
+      'makna sebenarnya atau lugas sesuai arti di kamus',
+      'makna tersembunyi yang hanya dipahami pengarang',
+      'makna kebalikan dari kata sifat dalam kalimat'
     ],
-    correctIndex: 0,
+    correctIndex: 1,
     explanation:
-      'Makna denotatif adalah makna dasar yang sebenarnya atau lugas sesuai arti dalam Kamus Besar Bahasa Indonesia (KBBI).'
+      'Makna denotatif adalah makna dasar yang sebenarnya atau lugas sesuai arti kata di dalam Kamus Besar Bahasa Indonesia (KBBI).'
   },
   {
     id: 'bahasa-indonesia-27',
     number: 27,
     question:
-      'Perhatikan kalimat berikut: "Ibu menyiram bunga melati yang baru mekar di halaman depan rumah." Kata "bunga" pada kalimat tersebut mengandung makna denotatif karena bermakna ....',
+      'Perhatikan tabel contoh pasangan kalimat denotatif dan konotatif berikut:\n\n| Kata / Frasa | Kalimat Contoh | Jenis Makna |\n| :--- | :--- | :--- |\n| Bunga | Ibu menyiram bunga melati yang mekar di halaman. | ... |\n| Bunga desa | Siti menjadi bunga desa karena santun budi pekertinya. | Konotatif |\n\nMakna kata "bunga" pada kalimat pertama di atas tergolong makna denotatif karena mengacu langsung pada ....',
     options: [
-      'bagian tumbuhan yang indah dan akan menjadi buah',
-      'gadis tercantik yang paling dikagumi di sebuah desa',
-      'keuntungan tambahan dari simpanan uang di bank',
-      'kata-kata pujian yang diucapkan secara berlebihan'
+      'gadis tercantik yang paling dikagumi di desa',
+      'keuntungan tambahan dari simpanan uang bank',
+      'bagian tumbuhan indah yang akan menjadi buah',
+      'kata-kata pujian yang diucapkan berlebihan'
     ],
-    correctIndex: 0,
+    correctIndex: 2,
     explanation:
-      'Kata "bunga" pada kalimat tersebut merujuk langsung pada bagian tumbuhan (makna sebenarnya / denotatif).'
+      'Kata "bunga" pada kalimat "Ibu menyiram bunga melati" merujuk langsung pada bagian tumbuhan (makna sebenarnya / denotatif).'
   },
   {
     id: 'bahasa-indonesia-28',
     number: 28,
     question:
-      'Berbeda dengan makna denotatif, perhatikan kalimat berikut: "Siti menjadi bunga desa di kampungnya karena parasnya elok serta budi pekertinya sangat santun." Frasa "bunga desa" pada kalimat tersebut memiliki makna konotatif yang berarti ....',
+      'Perhatikan kembali tabel pada nomor sebelumnya! Pada kalimat "Siti menjadi bunga desa di kampungnya karena parasnya elok serta budi pekertinya sangat santun", ungkapan "bunga desa" mengandung makna konotatif yang berarti ....',
     options: [
-      'gadis tercantik yang dikagumi oleh warga di desanya',
-      'tanaman hias melati yang ditanam di kantor kepala desa',
-      'hadiah piala kebersihan lingkungan antar-RT',
-      'jenis tumbuhan langka yang hanya hidup di pegunungan'
+      'tanaman hias melati di kantor kepala desa',
+      'hadiah piala kebersihan antar warga desa',
+      'jenis tumbuhan langka di hutan pegunungan',
+      'gadis tercantik yang dikagumi di desanya'
     ],
-    correctIndex: 0,
+    correctIndex: 3,
     explanation:
       'Ungkapan konotatif (kiasan) "bunga desa" berarti gadis atau perempuan muda yang paling cantik dan dikagumi di desanya.'
   },
@@ -425,30 +425,30 @@ export const BAHASA_INDONESIA_QUESTIONS: ExamQuestion[] = [
     id: 'bahasa-indonesia-29',
     number: 29,
     question:
-      'Perhatikan kalimat berikut: "Pak Rudi adalah orang yang murah hati sehingga beliau sering membantu warga sekitar yang sedang mengalami kesusahan." Di antara empat kalimat di bawah ini, kalimat lain yang juga menggunakan ungkapan bermakna KONOTATIF (kiasan) adalah ....',
+      'Perhatikan kalimat contoh berikut: "Pak Rudi adalah orang yang murah hati sehingga sering membantu tetangga yang kesulitan." Di antara empat kalimat di bawah ini, kalimat lain yang juga mengandung ungkapan bermakna KONOTATIF (kiasan) adalah ....',
     options: [
-      'Meskipun meraih juara pertama olimpiade sains, Rani tetap rendah hati kepada semua temannya.',
-      'Ibu membeli dua ikat bayam hijau segar dan wortel di pasar tradisional pada pagi hari.',
-      'Adik menangis pelan karena ibu jari tangan kanannya tergigit semut merah di taman.',
-      'Air sungai mengalir tenang dari daerah hulu pegunungan menuju ke muara laut.'
+      'Meskipun meraih juara olimpiade sains, Rani tetap rendah hati kepada teman-temannya.',
+      'Ibu membeli dua ikat bayam hijau segar dan wortel di pasar pada pagi hari.',
+      'Adik menangis pelan karena ibu jari tangan kanannya tergigit semut di taman.',
+      'Air sungai mengalir jernih dari hulu pegunungan menuju ke muara laut luas.'
     ],
     correctIndex: 0,
     explanation:
-      'Ungkapan "murah hati" (suka memberi/menolong) dan "rendah hati" (tidak sombong) merupakan makna konotatif/kiasan, sedangkan tiga pilihan lainnya menggunakan makna sebenarnya (denotatif).'
+      'Ungkapan "murah hati" (dermawan) dan "rendah hati" (tidak sombong) bermakna konotatif/kiasan, sedangkan tiga kalimat lainnya bermakna denotatif.'
   },
   {
     id: 'bahasa-indonesia-30',
     number: 30,
     question:
-      'Perhatikan kalimat berikut: "Pemimpin kerajaan pada dongeng itu memerintah rakyatnya dengan tangan besi sehingga rakyat hidup penuh ketakutan." Ungkapan konotatif "tangan besi" dalam kalimat tersebut bermakna ....',
+      'Perhatikan kalimat berikut: "Pemimpin kerajaan dalam kisah dongeng itu memerintah rakyatnya dengan tangan besi sehingga penduduk hidup dalam ketakutan." Ungkapan konotatif "tangan besi" dalam kalimat tersebut bermakna ....',
     options: [
-      'memerintah dengan sikap yang keras, kejam, dan sewenang-wenang',
-      'membuat peralatan pertanian rakyat dari bahan logam besi baja',
+      'membuat peralatan pertanian rakyat dari bahan besi baja',
+      'memerintah dengan sikap keras, kejam, dan sewenang-wenang',
       'tangan buatan manusia yang seluruhnya terbuat dari besi tua',
-      'bekerja keras membanting tulang dari pagi hingga malam hari'
+      'bekerja keras membanting tulang sejak pagi hingga malam hari'
     ],
-    correctIndex: 0,
+    correctIndex: 1,
     explanation:
-      'Dalam KBBI, ungkapan konotatif "tangan besi" berarti tindakan atau pemerintahan yang sangat keras dan kejam (otoriter).'
+      'Menurut KBBI, ungkapan konotatif "tangan besi" bermakna tindakan atau pemerintahan yang sangat keras, kejam, dan otoriter.'
   }
 ];

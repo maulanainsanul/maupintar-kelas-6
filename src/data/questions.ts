@@ -6,8 +6,11 @@ import { IPAS_QUESTIONS } from './questions/ipas';
 import { MATEMATIKA_QUESTIONS } from './questions/matematika';
 import { PAI_QUESTIONS } from './questions/pai';
 import { PJOK_QUESTIONS } from './questions/pjok';
+import { PLH_QUESTIONS } from './questions/plh';
 import { PPKN_QUESTIONS } from './questions/ppkn';
+import { SENI_MUSIK_QUESTIONS } from './questions/seni-musik';
 import { SENI_RUPA_QUESTIONS } from './questions/seni-rupa';
+import { SENI_TARI_QUESTIONS } from './questions/seni-tari';
 
 export interface ExamQuestion {
   id: string;
@@ -27,6 +30,9 @@ export const QUESTIONS_BY_SUBJECT: Record<string, ExamQuestion[]> = {
   matematika: MATEMATIKA_QUESTIONS,
   pai: PAI_QUESTIONS,
   pjok: PJOK_QUESTIONS,
+  plh: PLH_QUESTIONS,
   ppkn: PPKN_QUESTIONS,
-  'seni-rupa': SENI_RUPA_QUESTIONS
+  'seni-musik': SENI_MUSIK_QUESTIONS,
+  'seni-rupa': SENI_RUPA_QUESTIONS,
+  'seni-tari': SENI_TARI_QUESTIONS
 };

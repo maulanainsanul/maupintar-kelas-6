@@ -88,7 +88,7 @@ export const PrintMateriModal: React.FC<PrintMateriModalProps> = ({
                 <Loader2 className="w-6 h-6 text-[#3b8526] animate-spin shrink-0" />
                 <div>
                   <p className="text-sm sm:text-base font-bold text-[#181a1f]">
-                    Menyusun 1 File PDF Seluruh 10 Mata Pelajaran...
+                    Menyusun 1 File PDF Seluruh {progressTotal || 13} Mata Pelajaran...
                   </p>
                   <p className="text-xs text-[#5a5d66]">
                     Memformat materi: <strong className="text-[#181a1f]">{progressSubjectName}</strong>{' '}
@@ -159,7 +159,10 @@ export const PrintMateriModal: React.FC<PrintMateriModalProps> = ({
               <div className="mc-panel-subtle p-3.5 space-y-2">
                 <p className="text-xs font-extrabold text-[#181a1f] flex items-center gap-1.5 uppercase tracking-wide">
                   <FileText className="w-4 h-4 text-[#3b8526]" />
-                  <span>Ringkasan Halaman 10 Mapel di Dalam File PDF:</span>
+                  <span>
+                    Ringkasan Halaman {generatedPdf.subjectSummaries.length} Mapel di Dalam File
+                    PDF:
+                  </span>
                 </p>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-xs">
                   {generatedPdf.subjectSummaries.map((item, idx) => (

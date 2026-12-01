@@ -5,12 +5,12 @@ export const PJOK_QUESTIONS: ExamQuestion[] = [
     id: 'pjok-1',
     number: 1,
     question:
-      'Dalam pembelajaran Bab 1 tentang Permainan Invasi, siswa berlatih variasi gerak dasar melempar dan menangkap bola. Variasi latihan di mana siswa berdiri membentuk barisan memanjang ke belakang, lalu siswa paling depan melempar bola ke belakang dan segera berlari berpindah menuju ujung barisan belakang disebut formasi ....',
+      'Dalam Bab 1 Buku PJOK Kelas VI Kemendikbud tentang Permainan Invasi, siswa berlatih variasi gerak dasar melempar dan menangkap bola. Variasi latihan di mana siswa berdiri memanjang ke belakang, lalu siswa paling depan melempar bola dan segera berlari menuju ujung barisan belakang disebut ....',
     options: [
-      'formasi berbanjar',
-      'formasi berpasangan diam di tempat',
-      'formasi lingkaran tetap tanpa berlari',
-      'formasi segitiga sama sisi di lapangan'
+      'formasi berbanjar aktif bergerak',
+      'formasi berpasangan diam tempat',
+      'formasi lingkaran tetap di tengah',
+      'formasi segitiga sama sisi tetap'
     ],
     correctIndex: 0,
     explanation:
@@ -20,14 +20,14 @@ export const PJOK_QUESTIONS: ExamQuestion[] = [
     id: 'pjok-2',
     number: 2,
     question:
-      'Sedangkan variasi melempar dan menangkap bola yang dilakukan dengan memegang bola menggunakan kedua tangan di atas kepala lalu melemparkannya lurus ke arah teman tanpa memantul ke tanah (lemparan atas kepala) bertujuan utama untuk melatih ....',
+      'Sedangkan variasi melempar dan menangkap bola yang dilakukan dengan memegang bola memakai kedua tangan di atas kepala lalu melemparkannya lurus ke arah teman tanpa memantul ke tanah (lemparan atas kepala) bertujuan utama melatih ....',
     options: [
-      'kekuatan otot lengan dan konsentrasi menangkap bola atas',
-      'kelenturan otot pinggang saat membungkuk ke bawah',
-      'keseimbangan tubuh saat berdiri dengan satu kaki',
-      'kecepatan menggiring bola menggunakan kaki bagian luar'
+      'kelenturan pinggang saat membungkuk bawah',
+      'kekuatan otot lengan dan tangkap bola atas',
+      'keseimbangan tubuh berdiri satu kaki',
+      'kecepatan menggiring bola kaki luar'
     ],
-    correctIndex: 0,
+    correctIndex: 1,
     explanation:
       'Lemparan dari atas kepala tanpa pantulan (overhead pass) melatih kekuatan otot lengan dan konsentrasi menangkap bola atas.'
   },
@@ -35,14 +35,14 @@ export const PJOK_QUESTIONS: ExamQuestion[] = [
     id: 'pjok-3',
     number: 3,
     question:
-      'Pada latihan variasi menggiring bola (dribbling) dalam permainan invasi, siswa menggiring bola sambil berlari berantai berbelok-belok mengitari deretan kerucut rintangan (cone). Latihan menggiring bola mengitari kerucut rintangan tersebut bermanfaat utama untuk melatih ....',
+      'Pada latihan menggiring bola (dribbling) permainan invasi, siswa kelas VI menggiring bola sambil berlari berbelok-belok mengitari deretan kerucut rintangan (cone) di lapangan sekolah. Latihan tersebut bermanfaat utama untuk melatih ....',
     options: [
-      'kelincahan bergerak dan kontrol bola saat berbelok arah',
-      'kekuatan otot punggung saat melakukan sikap lilin',
-      'ketepatan memukul kok bulu tangkis melewati net tinggi',
-      'keberanian melompati peti lompat senam lantai'
+      'kekuatan punggung melakukan sikap lilin',
+      'ketepatan memukul kok bulu tangkis tinggi',
+      'kelincahan gerak dan kontrol bola berbelok',
+      'keberanian melompati peti senam lantai'
     ],
-    correctIndex: 0,
+    correctIndex: 2,
     explanation:
       'Menggiring bola secara berbelok mengitari kerucut rintangan melatih kelincahan kaki dan kontrol bola saat mengubah arah.'
   },
@@ -50,27 +50,27 @@ export const PJOK_QUESTIONS: ExamQuestion[] = [
     id: 'pjok-4',
     number: 4,
     question:
-      'Dalam permainan bola tangan yang dimodifikasi di sekolah dasar (dengan ukuran lapangan lebih kecil dan aturan yang disederhanakan), tujuan utama modifikasi peraturan permainan tersebut adalah ....',
+      'Dalam pembelajaran permainan bola tangan yang dimodifikasi di sekolah dasar (ukuran lapangan diperkecil dan peraturan disederhanakan), tujuan utama guru memodifikasi aturan permainan tersebut adalah ....',
     options: [
-      'memudahkan penguasaan teknik dasar dan membuat semua siswa aktif bermain',
-      'membuat permainan menjadi sangat sulit sehingga hanya siswa tinggi yang bermain',
-      'menghilangkan kerja sama tim agar setiap siswa bermain sendiri-sendiri',
-      'membatasi waktu bermain menjadi satu menit saja di lapangan'
+      'membuat permainan sangat sulit bagi siswa baru',
+      'menghilangkan kerja sama antar anggota tim',
+      'membatasi waktu bermain menjadi satu menit saja',
+      'memudahkan teknik dasar dan semua siswa aktif'
     ],
-    correctIndex: 0,
+    correctIndex: 3,
     explanation:
-      'Modifikasi aturan permainan untuk tingkat sekolah dasar bertujuan memudahkan penguasaan gerak dasar serta mendorong partisipasi aktif seluruh siswa.'
+      'Modifikasi aturan permainan untuk tingkat SD bertujuan memudahkan penguasaan gerak dasar serta mendorong partisipasi aktif seluruh siswa.'
   },
   {
     id: 'pjok-5',
     number: 5,
     question:
-      'Pada Bab 2 tentang Permainan Net, siswa mempelajari empat teknik dasar permainan bola voli yaitu passing bawah, passing atas, servis bawah, dan servis atas. Teknik dasar bola voli yang dilakukan dengan kedua lengan lurus dirapatkan di depan badan untuk menerima servis lawan atau mengoper bola rendah adalah ....',
+      'Perhatikan tabel teknik dasar permainan bola voli pada Bab 2 Buku PJOK Kelas VI berikut:\n\n| No | Teknik Dasar Voli | Ciri Gerakan Utama |\n| :--- | :--- | :--- |\n| 1 | ... | Kedua lengan lurus rapat di depan badan untuk bola rendah |\n| 2 | Passing atas | Jari membentuk mangkuk di atas kepala untuk mengumpan |\n| 3 | Servis bawah | Pukulan awal dari bawah ayunan lengan untuk pemula |\n\nTeknik dasar bola voli nomor 1 untuk menerima servis lawan atau mengoper bola rendah adalah ....',
     options: [
       'passing bawah',
       'passing atas',
-      'servis atas menukik',
-      'smash keras di depan net'
+      'servis atas',
+      'smash keras'
     ],
     correctIndex: 0,
     explanation:
@@ -80,29 +80,29 @@ export const PJOK_QUESTIONS: ExamQuestion[] = [
     id: 'pjok-6',
     number: 6,
     question:
-      'Ketika melakukan teknik passing bawah pada permainan bola voli, posisi kedua lutut dan badan yang benar saat bola mengenai lengan bawah dekat pergelangan tangan adalah ....',
+      'Ketika Raka melakukan teknik passing bawah pada permainan bola voli, posisi kedua lutut dan badan yang paling benar saat bola mengenai lengan bawah dekat pergelangan tangan adalah ....',
     options: [
-      'kedua lutut sedikit ditekuk mengeper dan badan agak condong ke depan',
-      'kedua lutut dikunci lurus kaku dan badan condong jauh ke belakang',
-      'posisi badan duduk bersila di lantai lapangan dengan tangan terangkat',
-      'melompat tinggi ke atas sambil memukul bola dengan satu kepalan tangan'
+      'lutut dikunci kaku dan badan condong ke belakang',
+      'lutut sedikit ditekuk mengeper dan condong depan',
+      'badan duduk bersila di lapangan sambil tengadah',
+      'melompat tinggi lalu memukul pakai satu kepalan'
     ],
-    correctIndex: 0,
+    correctIndex: 1,
     explanation:
-      'Saat melakukan passing bawah, kedua lutut sedikit ditekuk mengeper dan badan condong ke depan untuk menjaga keseimbangan dan arah pantulan bola.'
+      'Saat melakukan passing bawah, kedua lutut sedikit ditekuk mengeper dan badan agak condong ke depan untuk menjaga keseimbangan.'
   },
   {
     id: 'pjok-7',
     number: 7,
     question:
-      'Sedangkan teknik bola voli yang dilakukan dengan membuka jari-jari kedua tangan membentuk setengah lingkaran seperti mangkuk di atas kepala untuk mendorong bola ke atas sebagai umpan bagi penyerang dinamakan ....',
+      'Sedangkan teknik dasar bola voli yang dilakukan dengan membuka jari-jari kedua tangan membentuk setengah lingkaran seperti mangkuk di atas kepala untuk mendorong bola ke atas sebagai umpan bagi penyerang dinamakan ....',
     options: [
-      'passing atas',
       'passing bawah',
       'servis bawah',
-      'blok pertahanan'
+      'passing atas',
+      'blok net atas'
     ],
-    correctIndex: 0,
+    correctIndex: 2,
     explanation:
       'Passing atas dilakukan dengan jari-jari terbuka membentuk mangkuk di atas kepala untuk mengumpan bola ke atas.'
   },
@@ -110,9 +110,14 @@ export const PJOK_QUESTIONS: ExamQuestion[] = [
     id: 'pjok-8',
     number: 8,
     question:
-      'Untuk mengawali permainan bola voli bagi pemula di tingkat sekolah dasar, teknik pukulan pertama dari belakang garis lapangan yang paling mudah dikuasai karena bola dipegang tangan non-dominan lalu dipukul dari bawah oleh ayunan tangan dominan adalah ....',
-    options: ['servis bawah', 'servis atas', 'smash tajam', 'passing atas'],
-    correctIndex: 0,
+      'Untuk mengawali permainan bola voli bagi siswa pemula di tingkat sekolah dasar, teknik pukulan pertama dari belakang garis lapangan yang paling mudah dikuasai karena bola dipegang tangan non-dominan lalu dipukul dari bawah adalah ....',
+    options: [
+      'servis atas',
+      'smash tajam',
+      'passing atas',
+      'servis bawah'
+    ],
+    correctIndex: 3,
     explanation:
       'Servis bawah paling mudah dipelajari pemula SD karena bola dipukul dari bawah oleh ayunan lengan dominan.'
   },
@@ -120,12 +125,12 @@ export const PJOK_QUESTIONS: ExamQuestion[] = [
     id: 'pjok-9',
     number: 9,
     question:
-      'Berbeda dengan servis bawah, pada teknik servis atas bola dilambungkan ke atas kepala lalu dipukul keras menggunakan telapak tangan dominan yang diayunkan dari belakang atas. Keunggulan hasil pukulan servis atas dalam permainan bola voli adalah ....',
+      'Berbeda dengan servis bawah, pada teknik servis atas bola dilambungkan ke atas kepala lalu dipukul keras memakai telapak tangan dominan yang diayunkan dari belakang atas. Keunggulan pukulan servis atas dalam bola voli adalah ....',
     options: [
-      'laju bola lebih keras, cepat, dan menukik tajam ke area lawan',
-      'bola melambung sangat pelan sehingga mudah ditangkap lawan',
-      'tidak memerlukan ketepatan waktu (timing) saat memukul bola',
-      'bola selalu bergulir menyusur tanah melewati bagian bawah net'
+      'laju bola lebih keras, cepat, dan menukik tajam',
+      'bola melambung pelan sehingga mudah ditangkap',
+      'tidak perlu ketepatan waktu saat memukul bola',
+      'bola bergulir menyusur tanah melewati bawah net'
     ],
     correctIndex: 0,
     explanation:
@@ -135,29 +140,29 @@ export const PJOK_QUESTIONS: ExamQuestion[] = [
     id: 'pjok-10',
     number: 10,
     question:
-      'Dalam permainan bola voli yang dimodifikasi di kelas enam, siswa diperbolehkan menangkap bola terlebih dahulu lalu melakukan passing atas atau passing bawah maksimal dua kali sentuhan sebelum menyeberangkan bola melewati net. Tujuan aturan modifikasi ini adalah ....',
+      'Dalam permainan bola voli yang dimodifikasi di kelas VI, siswa diperbolehkan menangkap bola dahulu lalu melakukan passing maksimal dua kali sentuhan sebelum menyeberangkan bola melewati net. Tujuan aturan modifikasi ini adalah ....',
     options: [
-      'membantu siswa menguasai teknik passing secara bertahap dan benar',
-      'melanggar seluruh peraturan resmi permainan bola voli internasional',
-      'menghentikan permainan setiap kali bola jatuh di lapangan sendiri',
-      'melatih tendangan kaki jarak jauh melewati jaring net tinggi'
+      'melanggar seluruh peraturan resmi bola voli dunia',
+      'membantu menguasai passing bertahap dan benar',
+      'menghentikan permainan setiap bola jatuh di tanah',
+      'melatih tendangan kaki jarak jauh melewati net'
     ],
-    correctIndex: 0,
+    correctIndex: 1,
     explanation:
-      'Aturan voli modifikasi membantu siswa menguasai teknik dasar passing bawah dan passing atas secara bertahap sebelum menuju permainan sesungguhnya.'
+      'Aturan voli modifikasi membantu siswa menguasai teknik dasar passing bawah dan passing atas secara bertahap.'
   },
   {
     id: 'pjok-11',
     number: 11,
     question:
-      'Pada Bab 3 tentang Permainan Lapangan (Rounders dan Bola Kasti), terdapat variasi gerak melempar bola yaitu lemparan melambung, mendatar, rendah, menggelinding menyusur tanah, serta lemparan khusus pelambung (pitcher). Lemparan bola yang arah lintasannya lurus cepat sejajar dada atau bahu disebut ....',
+      'Perhatikan tabel variasi gerak melempar bola dalam Bab 3 (Permainan Lapangan Rounders dan Bola Kasti) berikut:\n\n| Jenis Lemparan | Arah Lintasan Bola | Kegunaan Utama |\n| :--- | :--- | :--- |\n| Melambung | Tinggi ke atas membentuk parabola | Operan jarak jauh |\n| ... | Lurus cepat sejajar dada atau bahu | Mengoper cepat & mematikan pelari |\n| Menyusur tanah | Menggelinding rendah di rumput | Variasi operan bawah |\n\nNama lemparan yang arah lintasannya lurus cepat sejajar dada atau bahu pada tabel di atas adalah ....',
     options: [
-      'lemparan bola mendatar',
       'lemparan bola melambung tinggi',
       'lemparan bola menggelinding tanah',
-      'lemparan bola ke arah belakang'
+      'lemparan bola mendatar',
+      'lemparan bola ke belakang'
     ],
-    correctIndex: 0,
+    correctIndex: 2,
     explanation:
       'Lemparan bola mendatar memiliki arah lintasan lurus cepat sejajar dada atau bahu.'
   },
@@ -165,27 +170,27 @@ export const PJOK_QUESTIONS: ExamQuestion[] = [
     id: 'pjok-12',
     number: 12,
     question:
-      'Ketika seorang penjaga lapangan dalam permainan rounders atau kasti hendak menangkap bola yang datang menggelinding menyusur permukaan tanah dengan cepat, sikap tubuh dan posisi tangan yang paling tepat adalah ....',
+      'Ketika seorang penjaga lapangan dalam permainan rounders atau kasti hendak menangkap bola yang datang menggelinding cepat menyusur tanah, sikap tubuh dan posisi tangan yang paling tepat adalah ....',
     options: [
-      'badan jongkok atau membungkuk rendah dengan kedua telapak tangan dekat tanah menghadap depan',
-      'berdiri tegak lurus sambil mengangkat kedua tangan tinggi di atas kepala',
-      'melompat setinggi-tingginya ke udara dengan kedua mata terpejam rapat',
-      'membelakangi arah datangnya bola sambil berlari menuju tiang hinggap'
+      'berdiri tegak mengangkat tangan di atas kepala',
+      'melompat tinggi dengan kedua mata terpejam',
+      'membelakangi bola sambil lari ke tiang hinggap',
+      'jongkok rendah kedua tangan dekat tanah ke depan'
     ],
-    correctIndex: 0,
+    correctIndex: 3,
     explanation:
-      'Menangkap bola menyusur tanah dilakukan dengan posisi jongkok atau membungkuk rendah dan kedua telapak tangan terbuka menghadap arah datangnya bola di dekat tanah.'
+      'Menangkap bola menyusur tanah dilakukan dengan posisi jongkok atau membungkuk rendah dan kedua telapak tangan terbuka dekat tanah.'
   },
   {
     id: 'pjok-13',
     number: 13,
     question:
-      'Dalam teknik memukul bola pada permainan rounders atau bola kasti, sebelum mengayunkan tongkat pemukul ke arah datangnya bola yang dilempar pelambung, pemukul harus memegang gagang pemukul dengan cara yang benar yaitu ....',
+      'Dalam teknik memukul bola permainan rounders atau bola kasti, sebelum mengayunkan tongkat pemukul ke arah datangnya bola lemparan pelambung, siswa harus memegang gagang tongkat pemukul dengan cara yang benar yaitu ....',
     options: [
-      'kedua tangan memegang pegangan tongkat pemukul secara rapat dan berdekatan',
-      'memegang ujung atas pemukul dengan satu tangan saja sambil berlari',
-      'meletakkan pemukul di atas tanah lalu menendang bola dengan kaki',
-      'memegang bagian tengah pemukul dengan kedua tangan terpisah jauh'
+      'kedua tangan memegang pegangan secara rapat dekat',
+      'memegang ujung atas pemukul satu tangan sambil lari',
+      'meletakkan pemukul di tanah lalu menendang bola',
+      'memegang tengah pemukul dengan tangan terpisah jauh'
     ],
     correctIndex: 0,
     explanation:
@@ -195,52 +200,52 @@ export const PJOK_QUESTIONS: ExamQuestion[] = [
     id: 'pjok-14',
     number: 14,
     question:
-      'Latihan memukul bola secara mandiri dengan cara melambungkan bola ke atas menggunakan satu tangan sendiri lalu memukulnya menggunakan tongkat pemukul dengan tangan lainnya dalam pelajaran PJOK disebut latihan ....',
+      'Latihan memukul bola secara mandiri dengan melambungkan bola ke atas memakai satu tangan sendiri lalu memukulnya memakai tongkat pemukul dengan tangan lainnya dalam pelajaran PJOK kelas VI disebut latihan ....',
     options: [
-      'memukul bola yang dilambungkan sendiri (self-toss)',
-      'menangkap bola melambung dari arah atas kepala',
-      'melempar bola menggelinding di atas permukaan rumput',
-      'menggiring bola melewati kerucut rintangan di lapangan'
+      'menangkap bola melambung tinggi',
+      'memukul bola dilambungkan sendiri (self-toss)',
+      'melempar bola menggelinding atas rumput',
+      'menggiring bola melewati kerucut rintangan'
     ],
-    correctIndex: 0,
+    correctIndex: 1,
     explanation:
-      'Self-toss adalah latihan memukul mandiri dengan melambungkan bola ke atas oleh satu tangan sendiri kemudian memukulnya menggunakan tongkat pemukul.'
+      'Self-toss adalah latihan memukul mandiri dengan melambungkan bola ke atas oleh satu tangan sendiri lalu memukulnya menggunakan tongkat pemukul.'
   },
   {
     id: 'pjok-15',
     number: 15,
     question:
-      'Pada Bab 4 tentang Bela Diri Pencak Silat, setiap gerakan serangan maupun belaan diawali dengan sikap kaki menapak kuat yang disebut kuda-kuda. Teknik tendangan dalam pencak silat yang dilakukan dengan mengangkat lutut lalu meluruskan tungkai ke depan menggunakan pangkal jari-jari kaki bagian dalam sebagai perkenaan disebut ....',
+      'Pada Bab 4 tentang Bela Diri Pencak Silat, setiap gerakan diawali kuda-kuda yang kuat. Teknik tendangan pencak silat dengan mengangkat lutut lalu meluruskan tungkai ke depan menggunakan pangkal jari-jari kaki bagian dalam sebagai perkenaan disebut ....',
     options: [
-      'tendangan depan (tendangan lurus)',
-      'tendangan samping menggunakan sisi luar telapak kaki',
+      'tendangan samping sisi luar telapak',
       'tendangan belakang memutar tubuh penuh',
+      'tendangan depan (tendangan lurus)',
       'tendangan busur melengkung dari luar'
     ],
-    correctIndex: 0,
+    correctIndex: 2,
     explanation:
-      'Tendangan depan (tendangan lurus) dilakukan dengan meluruskan kaki ke depan dan mengenai sasaran menggunakan pangkal jari-jari kaki bagian dalam.'
+      'Tendangan depan (tendangan lurus) dilakukan dengan meluruskan kaki ke depan mengenai sasaran memakai pangkal jari-jari kaki.'
   },
   {
     id: 'pjok-16',
     number: 16,
     question:
-      'Sedangkan teknik tendangan pencak silat yang dilakukan dengan memosisikan badan miring ke samping lalu meluruskan tungkai kaki ke arah samping menggunakan bagian pisau kaki (sisi luar telapak kaki) atau tumit sebagai perkenaan disebut ....',
+      'Sedangkan teknik tendangan pencak silat dengan memosisikan badan miring ke samping lalu meluruskan tungkai ke arah samping memakai bagian pisau kaki (sisi luar telapak kaki) atau tumit sebagai perkenaan disebut ....',
     options: [
-      'tendangan samping (tendangan T)',
       'tendangan depan lurus',
       'tendangan busur depan',
-      'tendangan lutut bawah'
+      'tendangan lutut bawah',
+      'tendangan samping (tendangan T)'
     ],
-    correctIndex: 0,
+    correctIndex: 3,
     explanation:
-      'Tendangan samping (tendangan T) dilakukan dengan sikap badan miring ke samping lalu meluruskan kaki ke samping dengan perkenaan pisau kaki (sisi luar telapak kaki) atau tumit.'
+      'Tendangan samping (tendangan T) dilakukan dengan sikap badan miring lalu meluruskan kaki ke samping memakai pisau kaki atau tumit.'
   },
   {
     id: 'pjok-17',
     number: 17,
     question:
-      'Dalam pencak silat, upaya membela diri menghindari serangan lawan tanpa mengadakan kontak fisik (tanpa menyentuh anggota tubuh lawan) disebut elakan. Apabila lawan melancarkan pukulan lurus mengarah ke bagian kepala atau dada atas, gerakan menghindar dengan cara merendahkan badan atau menekuk kedua lutut disebut ....',
+      'Perhatikan tabel jenis gerakan menghindar tanpa kontak fisik (elakan) dalam Pencak Silat berikut:\n\n| Jenis Elakan | Arah Serangan Lawan | Cara Menghindar |\n| :--- | :--- | :--- |\n| ... | Pukulan mengarah ke kepala / dada atas | Merendahkan badan atau menekuk lutut |\n| Elakan atas | Sapuan mengarah ke kaki / lutut bawah | Melompat mengangkat kedua kaki |\n| Elakan samping | Serangan lurus dari arah depan | Menggeser badan ke kiri atau kanan |\n\nJenis elakan pada baris pertama tabel untuk menghindari pukulan lawan yang mengarah ke kepala atau dada atas adalah ....',
     options: [
       'elakan bawah',
       'elakan atas',
@@ -249,127 +254,127 @@ export const PJOK_QUESTIONS: ExamQuestion[] = [
     ],
     correctIndex: 0,
     explanation:
-      'Elakan bawah dilakukan dengan merendahkan badan atau menekuk lutut untuk menghindari serangan lawan yang mengarah ke bagian atas tubuh (kepala/dada).'
+      'Elakan bawah dilakukan dengan merendahkan badan atau menekuk lutut untuk menghindari serangan lawan ke bagian atas tubuh.'
   },
   {
     id: 'pjok-18',
     number: 18,
     question:
-      'Sebaliknya, apabila lawan melancarkan sapuan atau tendangan rendah yang mengarah ke bagian kaki atau lutut bawah, jenis elakan yang paling tepat dilakukan pesilat dengan cara melompat mengangkat kedua kaki ke atas adalah ....',
+      'Berdasarkan tabel elakan pada nomor sebelumnya, apabila lawan melancarkan sapuan atau tendangan rendah ke arah kaki atau lutut bawah, jenis elakan paling tepat dengan cara melompat mengangkat kedua kaki ke atas adalah ....',
     options: [
-      'elakan atas',
       'elakan bawah',
-      'tangkisan buang samping',
-      'pukulan depan tebak'
+      'elakan atas',
+      'tangkisan samping',
+      'pukulan tebak'
     ],
-    correctIndex: 0,
+    correctIndex: 1,
     explanation:
-      'Elakan atas dilakukan dengan melompat mengangkat kedua kaki ke atas untuk menghindari serangan rendah yang mengarah ke bagian bawah tubuh.'
+      'Elakan atas dilakukan dengan melompat mengangkat kedua kaki ke atas untuk menghindari serangan rendah pada bagian bawah tubuh.'
   },
   {
     id: 'pjok-19',
     number: 19,
     question:
-      'Untuk menghindari serangan pukulan atau tendangan lurus dari arah depan, seorang pesilat menggeser posisi badan dan langkah kakinya ke arah kiri atau kanan dari lintasan serangan lawan. Gerakan bela diri tanpa kontak fisik tersebut dinamakan ....',
+      'Untuk menghindari serangan pukulan atau tendangan lurus dari arah depan tanpa menyentuh lawan, seorang pesilat menggeser posisi badan serta langkah kakinya ke sisi kiri atau kanan lintasan serangan lawan. Gerakan bela diri tersebut dinamakan ....',
     options: [
-      'elakan samping',
       'elakan bawah',
-      'tendangan busur belakang',
-      'tangkisan silang tinggi'
+      'tendangan belakang',
+      'elakan samping',
+      'tangkisan silang'
     ],
-    correctIndex: 0,
+    correctIndex: 2,
     explanation:
-      'Elakan samping dilakukan dengan memindahkan posisi badan ke sisi kiri atau kanan agar terhindar dari lintasan serangan lurus dari arah depan.'
+      'Elakan samping dilakukan dengan memindahkan posisi badan ke sisi kiri atau kanan agar terhindar dari lintasan serangan lurus.'
   },
   {
     id: 'pjok-20',
     number: 20,
     question:
-      'Dalam latihan kombinasi bela diri pencak silat, siswa berlatih memadukan gerakan tangkisan dengan pukulan balasan cepat. Kombinasi gerakan di mana lengan menangkis serangan dari dalam ke arah luar lalu segera disusul pukulan lurus menggunakan kepalan tangan disebut kombinasi ....',
+      'Dalam latihan kombinasi bela diri pencak silat, siswa memadukan gerakan tangkisan dari dalam ke arah luar untuk membendung serangan lawan lalu segera disusul pukulan lurus memakai kepalan tangan. Rangkaian gerakan tersebut adalah kombinasi ....',
     options: [
-      'tangkisan luar dilanjutkan pukulan depan tinju',
-      'elakan bawah dilanjutkan guling lenting ke depan',
-      'tendangan busur belakang dilanjutkan lompat kelinci',
-      'tangkisan kaki tutup depan dilanjutkan sikap meroda'
+      'elakan bawah disusul guling lenting depan',
+      'tendangan busur disusul lompat kelinci',
+      'tangkisan kaki tutup disusul sikap meroda',
+      'tangkisan luar disusul pukulan depan tinju'
     ],
-    correctIndex: 0,
+    correctIndex: 3,
     explanation:
-      'Kombinasi tangkisan luar dilanjutkan pukulan depan tinju memadukan tangkisan lengan dari dalam ke luar untuk membendung serangan diikuti pukulan balasan lurus ke depan.'
+      'Kombinasi tangkisan luar dilanjutkan pukulan depan tinju memadukan tangkisan lengan dari dalam ke luar diikuti pukulan balasan lurus.'
   },
   {
     id: 'pjok-21',
     number: 21,
     question:
-      'Pada Bab 5 tentang Gerak Dominan Senam Lantai, siswa mempelajari latihan bertahap untuk menguasai gerakan berdiri dengan kedua tangan (handstand), guling lenting, dan meroda. Sebelum mampu melakukan handstand secara mandiri, latihan dasar penguatan otot lengan dan bahu yang dilakukan siswa adalah ....',
+      'Pada Bab 5 tentang Gerak Dominan Senam Lantai, siswa berlatih bertahap menuju gerakan berdiri dengan kedua tangan (handstand). Sebelum melakukan handstand mandiri, latihan dasar penguatan otot lengan dan bahu yang tepat adalah ....',
     options: [
-      'berjalan maju bertumpu tangan, lompat kelinci, dan merangkak panggul tinggi',
-      'berlari jarak jauh mengelilingi lapangan sepak bola selama satu jam',
-      'melempar dan menangkap bola kasti secara berpasangan di tempat',
-      'melakukan servis atas bola voli melewati jaring net setinggi dua meter'
+      'berjalan maju bertumpu tangan dan lompat kelinci',
+      'berlari jarak jauh mengelilingi lapangan sepak bola',
+      'melempar dan menangkap bola kasti secara berpasangan',
+      'melakukan servis atas bola voli melewati net tinggi'
     ],
     correctIndex: 0,
     explanation:
-      'Latihan dasar bertahap menuju handstand meliputi berjalan maju bertumpu kedua tangan, lompat kelinci, serta merangkak dengan panggul diangkat tinggi untuk menguatkan otot lengan dan bahu.'
+      'Latihan dasar bertahap menuju handstand meliputi berjalan maju bertumpu tangan, lompat kelinci, dan merangkak panggul tinggi.'
   },
   {
     id: 'pjok-22',
     number: 22,
     question:
-      'Gerakan senam lantai di atas matras yang diawali dari sikap berdiri atau jongkok, lalu meletakkan kedua telapak tangan dan tengkuk di matras untuk menggulingkan badan ke DEPAN, kemudian melecutkan kedua kaki ke atas-depan hingga tubuh melenting mendarat berdiri tegak disebut ....',
+      'Perhatikan tabel gerakan dominan senam lantai berikut:\n\n| Nama Gerakan | Arah Putaran | Tumpuan Awal |\n| :--- | :--- | :--- |\n| ... | Mengguling ke depan lalu melenting | Kedua telapak tangan dan tengkuk |\n| Meroda (Cartwheel) | Memutar menyamping seperti roda | Kedua tangan dan kaki bergantian |\n\nGerakan senam lantai di atas matras yang menggulingkan badan ke DEPAN lalu melecutkan kedua kaki ke atas-depan hingga tubuh melenting berdiri tegak disebut ....',
     options: [
-      'guling lenting (neck spring)',
       'guling ke belakang (backward roll)',
+      'guling lenting (neck spring)',
       'gerak meroda menyamping (cartwheel)',
       'lompat kangkang melewati peti'
     ],
-    correctIndex: 0,
+    correctIndex: 1,
     explanation:
-      'Guling lenting (neck spring) dilakukan dengan menggulingkan badan ke DEPAN bertumpu tangan dan tengkuk, lalu saat panggul melewati atas kepala kedua kaki dilecutkan ke atas-depan hingga tubuh melenting berdiri.'
+      'Guling lenting (neck spring) dilakukan dengan mengguling ke depan bertumpu tangan dan tengkuk lalu melecutkan kaki hingga tubuh melenting berdiri.'
   },
   {
     id: 'pjok-23',
     number: 23,
     question:
-      'Sebagai latihan pengantar untuk melatih kekuatan lecutan kedua kaki pada gerakan guling lenting secara aman di atas matras, siswa kelas VI dapat melakukan latihan berpasangan dengan cara ....',
+      'Sebagai latihan pengantar untuk merasakan kekuatan lecutan kedua kaki pada gerakan guling lenting secara aman di atas matras, dua orang siswa kelas VI dapat melakukan latihan berpasangan dengan cara ....',
     options: [
-      'tidur telentang lalu melecutkan kedua kaki ke atas-depan sambil kedua tangan memegang pergelangan kaki teman yang berdiri',
-      'melompati punggung teman yang sedang berdiri tegak tanpa menggunakan alas matras',
-      'menarik baju teman dari belakang saat teman sedang berlari kencang di lapangan',
-      'mendorong bahu teman ke samping matras saat teman melakukan sikap berdiri satu kaki'
+      'melompati punggung teman tanpa alas matras sama sekali',
+      'menarik baju teman dari belakang saat berlari cepat',
+      'tidur telentang lalu melecutkan kaki pegang kaki teman',
+      'mendorong bahu teman ke samping saat berdiri satu kaki'
     ],
-    correctIndex: 0,
+    correctIndex: 2,
     explanation:
-      'Latihan berpasangan dari sikap telentang dengan memegang pergelangan kaki teman membantu siswa merasakan gerak lecutan pinggang dan kedua kaki ke atas-depan sebelum melakukan guling lenting penuh.'
+      'Latihan berpasangan telentang sambil memegang pergelangan kaki teman melatih gerak lecutan pinggang dan kedua kaki ke atas-depan.'
   },
   {
     id: 'pjok-24',
     number: 24,
     question:
-      'Gerakan senam lantai yang dilakukan dengan memutar tubuh ke samping menyerupai putaran roda menggunakan tumpuan kedua tangan dan kedua kaki secara bergantian (misalnya tangan kiri - tangan kanan - kaki kanan - kaki kiri) disebut gerakan ....',
+      'Gerakan senam lantai yang memutar tubuh ke samping menyerupai putaran roda menggunakan tumpuan kedua tangan dan kedua kaki secara bergantian (tangan kiri - tangan kanan - kaki kanan - kaki kiri) disebut gerakan ....',
     options: [
-      'meroda (cartwheel)',
       'guling depan (forward roll)',
       'sikap kapal terbang statis',
-      'loncat harimau melewati rintangan'
+      'loncat harimau rintangan',
+      'meroda (cartwheel)'
     ],
-    correctIndex: 0,
+    correctIndex: 3,
     explanation:
-      'Meroda (cartwheel) memutar tubuh ke arah samping dengan tumpuan kedua tangan dan kedua kaki yang mendarat secara bergantian menyerupai roda berputar.'
+      'Meroda (cartwheel) memutar tubuh ke arah samping dengan tumpuan kedua tangan dan kaki mendarat bergantian menyerupai roda.'
   },
   {
     id: 'pjok-25',
     number: 25,
     question:
-      'Bagi siswa pemula di kelas enam SD yang sedang belajar melakukan gerakan meroda di atas matras, tahapan latihan awal yang aman sebelum melakukannya secara penuh adalah ....',
+      'Bagi siswa pemula kelas VI SD yang sedang berlatih melakukan gerakan meroda di atas matras, tahapan latihan awal yang aman sebelum melakukannya secara mandiri dan penuh adalah ....',
     options: [
-      'meroda mengangkat pinggang dengan kedua lutut sedikit ditekuk serta dibantu teman atau guru',
-      'langsung melompat berputar di udara tanpa menyentuhkan tangan ke matras sama sekali',
-      'melakukan gerakan meroda di atas lantai keramik yang licin dan keras tanpa matras',
-      'menahan posisi kepala di bawah selama lima menit tanpa bantuan pengawas olahraga'
+      'meroda lutut sedikit ditekuk dengan bantuan teman/guru',
+      'langsung melompat berputar di udara tanpa sentuh matras',
+      'berlatih meroda di atas lantai keramik licin tanpa matras',
+      'menahan kepala di bawah selama lima menit tanpa pengawas'
     ],
     correctIndex: 0,
     explanation:
-      'Latihan bertahap bagi pemula dilakukan dengan mengangkat pinggang dan sedikit menekuk lutut serta mendapat bantuan pegangan teman atau pengawasan guru di atas matras.'
+      'Latihan bertahap bagi pemula dilakukan dengan mengangkat pinggang, sedikit menekuk lutut, serta mendapat bantuan pegangan teman atau guru.'
   },
   {
     id: 'pjok-26',
@@ -377,14 +382,14 @@ export const PJOK_QUESTIONS: ExamQuestion[] = [
     question:
       'Faktor keselamatan utama yang wajib diperhatikan oleh guru dan siswa sebelum melaksanakan praktik gerak dominan senam lantai seperti handstand, guling lenting, dan meroda adalah ....',
     options: [
-      'melakukan pemanasan cukup, memakai matras empuk, dan berlatih bertahap dengan pengawasan',
-      'langsung mempraktikkan gerakan tersulit tanpa pemanasan agar waktu cepat selesai',
-      'bercanda dan saling mendorong teman yang sedang melakukan tumpuan kedua tangan',
-      'menggunakan sepatu bola berpaku tajam saat berlatih di atas matras senam lantai'
+      'langsung praktik gerakan tersulit tanpa pemanasan dahulu',
+      'pemanasan cukup, memakai matras empuk, serta bertahap',
+      'bercanda dan saling mendorong teman saat bertumpu tangan',
+      'menggunakan sepatu bola berpaku tajam di atas matras'
     ],
-    correctIndex: 0,
+    correctIndex: 1,
     explanation:
-      'Keselamatan senam lantai menuntut pemanasan yang cukup, penggunaan matras empuk dan rata, serta latihan bertahap dalam pengawasan guru.'
+      'Keselamatan senam lantai menuntut pemanasan cukup, matras empuk dan rata, serta latihan bertahap dalam pengawasan guru.'
   },
   {
     id: 'pjok-27',
@@ -392,44 +397,44 @@ export const PJOK_QUESTIONS: ExamQuestion[] = [
     question:
       'Manfaat utama penguasaan gerakan berdiri dengan kedua tangan (handstand), guling lenting, dan meroda bagi kebugaran jasmani siswa kelas enam adalah meningkatkan ....',
     options: [
-      'kekuatan otot lengan bahu, kelenturan tubuh, keseimbangan, dan keberanian',
-      'kemampuan menyanyi dan bermain alat musik tradisional daerah Jawa',
-      'kecepatan menghitung soal perkalian pecahan dalam pelajaran matematika',
-      'daya tahan tidur siang lebih lama setelah pulang dari sekolah dasar'
+      'kemampuan menyanyi dan bermain alat musik daerah',
+      'kecepatan menghitung soal perkalian pecahan campuran',
+      'kekuatan otot lengan, kelenturan, dan keseimbangan',
+      'daya tahan tidur siang lebih lama setelah sekolah'
     ],
-    correctIndex: 0,
+    correctIndex: 2,
     explanation:
-      'Senam lantai bermanfaat melatih kekuatan otot lengan dan bahu, kelenturan, keseimbangan tubuh, serta menumbuhkan rasa percaya diri dan keberanian.'
+      'Senam lantai bermanfaat melatih kekuatan otot lengan dan bahu, kelenturan, keseimbangan tubuh, serta keberanian.'
   },
   {
     id: 'pjok-28',
     number: 28,
     question:
-      'Perhatikan perbedaan arah gerakan senam berikut: Pada gerakan guling lenting arah putaran tubuh bergerak ke depan, sedangkan pada gerakan meroda arah perputaran tubuh bergerak ke ....',
+      'Perhatikan perbedaan arah gerak senam lantai berikut: Pada gerakan guling lenting arah putaran tubuh bergerak lurus ke depan, sedangkan pada gerakan meroda arah perputaran tubuh bergerak ....',
     options: [
-      'ke samping kanan atau ke samping kiri seperti roda berputar',
-      'diam berputar di satu titik dengan bertumpu pada ujung kepala',
-      'melompat lurus tegak ke atas tanpa memutar posisi badan',
-      'mundur lurus ke belakang dengan posisi badan telungkup di matras'
+      'berputar di satu titik bertumpu ujung kepala',
+      'melompat lurus ke atas tanpa memutar badan',
+      'mundur ke belakang posisi badan telungkup',
+      'ke samping kanan atau kiri seperti putaran roda'
     ],
-    correctIndex: 0,
+    correctIndex: 3,
     explanation:
-      'Gerak guling lenting berputar ke arah depan lalu melentingkan tubuh, sedangkan meroda memutar tubuh ke arah samping kanan atau kiri.'
+      'Guling lenting berputar ke arah depan lalu melentingkan tubuh, sedangkan meroda memutar tubuh ke arah samping kanan atau kiri.'
   },
   {
     id: 'pjok-29',
     number: 29,
     question:
-      'Dalam rangkaian ujian praktik PJOK kelas enam, siswa diminta menggabungkan tiga gerakan pencak silat menjadi satu rangkaian jurus dasar yang harmonis, yaitu sikap kuda-kuda tengah -> tangkisan silang tinggi -> pukulan ketok. Sikap mental yang harus ditunjukkan siswa saat melakukan gerakan tersebut adalah ....',
+      'Dalam ujian praktik PJOK kelas VI, siswa diminta memperagakan rangkaian jurus dasar pencak silat yang harmonis: kuda-kuda tengah -> tangkisan silang tinggi -> pukulan ketok. Sikap mental yang harus ditunjukkan saat melakukan rangkaian tersebut adalah ....',
     options: [
-      'fokus, tenang, bertenaga, dan menjaga keseimbangan tubuh',
-      'tergesa-gesa sambil tertawa dan memandang ke arah luar lapangan',
-      'kaku tegang tanpa menekuk lutut pada saat membentuk kuda-kuda',
-      'mengarahkan pukulan keras langsung mengenai wajah teman sekelas'
+      'fokus, tenang, bertenaga, dan menjaga keseimbangan',
+      'tergesa-gesa sambil tertawa melihat ke luar lapangan',
+      'kaku tegang tanpa menekuk lutut saat kuda-kuda',
+      'mengarahkan pukulan keras tepat ke wajah teman'
     ],
     correctIndex: 0,
     explanation:
-      'Memperagakan jurus dasar pencak silat memerlukan konsentrasi fokus, sikap tenang, gerakan bertenaga, dan keseimbangan yang kokoh.'
+      'Memperagakan jurus dasar pencak silat memerlukan konsentrasi fokus, sikap tenang, bertenaga, dan keseimbangan yang kokoh.'
   },
   {
     id: 'pjok-30',
@@ -437,12 +442,12 @@ export const PJOK_QUESTIONS: ExamQuestion[] = [
     question:
       'Seluruh pembelajaran PJOK mulai dari permainan invasi, permainan net, permainan lapangan, pencak silat, hingga senam lantai bertujuan membentuk pelajar yang sehat jasmani sekaligus memiliki karakter luhur berupa ....',
     options: [
-      'sportivitas (fair play), kerja sama tim, disiplin, dan percaya diri',
-      'sifat egois yang selalu ingin menang sendiri dengan cara curang',
-      'rasa takut berlebihan untuk mencoba gerakan olahraga yang baru',
-      'kebiasaan meremehkan teman yang belum mahir berolahraga'
+      'sifat egois selalu ingin menang dengan cara curang',
+      'sportivitas, kerja sama tim, disiplin, dan percaya diri',
+      'rasa takut berlebihan untuk mencoba gerakan baru',
+      'kebiasaan meremehkan teman yang belum mahir olahraga'
     ],
-    correctIndex: 0,
+    correctIndex: 1,
     explanation:
       'Pendidikan jasmani membina kesehatan fisik sekaligus karakter sportivitas (fair play), kerja sama tim, disiplin, dan percaya diri.'
   }

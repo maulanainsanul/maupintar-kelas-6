@@ -86,6 +86,8 @@ export function playExamFinish(passed: boolean): void {
 
 export function cleanTextForSpeech(raw: string, lang: 'id-ID' | 'en-US'): string {
   let text = raw
+    .replace(/^\|\s*:?-{2,}:?.*$/gm, ' ')
+    .replace(/\|/g, ', ')
     .replace(/\$/g, '')
     .replace(/\\div/g, lang === 'en-US' ? ' divided by ' : ' dibagi ')
     .replace(/\\times/g, lang === 'en-US' ? ' times ' : ' dikali ')

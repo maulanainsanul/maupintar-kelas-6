@@ -46,9 +46,10 @@ export const HomeView: React.FC<HomeViewProps> = ({
             </h1>
 
             <p className="text-sm sm:text-base text-[#3a3d46] leading-relaxed max-w-2xl">
-              Pelajari ringkasan Materi Inti resmi Kemendikbud, latih kecepatanmu dengan 300 soal
-              lengkap dari 10 mata pelajaran Kabupaten Sidoarjo, dan dapatkan kartu bukti nilai
-              otomatis sebagai bekal persiapan ujian esok hari.
+              Pelajari ringkasan Materi Inti resmi Kemendikbud, latih kecepatanmu dengan{' '}
+              {SUBJECTS.length * 30} soal lengkap dari {SUBJECTS.length} mata pelajaran Kabupaten
+              Sidoarjo, dan dapatkan kartu bukti nilai otomatis sebagai bekal persiapan ujian esok
+              hari.
             </p>
 
             {/* Student Name Input Card */}
@@ -102,7 +103,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 <div>
                   <p className="font-pixel text-sm text-[#ffd84d]">MISI BELAJAR</p>
                   <p className="text-lg font-bold text-white leading-snug">
-                    10 Mapel · 300 Soal SAS
+                    {SUBJECTS.length} Mapel · {SUBJECTS.length * 30} Soal SAS
                   </p>
                   <p className="text-xs text-slate-300 mt-1">
                     Modul lengkap per bab, pembaca soal, & pengawas kejujuran otomatis.
@@ -112,16 +113,20 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
               <div className="grid grid-cols-3 gap-2 pt-3 border-t border-slate-700 text-center">
                 <div className="mc-slot p-2.5">
-                  <div className="font-mono-tabular text-xl font-bold text-[#ffd84d]">10</div>
+                  <div className="font-mono-tabular text-xl font-bold text-[#ffd84d]">
+                    {SUBJECTS.length}
+                  </div>
                   <div className="text-[11px] text-slate-300">Mata Pelajaran</div>
                 </div>
                 <div className="mc-slot p-2.5">
-                  <div className="font-mono-tabular text-xl font-bold text-[#7be25c]">300</div>
+                  <div className="font-mono-tabular text-xl font-bold text-[#7be25c]">
+                    {SUBJECTS.length * 30}
+                  </div>
                   <div className="text-[11px] text-slate-300">Bank Soal</div>
                 </div>
                 <div className="mc-slot p-2.5">
                   <div className="font-mono-tabular text-xl font-bold text-white">
-                    {completedSubjectsCount}/10
+                    {completedSubjectsCount}/{SUBJECTS.length}
                   </div>
                   <div className="text-[11px] text-slate-300">Mapel Dicoba</div>
                 </div>

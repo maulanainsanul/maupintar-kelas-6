@@ -345,9 +345,9 @@ export const ResultView: React.FC<ResultViewProps> = ({ result, onFinishToHome }
                   )}
                 </div>
 
-                <p className="text-sm sm:text-base font-semibold text-[#181a1f] leading-relaxed">
+                <div className="text-sm sm:text-base font-semibold text-[#181a1f] leading-relaxed whitespace-pre-line">
                   <RichText text={item.question} />
-                </p>
+                </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs sm:text-sm">
                   {item.options.map((opt, oIdx) => {

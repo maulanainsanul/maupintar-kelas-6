@@ -5,11 +5,11 @@ export const IPAS_QUESTIONS: ExamQuestion[] = [
     id: 'ipas-1',
     number: 1,
     question:
-      'Dalam Bab 1 Buku IPAS Kelas VI Kemendikbud ("Bagaimana Tubuh Kita Bergerak?"), gerak tubuh manusia dihasilkan oleh kerja sama antara rangka dan otot. Tulang penyusun rangka disebut sebagai alat gerak pasif karena ....',
+      'Dalam Bab 1 Buku IPAS Kelas VI Kemendikbud ("Bagaimana Tubuh Kita Bergerak?"), gerak tubuh manusia dihasilkan oleh kerja sama terpadu antara rangka dan otot. Tulang penyusun rangka disebut sebagai alat gerak pasif karena ....',
     options: [
-      'tulang tidak dapat bergerak sendiri tanpa tarikan dari otot',
-      'tulang dapat memendek dan memanjang sendiri dengan bebas',
-      'tulang memiliki aliran listrik mandiri di dalam sumsumnya',
+      'tulang tidak dapat bergerak sendiri tanpa tarikan otot',
+      'tulang dapat memendek dan memanjang sendiri secara bebas',
+      'tulang memiliki aliran listrik mandiri di dalam sumsum',
       'tulang selalu berputar terus-menerus di dalam sendi tubuh'
     ],
     correctIndex: 0,
@@ -20,43 +20,58 @@ export const IPAS_QUESTIONS: ExamQuestion[] = [
     id: 'ipas-2',
     number: 2,
     question:
-      'Selain memberi bentuk dan menegakkan tubuh, rangka manusia juga berfungsi sangat penting melindungi organ dalam yang lunak dan vital. Bagian rangka yang berfungsi melindungi otak serta bagian rangka yang melindungi jantung dan paru-paru secara berurutan adalah ....',
+      'Selain menegakkan dan memberi bentuk tubuh, rangka manusia juga melindungi organ dalam yang lunak dan sangat vital. Bagian rangka yang melindungi otak serta bagian rangka yang melindungi jantung dan paru-paru secara berurutan adalah ....',
     options: [
-      'tulang tengkorak serta tulang rusuk dan tulang dada',
       'tulang panggul serta tulang hasta dan pengumpil',
+      'tulang tengkorak serta tulang rusuk dan tulang dada',
       'tulang belikat serta tulang betis dan tulang kering',
-      'tulang rahang serta tulang ruas jari tangan dan kaki'
+      'tulang rahang serta tulang ruas jari tangan kaki'
     ],
-    correctIndex: 0,
+    correctIndex: 1,
     explanation:
-      'Tengkorak berfungsi melindungi otak, sedangkan tulang rusuk dan tulang dada membentuk rongga dada untuk melindungi jantung serta paru-paru.'
+      'Tengkorak melindungi otak, sedangkan tulang rusuk dan tulang dada membentuk rongga dada untuk melindungi jantung serta paru-paru.'
   },
   {
     id: 'ipas-3',
     number: 3,
     question:
-      'Tempat pertemuan dan penghubung antartulang yang memungkinkan tulang bergerak disebut sendi. Sendi yang hanya memungkinkan gerakan ke satu arah saja (seperti engsel pintu), contohnya terdapat pada siku lengan dan lutut kaki, adalah ....',
-    options: ['sendi engsel', 'sendi peluru', 'sendi putar', 'sendi pelana'],
-    correctIndex: 0,
+      'Perhatikan tabel jenis sendi tubuh dan arah geraknya berikut:\n\n| No | Jenis Sendi | Contoh Bagian Tubuh | Arah Gerak |\n| :--- | :--- | :--- | :--- |\n| 1 | Sendi ... | Siku dan lutut | Satu arah (menekuk & lurus) |\n| 2 | Sendi peluru | Pangkal bahu & paha | Bebas ke segala arah |\n| 3 | Sendi putar | Tulang leher & atlas | Memutar ke kanan dan kiri |\n\nJenis sendi nomor 1 yang hanya memungkinkan gerakan satu arah seperti engsel pintu adalah ....',
+    options: [
+      'sendi peluru',
+      'sendi putar',
+      'sendi engsel',
+      'sendi pelana'
+    ],
+    correctIndex: 2,
     explanation:
-      'Sendi engsel memungkinkan gerakan satu arah (menekuk dan meluruskan) seperti pada siku dan lutut.'
+      'Sendi engsel memungkinkan gerakan satu arah (menekuk dan meluruskan) seperti pada siku lengan dan lutut kaki.'
   },
   {
     id: 'ipas-4',
     number: 4,
     question:
-      'Saat bermain bulu tangkis, lengan atas kita dapat berputar dan diayunkan bebas ke depan, ke belakang, maupun ke samping. Jenis sendi pada pangkal bahu dan pangkal paha yang memungkinkan gerakan bebas ke segala arah tersebut adalah ....',
-    options: ['sendi peluru', 'sendi engsel', 'sendi geser', 'sendi putar'],
-    correctIndex: 0,
+      'Saat siswa kelas VI bermain bulu tangkis di lapangan sekolah, lengan atas mereka dapat berputar dan diayunkan bebas ke depan, ke belakang, maupun ke samping. Jenis sendi pada pangkal bahu dan pangkal paha yang memungkinkan gerakan bebas ke segala arah tersebut adalah ....',
+    options: [
+      'sendi engsel',
+      'sendi geser',
+      'sendi putar',
+      'sendi peluru'
+    ],
+    correctIndex: 3,
     explanation:
-      'Sendi peluru menghubungkan tulang berbentuk bonggol dengan mangkuk tulang sehingga memungkinkan gerakan bebas ke segala arah, terdapat pada pangkal bahu dan pangkal paha.'
+      'Sendi peluru menghubungkan tulang berbentuk bonggol dengan mangkuk tulang sehingga memungkinkan gerakan bebas ke segala arah.'
   },
   {
     id: 'ipas-5',
     number: 5,
     question:
-      'Perhatikan berbagai gerakan sendi tubuh berikut: gerakan memutar kepala ke kanan dan ke kiri pada leher dilakukan oleh sendi putar, sedangkan gerakan dua arah pada pangkal ibu jari tangan saat memegang pensil dilakukan oleh ....',
-    options: ['sendi pelana', 'sendi engsel', 'sendi peluru', 'sendi mati'],
+      'Perhatikan perbedaan fungsi dua sendi berikut: gerakan memutar kepala ke kanan dan ke kiri pada leher dilakukan oleh sendi putar, sedangkan gerakan dua arah pada pangkal ibu jari tangan saat menulis dengan pensil dilakukan oleh ....',
+    options: [
+      'sendi pelana',
+      'sendi engsel',
+      'sendi peluru',
+      'sendi mati'
+    ],
     correctIndex: 0,
     explanation:
       'Pangkal ibu jari tangan memiliki sendi pelana yang memungkinkan gerak dua arah (maju-mundur dan kiri-kanan).'
@@ -65,129 +80,134 @@ export const IPAS_QUESTIONS: ExamQuestion[] = [
     id: 'ipas-6',
     number: 6,
     question:
-      'Otot merupakan alat gerak aktif karena memiliki kemampuan berkontraksi dan berelaksasi untuk menggerakkan tulang. Keadaan otot saat sedang bekerja menarik tulang sehingga ukuran otot menjadi memendek, mengeras, dan menegang disebut ....',
+      'Otot disebut alat gerak aktif karena memiliki kemampuan berkontraksi dan berelaksasi untuk menggerakkan tulang rangka. Keadaan otot saat sedang bekerja menarik tulang sehingga ukuran otot menjadi memendek, mengeras, dan menegang disebut ....',
     options: [
-      'kontraksi otot',
       'relaksasi otot',
+      'kontraksi otot',
       'osteoporosis tulang',
       'refleks saraf'
     ],
-    correctIndex: 0,
+    correctIndex: 1,
     explanation:
-      'Ketika otot berkontraksi, serabut otot memendek dan menegang sehingga menarik tulang; ketika berelaksasi, otot kembali memanjang dan mengendur.'
+      'Ketika otot berkontraksi, serabut otot memendek dan menegang sehingga menarik tulang; ketika berelaksasi, otot kembali memanjang.'
   },
   {
     id: 'ipas-7',
     number: 7,
     question:
-      'Otot manusia dibedakan menjadi tiga jenis berdasarkan bentuk dan cara kerjanya, yaitu otot lurik, otot polos, dan otot jantung. Otot yang melekat pada rangka dan bekerja secara sadar mengikuti perintah otak saat kita berjalan atau menulis adalah ....',
+      'Otot manusia dibedakan menjadi tiga jenis berdasarkan bentuk dan cara kerjanya, yaitu otot lurik, otot polos, dan otot jantung. Otot yang melekat pada tulang rangka dan bekerja secara sadar mengikuti perintah otak saat kita berlari adalah ....',
     options: [
-      'otot lurik (otot rangka)',
       'otot polos pada dinding lambung',
       'otot jantung yang terus berdenyut',
+      'otot lurik pada tulang rangka',
       'otot halus pada pembuluh darah'
     ],
-    correctIndex: 0,
+    correctIndex: 2,
     explanation:
-      'Otot lurik melekat pada rangka tubuh dan bekerja di bawah kesadaran kita; otot polos (organ pencernaan) dan otot jantung (dinding jantung) bekerja di luar kesadaran.'
+      'Otot lurik melekat pada rangka tubuh dan bekerja di bawah kesadaran kita; otot polos dan otot jantung bekerja di luar kesadaran.'
   },
   {
     id: 'ipas-8',
     number: 8,
     question:
-      'Ketika jari tangan tidak sengaja menyentuh panci panas di dapur, tangan segera ditarik menjauh sangat cepat sebelum kita sempat berpikir panjang. Pusat pengendali sistem saraf yang mengatur gerak refleks perlindungan cepat tersebut adalah ....',
+      'Ketika jari tangan Siti tidak sengaja menyentuh panci panas di dapur, tangannya langsung ditarik menjauh sangat cepat sebelum ia sempat berpikir panjang. Pusat sistem saraf yang mengatur gerak refleks perlindungan cepat tersebut adalah ....',
     options: [
-      'sumsum tulang belakang',
-      'sendi pelana ibu jari',
-      'otot polos lambung',
-      'tulang dada dan rusuk'
+      'sendi pelana ibu jari tangan',
+      'otot polos dinding lambung',
+      'tulang dada dan tulang rusuk',
+      'sumsum tulang belakang'
     ],
-    correctIndex: 0,
+    correctIndex: 3,
     explanation:
-      'Gerak sadar (seperti menulis) dikendalikan oleh otak, sedangkan gerak refleks cepat untuk melindungi tubuh dari bahaya berpusat di sumsum tulang belakang.'
+      'Gerak sadar (seperti menulis) dikendalikan oleh otak, sedangkan gerak refleks cepat berpusat di sumsum tulang belakang.'
   },
   {
     id: 'ipas-9',
     number: 9,
     question:
-      'Kebiasaan duduk membaca dengan posisi badan miring ke satu sisi terus-menerus atau sering membawa tas berat hanya di satu bahu dapat menyebabkan kelainan tulang belakang yang melengkung ke arah samping membentuk huruf S atau C. Kelainan tulang belakang tersebut disebut ....',
-    options: ['skoliosis', 'kifosis', 'lordosis', 'rakitis'],
+      'Perhatikan tabel kelainan tulang belakang akibat kebiasaan sikap duduk yang salah berikut:\n\n| No | Nama Kelainan | Bentuk Lengkungan Tulang Belakang |\n| :--- | :--- | :--- |\n| 1 | Kifosis | Terlalu membungkuk ke belakang |\n| 2 | Lordosis | Melengkung berlebihan ke depan |\n| 3 | ... | Melengkung ke samping (huruf S atau C) |\n\nNama kelainan tulang belakang nomor 3 akibat sering duduk miring atau membawa tas berat di satu bahu saja adalah ....',
+    options: [
+      'skoliosis',
+      'kifosis',
+      'lordosis',
+      'rakitis'
+    ],
     correctIndex: 0,
     explanation:
-      'Skoliosis = tulang belakang melengkung ke samping (huruf S/C); Kifosis = terlalu membungkuk ke belakang; Lordosis = melengkung berlebihan ke depan.'
+      'Skoliosis = tulang belakang melengkung ke samping (huruf S/C); Kifosis = bungkuk; Lordosis = melengkung ke depan.'
   },
   {
     id: 'ipas-10',
     number: 10,
     question:
-      'Gangguan tulang pada anak-anak berupa tulang melunak dan tumbuh membengkok membentuk huruf O atau X akibat kekurangan Vitamin D disebut rakitis, sedangkan pengeroposan tulang akibat kekurangan kalsium disebut osteoporosis. Cara tepat menjaga kesehatan sistem gerak kita adalah ....',
+      'Gangguan tulang pada anak berupa tulang melunak dan membengkok membentuk huruf O atau X akibat kekurangan Vitamin D disebut rakitis, sedangkan pengeroposan tulang disebut osteoporosis. Cara tepat menjaga kesehatan sistem gerak adalah ....',
     options: [
-      'duduk dengan posisi tegak, rutin berolahraga, berjemur pagi, serta mengonsumsi makanan berkalsium',
-      'membaca sambil tengkurap di tempat tidur dengan penerangan sangat redup',
-      'menghindari sinar matahari pagi dan tidak pernah minum air putih ataupun susu',
-      'selalu memanggul beban berat di bahu kanan saja tanpa bergantian'
+      'membaca sambil tengkurap di tempat tidur dengan lampu redup',
+      'duduk tegak, rutin berolahraga, berjemur pagi, dan makan berkalsium',
+      'menghindari sinar matahari pagi serta jarang minum air dan susu',
+      'selalu memanggul tas sekolah berat di bahu sebelah kanan saja'
     ],
-    correctIndex: 0,
+    correctIndex: 1,
     explanation:
-      'Kesehatan tulang dan otot dijaga dengan sikap duduk tegak, olahraga teratur, berjemur matahari pagi (membentuk Vitamin D), dan asupan kalsium yang cukup.'
+      'Kesehatan tulang dijaga dengan sikap duduk tegak, olahraga teratur, berjemur matahari pagi (Vitamin D), dan asupan berkalsium.'
   },
   {
     id: 'ipas-11',
     number: 11,
     question:
-      'Dalam Bab 2 ("Cerita tentang Indonesia Kita"), bangsa-bangsa Eropa seperti Portugis, Spanyol, Belanda, dan Inggris datang menjelajahi samudra menuju Nusantara terutama untuk mencari komoditas bernilai sangat tinggi yaitu ....',
+      'Dalam Bab 2 Buku IPAS Kelas VI ("Cerita tentang Indonesia Kita"), bangsa-bangsa Eropa seperti Portugis, Spanyol, Belanda, dan Inggris menjelajahi samudra menuju Nusantara terutama untuk memburu komoditas berharga tinggi yaitu ....',
     options: [
-      'rempah-rempah (seperti cengkih, pala, dan lada) serta semboyan 3G',
-      'peralatan elektronik modern dan komputer canggih',
-      'kayu jati untuk bahan kertas koran harian',
-      'bahan bakar minyak bumi untuk pesawat terbang'
+      'peralatan elektronik modern dan komputer',
+      'kayu jati untuk bahan kertas koran',
+      'rempah-rempah serta semboyan 3G',
+      'bahan bakar minyak bumi untuk kapal'
     ],
-    correctIndex: 0,
+    correctIndex: 2,
     explanation:
-      'Bangsa Eropa datang ke Nusantara mencari rempah-rempah berharga tinggi dan membawa semboyan 3G: Gold (kekayaan), Glory (kejayaan), dan Gospel (penyebaran agama).'
+      'Bangsa Eropa datang ke Nusantara mencari rempah-rempah (cengkih, pala, lada) dan membawa semboyan 3G: Gold, Glory, dan Gospel.'
   },
   {
     id: 'ipas-12',
     number: 12,
     question:
-      'Pada masa penjajahan di Indonesia, pemerintah kolonial Belanda melalui Gubernur Jenderal Johannes van den Bosch mewajibkan rakyat pribumi menanam tanaman ekspor laku di pasar Eropa (seperti kopi, tebu, dan nila) di sebagian tanahnya atau bekerja tanpa upah yang layak. Sistem yang sangat menyengsarakan rakyat tersebut bernama ....',
+      'Pada masa penjajahan di Indonesia, Gubernur Jenderal Belanda Johannes van den Bosch mewajibkan rakyat menanam tanaman ekspor laku di Eropa (seperti kopi, tebu, dan nila) di sebagian tanahnya tanpa upah layak. Sistem yang sangat menyengsarakan rakyat tersebut bernama ....',
     options: [
-      'Tanam Paksa (Cultuurstelsel)',
       'Politik Etis balas budi',
       'Koperasi Desa Mandiri',
-      'Romusha kerja paksa Jepang'
+      'Romusha kerja paksa Jepang',
+      'Tanam Paksa (Cultuurstelsel)'
     ],
-    correctIndex: 0,
+    correctIndex: 3,
     explanation:
-      'Tanam Paksa (Cultuurstelsel) diterapkan pemerintah kolonial Belanda dan membuat rakyat Indonesia menderita kelaparan dan kemiskinan.'
+      'Tanam Paksa (Cultuurstelsel) diterapkan pemerintah kolonial Belanda dan membuat rakyat Indonesia menderita kelaparan serta kemiskinan.'
   },
   {
     id: 'ipas-13',
     number: 13,
     question:
-      'Sebelum tahun 1908, perlawanan bersenjata melawan penjajah seperti Perang Jawa (Pangeran Diponegoro), Perang Padri (Tuanku Imam Bonjol), dan perlawanan di Maluku (Pattimura) masih sering mengalami kegagalan karena masih bersifat kedaerahan. Titik balik persatuan perjuangan bangsa Indonesia melalui organisasi modern dan ikrar persatuan pemuda terjadi pada ....',
+      'Sebelum tahun 1908, perlawanan bersenjata melawan penjajah seperti Perang Jawa (Pangeran Diponegoro), Perang Padri (Tuanku Imam Bonjol), dan perlawanan di Maluku (Pattimura) sering gagal karena masih bersifat kedaerahan. Tonggak persatuan pergerakan nasional terjadi melalui ....',
     options: [
       'berdirinya Budi Utomo (1908) dan ikrar Sumpah Pemuda (28 Oktober 1928)',
-      'perjanjian penyerahan wilayah Jawa oleh tentara Inggris',
-      'pembentukan kongsi dagang rempah VOC di kota pelabuhan',
-      'datangnya armada kapal dagang Portugis di Selat Malaka'
+      'perjanjian penyerahan wilayah Jawa oleh armada tentara Inggris',
+      'pembentukan kongsi dagang rempah VOC di kota pelabuhan Nusantara',
+      'datangnya armada kapal dagang Portugis di perairan Selat Malaka'
     ],
     correctIndex: 0,
     explanation:
-      'Berdirinya organisasi Budi Utomo (1908) menandai Kebangkitan Nasional, lalu diperkuat Sumpah Pemuda 28 Oktober 1928 (satu nusa, satu bangsa, satu bahasa).'
+      'Berdirinya Budi Utomo (1908) menandai Kebangkitan Nasional, lalu diperkuat ikrar Sumpah Pemuda 28 Oktober 1928.'
   },
   {
     id: 'ipas-14',
     number: 14,
     question:
-      'Ki Hajar Dewantara berjasa besar memajukan pendidikan rakyat pribumi dengan mendirikan Perguruan Taman Siswa pada tahun 1922. Semboyan pendidikan terkenal dari Ki Hajar Dewantara yang hingga kini menjadi semboyan Kemendikbudristek adalah ....',
+      'Ki Hajar Dewantara mendirikan Perguruan Taman Siswa tahun 1922 untuk memajukan pendidikan rakyat pribumi. Semboyan pendidikan terkenal Ki Hajar Dewantara yang hingga kini menjadi semboyan Kemendikbudristek adalah ....',
     options: [
+      'Bhinneka Tunggal Ika Tan Hana Dharma Mangrwa Nusantara',
       'Ing Ngarso Sung Tulodo, Ing Madyo Mangun Karso, Tut Wuri Handayani',
-      'Bhinneka Tunggal Ika Tan Hana Dharma Mangrwa',
-      'Gold, Glory, and Gospel di seluruh samudra',
-      'Rawe-Rawe Rantas Malang-Malang Putung'
+      'Gold, Glory, and Gospel di seluruh penjuru samudra luas',
+      'Rawe-Rawe Rantas Malang-Malang Putung di medan juang'
     ],
-    correctIndex: 0,
+    correctIndex: 1,
     explanation:
       'Semboyan Ki Hajar Dewantara berarti di depan memberi teladan, di tengah membangun semangat, dan di belakang memberi dorongan.'
   },
@@ -195,37 +215,37 @@ export const IPAS_QUESTIONS: ExamQuestion[] = [
     id: 'ipas-15',
     number: 15,
     question:
-      'Menjelang Proklamasi Kemerdekaan Indonesia setelah Jepang menyerah kepada Sekutu pada Agustus 1945, para tokoh golongan muda membawa Ir. Soekarno dan Drs. Mohammad Hatta ke luar Jakarta agar tidak terpengaruh oleh Jepang dan segera memproklamasikan kemerdekaan. Peristiwa bersejarah tersebut dikenal sebagai ....',
+      'Menjelang Proklamasi Kemerdekaan Indonesia setelah Jepang menyerah pada Agustus 1945, tokoh golongan muda membawa Ir. Soekarno dan Drs. Mohammad Hatta ke luar Jakarta agar tidak terpengaruh pihak Jepang. Peristiwa bersejarah tanggal 16 Agustus 1945 tersebut dikenal sebagai ....',
     options: [
-      'Peristiwa Rengasdengklok',
       'Pertempuran Ambarawa',
       'Perjanjian Linggarjati',
+      'Peristiwa Rengasdengklok',
       'Konferensi Meja Bundar'
     ],
-    correctIndex: 0,
+    correctIndex: 2,
     explanation:
-      'Peristiwa Rengasdengklok (16 Agustus 1945) adalah peristiwa dibawanya Soekarno-Hatta oleh golongan muda ke Rengasdengklok agar segera memproklamasikan kemerdekaan oleh bangsa Indonesia sendiri.'
+      'Peristiwa Rengasdengklok (16 Agustus 1945) adalah peristiwa pengamanan Soekarno-Hatta oleh golongan muda agar segera memproklamasikan kemerdekaan.'
   },
   {
     id: 'ipas-16',
     number: 16,
     question:
-      'Naskah Proklamasi Kemerdekaan Indonesia dirumuskan di rumah Laksamana Tadashi Maeda, kemudian diketik rapi oleh Sayuti Melik, sedangkan bendera pusaka Merah Putih dijahit oleh Ibu Fatmawati. Pembacaan teks Proklamasi Kemerdekaan oleh Ir. Soekarno didampingi Drs. Mohammad Hatta dilaksanakan pada tanggal 17 Agustus 1945 di ....',
+      'Perhatikan tabel tokoh dan perannya dalam peristiwa Proklamasi serta perjuangan mempertahankan kemerdekaan Indonesia:\n\n| No | Tokoh Nasional | Peran Bersejarah |\n| :--- | :--- | :--- |\n| 1 | Sayuti Melik | Pengetik naskah Proklamasi Kemerdekaan |\n| 2 | Ibu Fatmawati | Penjahit bendera pusaka Merah Putih |\n| 3 | KH. Hasyim Asy\'ari | Pencetus Resolusi Jihad (22 Okt 1945) |\n| 4 | Ir. Soekarno | Pembaca teks Proklamasi 17 Agustus 1945 |\n\nTempat dibacakannya teks Proklamasi Kemerdekaan Republik Indonesia pada tanggal 17 Agustus 1945 adalah ....',
     options: [
-      'Jalan Pegangsaan Timur Nomor 56, Jakarta',
       'Lapangan Ikada, Jakarta Pusat',
       'Gedung Grahadi, Kota Surabaya',
-      'Istana Merdeka, Kota Yogyakarta'
+      'Istana Merdeka, Kota Yogyakarta',
+      'Jalan Pegangsaan Timur No. 56, Jakarta'
     ],
-    correctIndex: 0,
+    correctIndex: 3,
     explanation:
-      'Proklamasi Kemerdekaan Republik Indonesia dibacakan Ir. Soekarno didampingi Drs. Mohammad Hatta pada 17 Agustus 1945 di Jalan Pegangsaan Timur No. 56, Jakarta.'
+      'Proklamasi Kemerdekaan RI dibacakan Ir. Soekarno didampingi Drs. Mohammad Hatta pada 17 Agustus 1945 di Jalan Pegangsaan Timur No. 56, Jakarta.'
   },
   {
     id: 'ipas-17',
     number: 17,
     question:
-      'Setelah Indonesia merdeka, tentara Sekutu dan Belanda berupaya kembali menguasai Nusantara. Pada tanggal 22 Oktober 1945 di Jawa Timur, seorang ulama besar asal Jombang mencetuskan seruan "Resolusi Jihad" untuk membela dan mempertahankan kemerdekaan Tanah Air. Tokoh ulama pahlawan nasional tersebut adalah ....',
+      'Setelah Indonesia merdeka, tentara Sekutu dan Belanda berupaya kembali menguasai Nusantara. Pada 22 Oktober 1945 di Jawa Timur, seorang ulama besar asal Jombang mencetuskan seruan "Resolusi Jihad" (kini diperingati sebagai Hari Santri Nasional), yaitu ....',
     options: [
       "KH. Hasyim Asy'ari",
       'Sultan Hasanuddin',
@@ -234,58 +254,58 @@ export const IPAS_QUESTIONS: ExamQuestion[] = [
     ],
     correctIndex: 0,
     explanation:
-      "KH. Hasyim Asy'ari mencetuskan Resolusi Jihad pada 22 Oktober 1945 (yang kini diperingati sebagai Hari Santri Nasional)."
+      "KH. Hasyim Asy'ari mencetuskan Resolusi Jihad pada 22 Oktober 1945 untuk mempertahankan kemerdekaan Indonesia."
   },
   {
     id: 'ipas-18',
     number: 18,
     question:
-      'Puncak perjuangan mempertahankan kemerdekaan di Jawa Timur terjadi pada Pertempuran Surabaya tanggal 10 November 1945 melawan tentara Sekutu. Tokoh orator pemberani yang membakar semangat arek-arek Suroboyo melalui siaran radio dengan pekik "Merdeka atau Mati!" adalah ....',
+      'Puncak perjuangan mempertahankan kemerdekaan di Jawa Timur terjadi pada Pertempuran Surabaya tanggal 10 November 1945 melawan tentara Sekutu. Tokoh orator pemberani yang membakar semangat arek-arek Suroboyo lewat siaran radio dengan pekik "Merdeka atau Mati!" adalah ....',
     options: [
+      'Ir. Soekarno (Presiden)',
       'Bung Tomo (Sutomo)',
-      'Ir. Soekarno',
-      'Drs. Mohammad Hatta',
-      'Sayuti Melik'
+      'Drs. Moh. Hatta (Wapres)',
+      'Sayuti Melik (Pengetik)'
     ],
-    correctIndex: 0,
+    correctIndex: 1,
     explanation:
-      'Bung Tomo (Sutomo) membakar semangat juang rakyat Surabaya dan sekitarnya pada Pertempuran 10 November 1945 yang diperingati sebagai Hari Pahlawan.'
+      'Bung Tomo (Sutomo) membakar semangat juang rakyat Surabaya pada Pertempuran 10 November 1945 yang diperingati sebagai Hari Pahlawan.'
   },
   {
     id: 'ipas-19',
     number: 19,
     question:
-      'Di wilayah Kabupaten Sidoarjo, terdapat tokoh pejuang kemerdekaan yang memimpin pertempuran rakyat Jawa Timur melawan penjajah (HR. Mohammad Mangoendiprodjo) serta tokoh pahlawan nasional pencetus Deklarasi Djuanda yang namanya diabadikan menjadi nama Bandar Udara Internasional di Kecamatan Sedati, Kabupaten Sidoarjo, yaitu ....',
+      'Di Jawa Timur terdapat tokoh pejuang rakyat (HR. Mohammad Mangoendiprodjo) serta pahlawan nasional pencetus Deklarasi Djuanda tahun 1957 yang namanya diabadikan sebagai nama Bandar Udara Internasional di Kecamatan Sedati, Kabupaten Sidoarjo, yaitu ....',
     options: [
-      'Ir. H. Djuanda Kartawidjaja (Bandara Internasional Juanda)',
       'Jenderal Ahmad Yani (Bandara Ahmad Yani)',
       'I Gusti Ngurah Rai (Bandara Ngurah Rai)',
+      'Ir. H. Djuanda Kartawidjaja (Bandara Juanda)',
       'Adi Soemarmo (Bandara Adi Soemarmo)'
     ],
-    correctIndex: 0,
+    correctIndex: 2,
     explanation:
-      'Ir. H. Djuanda Kartawidjaja adalah pahlawan nasional sekaligus Perdana Menteri yang namanya diabadikan menjadi Bandara Internasional Juanda di Sedati, Sidoarjo.'
+      'Ir. H. Djuanda Kartawidjaja adalah pahlawan nasional pencetus Deklarasi Djuanda yang diabadikan menjadi Bandara Internasional Juanda di Sedati, Sidoarjo.'
   },
   {
     id: 'ipas-20',
     number: 20,
     question:
-      'Selain pahlawan kemerdekaan, kita juga meneladani R.A. Kartini pelopor kesetaraan pendidikan perempuan melalui bukunya "Habis Gelap Terbitlah Terang", serta komponis W.R. Supratman pencipta lagu "Indonesia Raya" dan "Ibu Kita Kartini". Sikap paling tepat bagi pelajar kelas VI SD untuk mengisi kemerdekaan saat ini adalah ....',
+      'Selain pahlawan kemerdekaan, pelajar juga meneladani R.A. Kartini pelopor pendidikan perempuan lewat buku "Habis Gelap Terbitlah Terang" dan komponis W.R. Supratman pencipta "Indonesia Raya". Sikap paling tepat bagi pelajar kelas VI SD untuk mengisi kemerdekaan adalah ....',
     options: [
-      'belajar dengan tekun, disiplin, pantang menyerah, serta menjaga persatuan bangsa',
-      'bermalas-malasan belajar karena kemerdekaan sudah diraih oleh para pahlawan',
-      'mengejek teman yang berbeda suku, bahasa daerah, maupun agamanya',
-      'merusak fasilitas umum dan monumen bersejarah di kota tempat tinggal'
+      'bermalas-malasan belajar karena kemerdekaan sudah diraih dahulu',
+      'mengejek teman yang berbeda suku, bahasa, ataupun agamanya',
+      'merusak fasilitas umum dan monumen bersejarah di sekitar kota',
+      'belajar tekun, disiplin, pantang menyerah, dan menjaga persatuan'
     ],
-    correctIndex: 0,
+    correctIndex: 3,
     explanation:
-      'Pelajar mengisi kemerdekaan dengan belajar sungguh-sungguh, disiplin, pantang menyerah, dan menjaga persatuan di tengah keberagaman.'
+      'Pelajar mengisi kemerdekaan dengan belajar sungguh-sungguh, disiplin, pantang menyerah, serta menjaga persatuan bangsa.'
   },
   {
     id: 'ipas-21',
     number: 21,
     question:
-      'Dalam Bab 3 ("Pelesir Keliling Dunia"), siswa mempelajari pembagian enam benua besar yang membentuk daratan permukaan Bumi. Di antara keenam benua tersebut, benua yang paling luas wilayahnya sekaligus berpenduduk terbanyak di dunia (tempat Negara Indonesia berada) adalah ....',
+      'Dalam Bab 3 Buku IPAS Kelas VI ("Pelesir Keliling Dunia"), siswa mempelajari pembagian enam benua besar di permukaan Bumi. Di antara keenam benua tersebut, benua yang paling luas wilayahnya sekaligus berpenduduk terbanyak di dunia (tempat Indonesia berada) adalah ....',
     options: [
       'Benua Asia',
       'Benua Eropa',
@@ -300,130 +320,135 @@ export const IPAS_QUESTIONS: ExamQuestion[] = [
     id: 'ipas-22',
     number: 22,
     question:
-      'Masing-masing benua memiliki keunikan bentang alam dan ukuran wilayah yang berbeda. Pasangan ciri khas benua yang paling tepat untuk Benua Afrika dan Benua Australia adalah ....',
+      'Perhatikan tabel perbandingan karakteristik enam benua di dunia dalam Buku IPAS Kelas VI berikut:\n\n| No | Nama Benua | Ciri Khas Bentang Alam / Geografis |\n| :--- | :--- | :--- |\n| 1 | Asia | Benua terluas dan berpenduduk terbanyak |\n| 2 | Afrika | ... |\n| 3 | Australia | Benua terkecil sekaligus satu negara |\n| 4 | Antartika | Tertutup es abadi tanpa penduduk tetap |\n\nCiri khas bentang alam yang paling tepat untuk melengkapi Benua Afrika pada tabel di atas adalah ....',
     options: [
-      'Afrika memiliki Gurun Sahara dan Sungai Nil; Australia merupakan benua terkecil sekaligus satu negara',
-      'Afrika adalah benua es tanpa penduduk tetap; Australia adalah benua terluas di dunia',
-      'Afrika terletak seluruhnya di Kutub Selatan; Australia tertutup salju sepanjang tahun',
-      'Afrika merupakan satu negara saja; Australia memiliki sungai terpanjang di dunia bernama Nil'
+      'benua es tanpa penduduk tetap di Kutub Selatan',
+      'memiliki Gurun Sahara terluas dan Sungai Nil',
+      'terletak seluruhnya di belahan Kutub Utara dingin',
+      'terdiri atas satu negara maju dengan iklim salju'
     ],
-    correctIndex: 0,
+    correctIndex: 1,
     explanation:
-      'Afrika terkenal dengan Gurun Sahara (gurun pasir terluas) dan Sungai Nil (sungai terpanjang), sedangkan Australia merupakan benua terkecil yang juga berupa satu negara.'
+      'Afrika terkenal dengan Gurun Sahara (gurun pasir terluas di dunia) dan Sungai Nil (salah satu sungai terpanjang di dunia).'
   },
   {
     id: 'ipas-23',
     number: 23,
     question:
-      'Dari enam benua yang ada di permukaan Bumi, benua yang hampir seluruh wilayahnya tertutup lapisan es dan salju abadi di sekitar Kutub Selatan sehingga tidak memiliki penduduk tetap (hanya dihuni sementara oleh para peneliti ilmiah) adalah ....',
+      'Dari enam benua yang ada di permukaan Bumi, benua yang hampir seluruh wilayah daratannya tertutup lapisan es tebal dan salju abadi di sekitar Kutub Selatan sehingga hanya dihuni sementara oleh para peneliti ilmiah adalah ....',
     options: [
-      'Benua Antartika',
       'Benua Amerika',
       'Benua Afrika',
+      'Benua Antartika',
       'Benua Eropa'
     ],
-    correctIndex: 0,
+    correctIndex: 2,
     explanation:
-      'Benua Antartika terletak di Kutub Selatan dengan suhu sangat ekstrem dan tertutup es abadi sehingga hanya menjadi lokasi stasiun penelitian internasional.'
+      'Benua Antartika terletak di Kutub Selatan dengan suhu ekstrem tertutup es abadi dan menjadi lokasi stasiun penelitian ilmiah internasional.'
   },
   {
     id: 'ipas-24',
     number: 24,
     question:
-      'Setiap negara beradaptasi dan memanfaatkan kondisi geografis wilayahnya untuk kesejahteraan rakyat. Negara Mesir yang sebagian besar wilayahnya berupa gurun pasir mampu mengembangkan pertanian subur di sepanjang lembah sungai terpanjang di dunia, sedangkan Negara Belanda membangun tanggul, polder, dan kincir angin karena ....',
+      'Setiap negara beradaptasi memanfaatkan kondisi geografis wilayahnya untuk kesejahteraan rakyat. Negara Mesir mengembangkan pertanian subur di sepanjang lembah Sungai Nil, sedangkan Negara Belanda membangun tanggul raksasa, sistem polder, dan kincir angin karena ....',
     options: [
-      'sebagian wilayah daratan Belanda berada di bawah permukaan air laut',
-      'seluruh wilayah Belanda berupa gurun pasir yang sangat kering tanpa hujan',
-      'Belanda ingin memindahkan air laut untuk mengisi Sungai Nil di Afrika',
-      'Negara Belanda tidak memiliki dataran rendah di dekat pesisir pantai'
+      'seluruh wilayah Belanda berupa gurun pasir yang sangat kering',
+      'Belanda ingin memindahkan air laut untuk mengisi Sungai Nil',
+      'Negara Belanda tidak memiliki dataran rendah di dekat pantai',
+      'sebagian daratan Belanda berada di bawah permukaan air laut'
     ],
-    correctIndex: 0,
+    correctIndex: 3,
     explanation:
-      'Belanda membangun tanggul raksasa, sistem polder, dan kincir angin untuk mengeringkan serta melindungi daratan rendahnya yang berada di bawah permukaan laut.'
+      'Belanda membangun tanggul raksasa, polder, dan kincir angin untuk mengeringkan serta melindungi daratan rendahnya yang berada di bawah permukaan laut.'
   },
   {
     id: 'ipas-25',
     number: 25,
     question:
-      'Negara Jepang dan Indonesia sama-sama berupa negara kepulauan yang berada pada jalur Cincin Api Pasifik (Ring of Fire) sehingga sering mengalami gempa bumi dan memiliki banyak gunung api aktif. Bentuk adaptasi unggul masyarakat Jepang menghadapi kondisi geografis tersebut adalah ....',
+      'Negara Jepang dan Indonesia sama-sama berupa negara kepulauan di jalur Cincin Api Pasifik (Ring of Fire) sehingga kerap mengalami gempa bumi. Bentuk adaptasi unggul masyarakat Jepang menghadapi kondisi geografis tersebut adalah ....',
     options: [
-      'mengembangkan teknologi bangunan tahan gempa serta memanfaatkan hasil perikanan laut modern',
-      'melarang masyarakat membangun rumah tinggal di seluruh pulau utama',
-      'menutup seluruh akses pelabuhan laut agar kapal nelayan tidak berlayar',
-      'menebang seluruh hutan pegunungan di sekitar lereng gunung berapi'
+      'mengembangkan bangunan tahan gempa dan perikanan laut modern',
+      'melarang masyarakat membangun rumah tinggal di pulau utama',
+      'menutup seluruh akses pelabuhan agar kapal nelayan berhenti',
+      'menebang seluruh hutan pegunungan di sekitar lereng gunung'
     ],
     correctIndex: 0,
     explanation:
-      'Jepang memanfaatkan kondisi kepulauan dengan perikanan laut maju serta menerapkan teknologi arsitektur dan mitigasi bangunan tahan gempa.'
+      'Jepang memanfaatkan kondisi kepulauan dengan perikanan laut modern serta menerapkan teknologi bangunan tahan gempa.'
   },
   {
     id: 'ipas-26',
     number: 26,
     question:
-      'Dalam Bab 4 ("Indonesia dan Masyarakat Dunia"), tidak ada satu negara pun yang dapat memenuhi seluruh kebutuhannya sendiri sehingga terjalin perdagangan internasional. Kegiatan menjual barang hasil produksi dalam negeri (seperti kopi, kelapa sawit, dan tekstil Indonesia) ke luar negeri disebut ....',
-    options: ['ekspor', 'impor', 'konsumsi', 'monopoli'],
-    correctIndex: 0,
+      'Dalam Bab 4 Buku IPAS Kelas VI ("Indonesia dan Masyarakat Dunia"), negara-negara saling bekerja sama memenuhi kebutuhan hidup melalui perdagangan internasional. Kegiatan menjual barang hasil produksi Indonesia (seperti kopi dan tekstil) ke luar negeri untuk mendatangkan devisa disebut ....',
+    options: [
+      'kegiatan impor',
+      'kegiatan ekspor',
+      'kegiatan konsumsi',
+      'kegiatan monopoli'
+    ],
+    correctIndex: 1,
     explanation:
-      'Ekspor adalah kegiatan menjual dan mengirimkan barang atau jasa dari dalam negeri ke luar negeri (mendatangkan devisa negara), sedangkan impor adalah membeli barang dari luar negeri.'
+      'Ekspor adalah kegiatan menjual dan mengirim barang atau jasa dari dalam negeri ke luar negeri; impor adalah membeli barang dari luar negeri.'
   },
   {
     id: 'ipas-27',
     number: 27,
     question:
-      'Indonesia aktif menjalin kerja sama antarnegara untuk menjaga perdamaian dan kemajuan bersama, termasuk sebagai salah satu dari lima negara pendiri organisasi negara-negara Asia Tenggara melalui Deklarasi Bangkok tahun 1967. Organisasi kawasan Asia Tenggara tersebut adalah ....',
+      'Indonesia aktif menjalin kerja sama antarnegara untuk menjaga perdamaian dan kemajuan bersama, termasuk sebagai salah satu dari lima negara pendiri organisasi negara-negara Asia Tenggara melalui Deklarasi Bangkok 8 Agustus 1967. Organisasi kawasan tersebut adalah ....',
     options: [
+      'UNESCO (Organisasi Pendidikan dan Kebudayaan)',
+      'VOC (Kongsi Dagang Hindia Timur Belanda)',
       'ASEAN (Association of Southeast Asian Nations)',
-      'UNESCO (Organisasi Pendidikan dan Kebudayaan PBB)',
-      'VOC (Kongsi Dagang Hindia Timur)',
       'OPEC (Organisasi Negara Pengekspor Minyak)'
     ],
-    correctIndex: 0,
+    correctIndex: 2,
     explanation:
-      'Indonesia merupakan salah satu negara pendiri ASEAN melalui Deklarasi Bangkok pada 8 Agustus 1967 bersama Malaysia, Singapura, Thailand, dan Filipina.'
+      'Indonesia adalah salah satu pendiri ASEAN melalui Deklarasi Bangkok tanggal 8 Agustus 1967 bersama Malaysia, Singapura, Thailand, dan Filipina.'
   },
   {
     id: 'ipas-28',
     number: 28,
     question:
-      'Banyak kekayaan budaya bangsa Indonesia yang telah diakui dunia internasional melalui UNESCO sebagai warisan budaya dunia. Kelompok warisan budaya dan situs asli Indonesia yang diakui UNESCO di bawah ini adalah ....',
+      'Banyak kekayaan budaya bangsa Indonesia yang telah diakui UNESCO sebagai warisan budaya dunia. Kelompok warisan budaya takbenda dan situs warisan dunia asli Indonesia yang diakui UNESCO di bawah ini adalah ....',
     options: [
-      'Batik, Angklung, Wayang Kulit, Sistem Irigasi Subak Bali, dan Candi Borobudur',
-      'Piramida Giza, Menara Eiffel, Tembok Besar Tiongkok, dan Colosseum',
-      'Tarian Tango, Patung Liberty, Kincir Angin Belanda, dan Menara Pisa',
-      'Kereta Cepat Shinkansen, Origami, Kimono, dan Gunung Fuji'
+      'Piramida Giza, Menara Eiffel, Tembok Tiongkok, dan Colosseum',
+      'Tarian Tango, Patung Liberty, Kincir Angin, dan Menara Pisa',
+      'Kereta Shinkansen, Origami, Kimono, dan Gunung Fuji Jepang',
+      'Batik, Angklung, Wayang Kulit, Subak Bali, dan Candi Borobudur'
     ],
-    correctIndex: 0,
+    correctIndex: 3,
     explanation:
-      'UNESCO mengakui warisan budaya Indonesia seperti Batik, Wayang Kulit, Angklung, Tari Saman, Keris, Sistem Subak Bali, serta Candi Borobudur dan Taman Nasional Komodo.'
+      'UNESCO mengakui warisan budaya Indonesia seperti Batik, Wayang Kulit, Angklung, Tari Saman, Sistem Subak Bali, dan Candi Borobudur.'
   },
   {
     id: 'ipas-29',
     number: 29,
     question:
-      'Kemajuan teknologi informasi dan transportasi pada era globalisasi membuat berita dan budaya dari berbagai belahan dunia dapat diakses dengan sangat cepat. Dampak POSITIF globalisasi yang dapat dirasakan langsung oleh siswa kelas enam dalam belajar adalah ....',
+      'Kemajuan teknologi komunikasi dan transportasi pada era globalisasi memungkinkan pertukaran informasi secara cepat antarnegara. Dampak POSITIF globalisasi yang langsung bermanfaat bagi siswa kelas VI saat belajar adalah ....',
     options: [
-      'mudah mengakses sumber belajar digital, kamus bahasa asing, serta berita dunia secara cepat',
-      'mudah menyebarkan berita bohong (hoaks) dan meniru pergaulan bebas dari luar negeri',
-      'menjadi malas membaca buku pelajaran karena kecanduan bermain gawai semalaman',
-      'melupakan bahasa daerah dan budaya gotong royong di lingkungan masyarakat sekitar'
+      'mudah mengakses sumber belajar digital, kamus, dan berita dunia',
+      'mudah menyebarkan berita hoaks serta meniru pergaulan bebas',
+      'menjadi malas membaca buku karena kecanduan bermain gawai malam',
+      'melupakan bahasa daerah dan budaya gotong royong di lingkungan'
     ],
     correctIndex: 0,
     explanation:
-      'Globalisasi mempermudah akses ilmu pengetahuan, informasi, dan sumber belajar dari seluruh dunia apabila dimanfaatkan secara bijak.'
+      'Globalisasi mempermudah akses ilmu pengetahuan, kamus digital, dan sumber belajar dari seluruh dunia apabila digunakan secara bijak.'
   },
   {
     id: 'ipas-30',
     number: 30,
     question:
-      'Di tengah derasnya arus budaya dan produk luar negeri di era globalisasi, sikap bijak yang harus ditunjukkan oleh siswa kelas VI SD di Kabupaten Sidoarjo untuk menjaga jati diri bangsa adalah ....',
+      'Di tengah derasnya arus budaya dan produk luar negeri di era globalisasi, sikap paling bijaksana yang harus ditunjukkan oleh siswa kelas VI SD di Kabupaten Sidoarjo untuk menjaga jati diri bangsa adalah ....',
     options: [
-      'mencintai produk dalam negeri (seperti batik Sidoarjo) serta menyaring budaya asing sesuai nilai Pancasila',
-      'menolak seluruh kemajuan teknologi komputer dan internet agar tidak terpengaruh luar negeri',
-      'menganggap seluruh budaya tradisional Nusantara sudah ketinggalan zaman dan memalukan',
-      'meniru seluruh gaya hidup asing secara mentah-mentah tanpa memikirkan norma kesopanan'
+      'menolak seluruh kemajuan teknologi komputer dan jaringan internet',
+      'bangga memakai produk lokal serta menyaring budaya asing sesuai Pancasila',
+      'menganggap seluruh budaya tradisional Nusantara sudah ketinggalan zaman',
+      'meniru seluruh gaya hidup asing tanpa memikirkan norma kesopanan'
     ],
-    correctIndex: 0,
+    correctIndex: 1,
     explanation:
-      'Menyaring pengaruh globalisasi sesuai nilai Pancasila dan bangga menggunakan produk lokal Indonesia menjaga kedaulatan budaya bangsa.'
+      'Menyaring pengaruh globalisasi sesuai nilai Pancasila serta bangga menggunakan produk lokal menjaga jati diri bangsa Indonesia.'
   }
 ];

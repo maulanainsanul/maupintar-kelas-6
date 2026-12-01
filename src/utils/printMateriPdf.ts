@@ -899,7 +899,7 @@ function drawPageFooter(
   ctx.font = makeFont(12.5, true);
   ctx.textBaseline = 'middle';
   ctx.fillText(
-    `SAS Pintar · MauPintar Bimbingan Belajar · Mapel ${subjectIndex + 1}/10: ${subject.name} (Hal. ${pageWithinSubject}/${totalSubjectPages})`,
+    `SAS Pintar · MauPintar Bimbingan Belajar · Mapel ${subjectIndex + 1}/${SUBJECTS.length}: ${subject.name} (Hal. ${pageWithinSubject}/${totalSubjectPages})`,
     MARGIN_X,
     y + FOOTER_H / 2
   );
@@ -1145,7 +1145,7 @@ export async function shareOrSavePdfOnMobile(
       await navigator.share({
         files: [file],
         title: 'Modul Print Out Materi SAS Kelas 6 - MauPintar',
-        text: 'Paket lengkap 10 Mapel Materi Inti Kelas 6 SD Kurikulum Merdeka (Maks. 2 halaman/mapel).',
+        text: `Paket lengkap ${SUBJECTS.length} Mapel Materi Inti Kelas 6 SD Kurikulum Merdeka (Maks. 2 halaman/mapel).`,
       });
       return 'shared';
     } catch (err) {

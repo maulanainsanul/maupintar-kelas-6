@@ -9,139 +9,150 @@ export const SUBJECTS: SubjectInfo[] = [
     speechLang: 'id-ID',
     blockColor: '#3b8526',
     accentHex: '#2f6b1e',
-    description: 'Modul 4 Bab: Surat & Formulir, Wawancara & Peta Pikiran, Legenda & Majas, serta Teks Eksplanasi.',
+    description: 'Modul 4 Bab (Kemendikbud): Surat & Unsur Cerita, Wawancara & Kalimat Efektif, Legenda & Majas, serta Eksplanasi & Laporan.',
     fullMinutes: 45,
     quickMinutes: 15,
     materi: {
       ringkasan:
-        'Modul Bahasa Indonesia Kelas VI Semester Ganjil mengacu pada buku paket resmi Kemendikbudristek ("Anak-Anak yang Mengubah Dunia", Bab 1–4): memahami unsur intrinsik cerpen serta menulis surat resmi/pribadi dan formulir, merencanakan serta melaporkan hasil wawancara, membedakan fakta dan opini serta majas dan kalimat langsung/tidak langsung dalam kisah legenda, serta menyusun ringkasan teks eksplanasi ilmiah dan kata bermakna denotatif maupun konotatif.',
+        'Modul Bahasa Indonesia Kelas VI Semester Ganjil mengacu pada buku paket resmi Kemendikbudristek ("Bahasa Indonesia: Anak-Anak yang Mengubah Dunia", Bab 1–4) dan EYD V/KBBI: menelaah unsur intrinsik cerita serta menulis surat resmi/pribadi, formulir, dan surel; menggali biografi melalui peta pikiran, wawancara (ADIKSIMBA), kalimat efektif, serta kata baku KBBI; membedakan teks deskripsi/argumentasi, ragam cerita rakyat, fakta vs opini, majas, dan kalimat langsung/tidak langsung; serta menyusun ringkasan teks eksplanasi ilmiah, laporan hasil pengamatan, poster, dan makna denotatif/konotatif.',
       modulBab: [
         {
-          babTitle: 'Bab 1: Bangga Menjadi Anak Indonesia (Cerita, Surat, & Formulir)',
-          subtitle: 'Unsur Intrinsik Cerita, Surat Resmi vs Pribadi, Formulir, dan Surel',
+          babTitle: 'Bab 1: Bangga Menjadi Anak Indonesia (Cerita, Surat, Formulir, & Surel)',
+          subtitle: 'Tokoh/Watak/Amanat, Ide Pokok, Surat Resmi vs Pribadi, Formulir, & Surel',
           ringkasanBab:
-            'Bab pertama melatih siswa menelaah unsur intrinsik cerita fiksi, membedakan surat resmi dan surat pribadi, mengisi formulir dengan data akurat, serta mengirim surat elektronik (surel) secara santun.',
+            'Melatih siswa menelaah unsur intrinsik cerita (termasuk peran tokoh dan ide pokok paragraf), membedakan ciri surat resmi dan surat pribadi, mengisi formulir dengan data baku, serta menulis surel secara santun.',
           materiDetail: [
-            'Unsur Intrinsik Cerita Pendek meliputi: tokoh (pelaku cerita), watak/penokohan (sifat tokoh), latar (tempat, waktu, dan suasana), alur (urutan peristiwa), serta amanat (pesan moral yang ingin disampaikan penulis kepada pembaca).',
-            'Surat Resmi adalah surat kedinasan yang dikeluarkan oleh lembaga atau instansi. Ciri utamanya memiliki kop (kepala) surat, nomor surat, lampiran, perihal, tanggal, alamat tujuan, salam pembuka, isi resmi dengan bahasa baku, penutup, serta tanda tangan dan stempel lembaga.',
-            'Surat Pribadi ditulis oleh perorangan kepada teman atau keluarga dengan bahasa yang lebih santai dan akrab, tanpa kop surat ataupun nomor surat resmi.',
-            'Formulir adalah lembar isian resmi untuk mencatat data diri secara lengkap dan jujur (nama lengkap, tempat dan tanggal lahir, alamat, serta nomor telepon) sesuai petunjuk pengisian.',
-            'Surat Elektronik (Surel/E-mail) merupakan surat digital melalui internet yang tetap harus memperhatikan bagian subjek (judul pesan), salam pembuka, isi yang jelas, dan salam penutup.'
+            'Unsur Intrinsik Cerita Pendek (seperti kisah Hana "Aku Anak Indonesia"): Tokoh (pelaku cerita: Protagonis = berwatak baik/utama, Antagonis = penentang/berwatak buruk, Tritagonis = penengah), Watak (sifat tokoh), Latar (tempat, waktu, suasana), Alur (urutan peristiwa maju/mundur/campuran), dan Amanat (pesan moral penulis).',
+            'Ide Pokok & Kalimat Utama: Ide pokok adalah gagasan inti yang mendasari keseluruhan isi paragraf (biasanya terdapat pada kalimat utama di awal/deduktif atau akhir/induktif paragraf), sedangkan kalimat lain berfungsi sebagai kalimat penjelas.',
+            'Surat Resmi vs Surat Pribadi: Surat Resmi dikeluarkan instansi/lembaga memakai 9 unsur lengkap (kop/kepala surat, nomor surat, lampiran, perihal, tanggal, alamat tujuan, salam pembuka, isi berbahasa baku, salam penutup & tanda tangan/stempel). Surat Pribadi ditulis perorangan untuk teman/keluarga memakai bahasa santai akrab tanpa kop atau nomor surat.',
+            'Formulir & Kwitansi: Formulir adalah lembar isian resmi data diri yang wajib diisi jujur, lengkap, dan sesuai petunjuk (misal Tempat, Tanggal Lahir: "Sidoarjo, 14 Mei 2014"). Kwitansi adalah bukti pembayaran sah yang memuat nama penerima, jumlah uang (angka & huruf), keperluan, tanggal, dan tanda tangan.',
+            'Surat Elektronik (Surel/E-mail): Pesan digital melalui internet (`nama@domain.com`) yang tetap wajib mencantumkan kolom Kepada (To), Subjek (judul singkat maksud pesan), salam pembuka, isi yang jelas, dan salam penutup sopan.'
           ],
           contohNyata: [
             {
-              judul: 'Perbedaan Bagian Surat Resmi dan Surat Pribadi',
-              isi: 'Surat undangan rapat orang tua dari Kepala SD Negeri di Sidoarjo memakai KOP SURAT dan NOMOR SURAT (Surat Resmi), sedangkan surat cerita liburan untuk sahabat memakai bahasa akrab tanpa kop surat (Surat Pribadi).'
+              judul: 'Perbedaan Surat Resmi vs Surat Pribadi',
+              isi: 'Undangan rapat wali murid dari Kepala SD Negeri di Sidoarjo memakai KOP SURAT, NOMOR SURAT, dan bahasa baku (Surat Resmi); surat cerita liburan kepada sepupu memakai bahasa akrab tanpa kop (Surat Pribadi).'
             },
             {
-              judul: 'Aturan Baku Mengisi Formulir',
-              isi: 'Pada kolom "Tempat, Tanggal Lahir", tulis nama kota dan tanggal secara lengkap, misalnya: Sidoarjo, 14 Mei 2014 (hindari singkatan yang tidak resmi).'
+              judul: 'Mengidentifikasi Watak Tokoh & Ide Pokok',
+              isi: 'Hana yang berani dan teman-teman yang ramah termasuk tokoh protagonis. Untuk mencari ide pokok paragraf, temukan kalimat yang paling umum dan dijelaskan oleh kalimat-kalimat sesudahnya.'
             }
           ],
           rumusAtauAturan: [
-            'Surat Resmi = Kop Surat + Nomor Surat + Perihal + Bahasa Baku | Surat Pribadi = Tanpa Kop/Nomor + Bahasa Akrab.',
-            'Unsur Intrinsik = Tokoh, Watak, Latar, Alur, Amanat.'
+            'Surat Resmi = Kop + Nomor + Perihal + Bahasa Baku | Surat Pribadi = Tanpa Kop/Nomor + Bahasa Akrab.',
+            'Tokoh: Protagonis (baik) · Antagonis (penentang) · Tritagonis (penengah) | Ide Pokok = inti kalimat utama.'
           ]
         },
         {
-          babTitle: 'Bab 2: Musisi Indonesia di Pentas Dunia (Wawancara & Peta Pikiran)',
-          subtitle: 'Menyusun Peta Pikiran dan Melaksanakan Wawancara dengan ADIKSIMBA',
+          babTitle: 'Bab 2: Musisi Indonesia di Pentas Dunia (Wawancara, KBBI, & Kalimat Efektif)',
+          subtitle: 'Peta Pikiran, Pedoman Wawancara ADIKSIMBA, Kalimat Efektif, & Kata Baku',
           ringkasanBab:
-            'Bab kedua membimbing siswa menggali informasi dari teks biografi atau artikel melalui peta pikiran, serta mempersiapkan dan menulis laporan hasil wawancara yang sistematis.',
+            'Membimbing siswa merangkum teks biografi tokoh (seperti pianis Joey Alexander) dengan peta pikiran, melakukan wawancara bertahap dengan ADIKSIMBA, serta memakai kalimat efektif dan kosakata baku KBBI.',
           materiDetail: [
-            'Peta Pikiran (Mind Map) adalah bagan bercabang yang memetakan gagasan pokok di bagian tengah lalu menghubungkannya ke subtopik penting agar bacaan panjang lebih mudah dipahami dan diingat.',
-            'Wawancara adalah kegiatan tanya jawab antara pewawancara (orang yang bertanya) dan narasumber (orang yang ahli atau mengetahui peristiwa) untuk memperoleh informasi faktual.',
-            'Daftar pertanyaan wawancara disusun memakai pedoman ADIKSIMBA (Apa, Di mana, Kapan, Siapa, Mengapa, dan Bagaimana) dengan bahasa yang sopan dan tidak memotong pembicaraan narasumber.',
-            'Langkah Urut Wawancara: (1) Tentukan topik dan hubungi narasumber -> (2) Susun daftar pertanyaan ADIKSIMBA -> (3) Lakukan wawancara dengan santun sambil mencatat atau merekam -> (4) Susun laporan hasil wawancara.'
+            'Peta Pikiran (Mind Map): Bagan bercabang yang menempatkan topik utama di tengah lalu menghubungkannya ke subtopik kunci agar isi teks biografi panjang lebih mudah dipahami dan diingat.',
+            'Wawancara & 4 Tahapnya: Tanya jawab antara pewawancara (penanya) dan narasumber (orang yang ahli atau mengalami peristiwa) untuk menggali fakta. Urutannya: (1) Tentukan topik & hubungi narasumber -> (2) Susun daftar pertanyaan ADIKSIMBA (Apa, Di mana, Kapan, Siapa, Mengapa, Bagaimana) -> (3) Wawancara dengan bahasa santun tanpa memotong -> (4) Tulis laporan hasil wawancara.',
+            'Kalimat Efektif (EYD V): Kalimat yang singkat, jelas, tidak bertele-tele, hemat kata (hindari pemborosan seperti "para siswa-siswa" -> cukup "para siswa" atau "siswa-siswa"; "agar supaya" -> cukup "agar"), serta memiliki minimal Subjek (S) dan Predikat (P) yang jelas.',
+            'Kata Baku vs Tidak Baku (KBBI): Kata baku sesuai kaidah KBBI dipakai pada surat resmi, laporan, dan teks eksplanasi. Contoh wajib hafal: apotek (bukan apotik), izin (bukan ijin), atlet (bukan atlit), aktivitas (bukan aktifitas), praktik (bukan praktek), nasihat (bukan nasehat), jadwal (bukan jadual), kualitas (bukan kwalitas).'
           ],
           contohNyata: [
             {
-              judul: 'Contoh Pertanyaan Wawancara Santun',
-              isi: '"Selamat pagi, Pak. Kapan Bapak mulai merintis usaha kerajinan batik Sidoarjo ini, dan bagaimana cara menjaga kualitas warnanya?" (Memakai kata tanya Kapan dan Bagaimana secara santun).'
+              judul: 'Perbaikan Kalimat Tidak Efektif -> Efektif',
+              isi: 'Salah: "Para siswa-siswa kelas enam harus belajar agar supaya pintar." | Benar: "Para siswa kelas enam harus belajar agar pintar."'
+            },
+            {
+              judul: 'Pertanyaan Wawancara ADIKSIMBA Santun',
+              isi: '"Selamat pagi, Pak. Kapan Bapak mulai merintis usaha Batik Tulis Jetis Sidoarjo ini, dan bagaimana cara menjaga kualitas warnanya?"'
             }
           ],
           rumusAtauAturan: [
-            'Pedoman Pertanyaan Wawancara: ADIKSIMBA (Apa, Di mana, Kapan, Siapa, Mengapa, Bagaimana).'
+            'ADIKSIMBA = Apa, Di mana, Kapan, Siapa, Mengapa, Bagaimana | Kalimat Efektif = S + P jelas + hemat kata.',
+            'Kata Baku KBBI: apotek, izin, atlet, aktivitas, praktik, nasihat, jadwal, kualitas.'
           ]
         },
         {
-          babTitle: 'Bab 3: Taman Nasional & Situs Warisan Dunia (Legenda, Fakta/Opini, & Majas)',
-          subtitle: 'Ragam Cerita Rakyat, Fakta vs Opini, Majas, dan Kalimat Langsung/Tidak Langsung',
+          babTitle: 'Bab 3: Taman Nasional & Situs Warisan Dunia (Cerita Rakyat, Fakta/Opini, & Majas)',
+          subtitle: 'Teks Deskripsi vs Argumentasi, Legenda/Fabel/Mite, Fakta/Opini, Majas, & Kalimat Langsung',
           ringkasanBab:
-            'Bab ketiga mengajarkan cara membedakan ragam cerita rakyat, memisahkan pernyataan fakta dan opini, mengenali gaya bahasa (majas), serta mengubah kalimat langsung menjadi kalimat tidak langsung.',
+            'Mengenal ragam teks deskripsi dan argumentasi, membedakan empat jenis cerita rakyat, memisahkan fakta dari opini, mengenali gaya bahasa (majas), serta mengubah kalimat langsung menjadi tidak langsung.',
           materiDetail: [
-            'Ragam Cerita Rakyat: (1) Legenda = cerita rakyat yang diyakini pernah terjadi dan berkaitan dengan asal-usul tempat/sejarah (Malin Kundang, Sangkuriang, Danau Toba); (2) Mite/Mitos = berkaitan dengan kepercayaan dewa, roh, atau kekuatan gaib; (3) Fabel = tokohnya hewan berperilaku seperti manusia (Kancil dan Buaya); (4) Dongeng = cerita khayalan mengandung pesan budi pekerti (Timun Mas, Bawang Merah dan Bawang Putih).',
-            'Fakta adalah pernyataan berupa kejadian atau data nyata yang dapat dibuktikan kebenarannya (contoh: Taman Nasional Komodo terletak di Provinsi Nusa Tenggara Timur). Opini adalah pendapat, dugaan, atau penilaian pribadi yang belum tentu disetujui semua orang (contoh: Menurut saya, pemandangan pantai itu paling indah di dunia).',
-            'Majas (Gaya Bahasa): Metafora (membandingkan langsung tanpa kata penghubung, misal "raja hutan" untuk singa), Asosiasi/Simile (perbandingan memakai kata "seperti", "bagai", "laksana"), Personifikasi (benda mati seolah-olah hidup seperti manusia, misal "angin berbisik lembut"), dan Hiperbola (melebih-lebihkan kenyataan, misal "suaranya menggelegar membelah angkasa").',
-            'Kalimat Langsung menirukan persis ucapan pembicara dengan tanda petik ("..."), sedangkan Kalimat Tidak Langsung melaporkan kembali ucapan orang lain tanpa tanda petik dengan mengubah kata ganti orang.'
+            'Teks Deskripsi vs Argumentasi: Deskripsi menggambarkan objek nyata (misal Taman Nasional Komodo atau Tanjung Puting) seolah pembaca melihat dan merasakannya langsung. Argumentasi menyampaikan gagasan atau pendapat penulis yang diperkuat data, fakta, dan alasan logis.',
+            'Ragam Cerita Rakyat: (1) Legenda = diyakini pernah terjadi & menjelaskan asal-usul tempat (Malin Kundang, Sangkuriang, Danau Toba); (2) Mite/Mitos = berkaitan dengan dewa, roh, atau kekuatan gaib; (3) Fabel = tokohnya hewan berperilaku seperti manusia (Kancil & Buaya, Kura-Kura & Kelinci); (4) Dongeng = cerita khayalan mengandung pesan budi pekerti (Timun Mas, Bawang Merah & Bawang Putih).',
+            'Fakta vs Opini: Fakta adalah kejadian atau data nyata yang terukur dan dapat dibuktikan kebenarannya (contoh: Taman Nasional Tanjung Puting berada di Kalimantan Tengah). Opini adalah pendapat, dugaan, atau penilaian pribadi (ditandai kata: menurut saya, sebaiknya, paling, sepertinya).',
+            'Majas (Gaya Bahasa): Metafora (perbandingan langsung tanpa kata hubung: "raja hutan", "bintang kelas"), Asosiasi/Simile (memakai kata "seperti", "bagai", "laksana": "wajahnya cerah bagai mentari"), Personifikasi (benda mati seolah hidup seperti manusia: "angin berbisik lembut"), Hiperbola (melebih-lebihkan: "suaranya menggelegar membelah angkasa").',
+            'Kalimat Langsung vs Tidak Langsung: Kalimat langsung menirukan ucapan persis memakai tanda petik ("..."), sedangkan kalimat tidak langsung melaporkan kembali tanpa tanda petik dengan memakai "bahwa/agar" dan mengubah kata ganti ("kamu" -> "aku", "saya" -> "ia/beliau").'
           ],
           contohNyata: [
             {
-              judul: 'Mengubah Kalimat Langsung ke Tidak Langsung',
+              judul: 'Kalimat Langsung ke Tidak Langsung',
               isi: 'Langsung: Ibu berkata, "Kamu harus belajar dengan giat sebelum ujian." -> Tidak Langsung: Ibu berkata bahwa aku harus belajar dengan giat sebelum ujian.'
             },
             {
               judul: 'Peta Nilai Moral Cerita Rakyat',
-              isi: 'Malin Kundang = berbakti kepada orang tua | Bawang Putih = kejujuran dan kebaikan hati | Timun Mas = kerja keras dan pantang menyerah | Kura-Kura dan Kelinci = tidak boleh sombong dan harus menghargai orang lain.'
+              isi: 'Malin Kundang = berbakti kepada orang tua | Bawang Putih = jujur & baik hati | Timun Mas = kerja keras & pantang menyerah | Kura-Kura & Kelinci = tidak sombong.'
             }
           ],
           rumusAtauAturan: [
-            'Fakta = data nyata terukur | Opini = pendapat/perasaan pribadi.',
-            'Kalimat Langsung memakai tanda petik ("...") | Kalimat Tidak Langsung memakai kata penghubung "bahwa" atau "agar" tanpa tanda petik.'
+            'Fakta = data nyata objektif | Opini = pendapat/dugaan ("menurut saya", "sepertinya").',
+            'Kalimat Langsung ("...") -> Kalimat Tidak Langsung (pakai "bahwa", ubah kata ganti, hapus tanda petik).'
           ]
         },
         {
-          babTitle: 'Bab 4: Jeda untuk Iklim (Teks Eksplanasi, Konjungsi, & Makna Kata)',
-          subtitle: 'Struktur Teks Eksplanasi Ilmiah, Kata Hubung, Sinonim/Antonim, & Denotatif/Konotatif',
+          babTitle: 'Bab 4: Jeda untuk Iklim (Eksplanasi, Laporan Pengamatan, Poster, & Makna Kata)',
+          subtitle: 'Struktur Eksplanasi & Laporan Observasi, Konjungsi, Sinonim/Antonim, & Denotatif/Konotatif',
           ringkasanBab:
-            'Bab keempat membahas teks eksplanasi ilmiah yang menjelaskan proses sebab-akibat fenomena alam atau sosial secara faktual, penggunaan konjungsi yang tepat, serta pembedaan makna denotatif dan konotatif.',
+            'Memahami teks eksplanasi ilmiah sebab-akibat, struktur laporan pengamatan dan poster lingkungan, kata hubung, sinonim/antonim, serta makna denotatif dan konotatif.',
           materiDetail: [
-            'Teks Eksplanasi Ilmiah adalah teks nonfiksi yang menjelaskan proses terjadinya suatu peristiwa alam, sosial, atau ilmu pengetahuan secara runtut dan faktual untuk menjawab pertanyaan "mengapa" dan "bagaimana" (bukan khayalan atau opini pribadi).',
-            'Struktur Teks Eksplanasi terdiri atas tiga bagian urut: (1) Pernyataan Umum / Identifikasi Fenomena (pengenalan dan definisi topik), (2) Deretan Penjelas (urutan proses sebab-akibat secara rinci), dan (3) Penutup / Simpulan / Interpretasi (intisari dan tanggapan umum).',
-            'Konjungsi (Kata Hubung): Hubungan SEBAB ("karena", "sebab"), Hubungan AKIBAT ("sehingga", "maka"), Hubungan SYARAT ("jika", "apabila"), dan PENAMBAH INFORMASI ("selain itu", "juga").',
-            'Sinonim adalah kata yang memiliki makna sama atau mirip (contoh: fakta = kenyataan, dampak = akibat). Antonim adalah kata yang berlawanan makna (contoh: hemat x boros, global x lokal).',
-            'Makna Denotatif adalah makna kata yang sebenarnya sesuai kamus (lugas). Makna Konotatif adalah makna kiasan atau ungkapan tambahan yang mengandung nilai rasa tertentu, misalnya: bunga desa (gadis tercantik di desa), tangan besi (kepemimpinan keras dan otoriter), panjang tangan (suka mencuri), banting tulang (bekerja keras), tangan kanan (orang kepercayaan), rendah hati (tidak sombong), dan murah hati (suka memberi atau menolong).'
+            'Teks Eksplanasi Ilmiah: Teks nonfiksi faktual yang menjawab "mengapa" dan "bagaimana" peristiwa alam/sosial terjadi secara runtut sebab-akibat. Strukturnya 3 bagian: (1) Pernyataan Umum (definisi/pengenalan topik), (2) Deretan Penjelas (proses sebab-akibat rinci), dan (3) Penutup / Simpulan / Interpretasi.',
+            'Laporan Hasil Pengamatan (Observasi) & Poster: Laporan pengamatan ditulis faktual setelah mengamati objek langsung dengan struktur urut: (1) Judul, (2) Tujuan Pengamatan, (3) Hasil Pengamatan (data & tempat/waktu), dan (4) Simpulan. Poster adalah media kampanye perpaduan gambar mencolok dan kalimat ajakan singkat-persuasif (misal ajakan hemat listrik dan kurangi plastik).',
+            'Konjungsi (Kata Hubung): Sebab ("karena", "sebab"), Akibat ("sehingga", "maka"), Syarat ("jika", "apabila"), Pertentangan ("tetapi", "sedangkan"), dan Penambah Informasi ("selain itu", "juga").',
+            'Sinonim (persamaan makna: fakta = kenyataan, dampak = akibat) & Antonim (lawan makna: hemat x boros, global x lokal).',
+            'Makna Denotatif vs Konotatif: Denotatif adalah makna sebenarnya sesuai kamus KBBI ("Ibu menyiram bunga melati"). Konotatif adalah makna kiasan bernilai rasa, seperti: bunga desa (gadis tercantik di desa), tangan besi (pemimpin keras/otoriter), panjang tangan (suka mencuri), banting tulang (bekerja keras), tangan kanan (orang kepercayaan), rendah hati (tidak sombong), besar kepala (sombong), ringan tangan (suka menolong atau memukul sesuai konteks), dan murah hati (suka memberi).'
           ],
           contohNyata: [
             {
-              judul: 'Perbandingan Makna Kata "Bunga" dan "Ringan"',
-              isi: 'Denotatif: "Ibu menyiram bunga melati di halaman" (bagian tumbuhan). Konotatif: "Siti menjadi bunga desa karena budi pekertinya halus" (gadis tercantik). Catatan KBBI: ungkapan "ringan tangan" dapat bermakna suka menolong atau suka memukul tergantung konteks kalimat, sedangkan "murah hati" dan "ringan tulang" selalu bermakna positif (suka menolong/rajin bekerja).'
+              judul: 'Meringkas Teks Eksplanasi & Grafik',
+              isi: 'Baca judul dan paragraf 1 -> tandai kata kunci sebab-akibat tiap paragraf -> susun 1–2 kalimat ringkas per paragraf dengan kata sendiri.'
             },
             {
-              judul: 'Cara Meringkas Teks Eksplanasi',
-              isi: 'Baca judul dan paragraf pertama untuk menemukan topik utama -> tandai kata kunci sebab-akibat tiap paragraf -> susun ulang 1–2 kalimat ringkas per paragraf dengan kata sendiri.'
+              judul: 'Denotatif vs Konotatif dalam Kalimat',
+              isi: 'Denotatif: "Jari tangannya tergigit semut merah." | Konotatif: "Meskipun juara kelas, Rina tetap rendah hati (tidak sombong) kepada semua teman."'
             }
           ],
           rumusAtauAturan: [
-            'Struktur Eksplanasi: Pernyataan Umum -> Deretan Penjelas -> Penutup / Simpulan.',
-            'Sebab = karena/sebab | Akibat = sehingga/maka | Syarat = jika/apabila | Tambahan = selain itu/juga.'
+            'Eksplanasi = Pernyataan Umum -> Deretan Penjelas -> Simpulan | Laporan Observasi = Judul -> Tujuan -> Hasil -> Simpulan.',
+            'Konjungsi: karena/sebab (sebab) · sehingga/maka (akibat) · jika/apabila (syarat) · selain itu (tambahan).'
           ]
         }
       ],
       poinKunci: [
-        'Surat Resmi memiliki kop surat, nomor surat, perihal, dan bahasa baku; Wawancara memakai pedoman ADIKSIMBA.',
-        'Fakta bersifat objektif dan terukur, sedangkan Opini berupa pendapat; Kalimat langsung memakai tanda petik ("...").',
-        'Majas: Metafora (perbandingan langsung), Personifikasi (benda mati bertingkah seperti manusia), Simile (seperti/bagai), Hiperbola (melebih-lebihkan).',
-        'Teks Eksplanasi Ilmiah bersifat faktual (Pernyataan Umum -> Deretan Penjelas -> Simpulan); Denotatif = makna kamus, Konotatif = makna kiasan.'
+        'Surat Resmi (kop, nomor, perihal, bahasa baku) x Pribadi; Protagonis (baik) x Antagonis (penentang) x Tritagonis (penengah); Ide Pokok = inti kalimat utama.',
+        'Wawancara memakai ADIKSIMBA; Kalimat Efektif = S+P jelas & hemat kata; Kata Baku KBBI: apotek, izin, atlet, aktivitas, praktik, nasihat.',
+        'Fakta (data nyata) x Opini (pendapat); Majas (Metafora, Simile, Personifikasi, Hiperbola); Kalimat Langsung ("...") x Tidak Langsung.',
+        'Eksplanasi (Pernyataan Umum -> Deretan Penjelas -> Simpulan), Laporan Observasi (Judul-Tujuan-Hasil-Simpulan), & Denotatif (kamus) x Konotatif (kiasan).'
       ],
       rumusAturan: [
-        'Struktur Eksplanasi: Pernyataan Umum -> Deretan Penjelas -> Simpulan/Interpretasi.',
-        'Konjungsi: karena/sebab (sebab), sehingga/maka (akibat), jika/apabila (syarat), selain itu (penambah informasi).'
+        'Konjungsi: karena/sebab (sebab) · sehingga/maka (akibat) · jika/apabila (syarat) · selain itu (penambah).',
+        'Ungkapan Konotatif: tangan kanan (kepercayaan), panjang tangan (mencuri), rendah hati (tidak sombong), banting tulang (kerja keras).'
       ],
       polaPikir: [
-        'Bedakan pernyataan yang dapat dibuktikan dengan data (Fakta) dan kalimat yang berisi penilaian atau dugaan seperti "menurut saya", "sebaiknya", atau "paling" (Opini).',
-        'Pada soal makna kata, uji apakah kata tersebut bermakna benda fisik sesuai KBBI (Denotatif) atau ungkapan kiasan (Konotatif).'
+        'Uji Fakta vs Opini dengan mencari bukti terukur (Fakta) atau kata penilaian subjektif seperti "menurut saya", "sebaiknya", "paling" (Opini).',
+        'Saat mencari kalimat efektif, coret kata yang bermakna ganda seperti "agar supaya", "para siswa-siswa", atau "saling bantu-membantu".'
       ],
       sumberResmi: [
         {
           title: 'Buku Bahasa Indonesia: Anak-Anak yang Mengubah Dunia (Kelas VI)',
-          publisher: 'Sistem Informasi Perbukuan Kemendikbudristek',
-          url: 'https://buku.kemdikbud.go.id/katalog/bahasa-indonesia-anak-anak-yang-mengubah-dunia-untuk-sdmi-kelas-vi'
+          publisher: 'Sistem Informasi Perbukuan Kemendikdasmen RI',
+          url: 'https://buku.kemendikdasmen.go.id/katalog/bahasa-indonesia-anak-anak-yang-mengubah-dunia-untuk-sdmi-kelas-vi'
         },
         {
-          title: 'KBBI Daring Resmi (Cek Kata Baku & Makna Kata)',
-          publisher: 'Badan Pengembangan dan Pembinaan Bahasa Kemendikbudristek',
-          url: 'https://kbbi.kemdikbud.go.id/'
+          title: 'KBBI VI Daring Resmi (Cek Kata Baku & Makna Kata)',
+          publisher: 'Badan Pengembangan dan Pembinaan Bahasa Kemendikdasmen RI',
+          url: 'https://kbbi.kemendikdasmen.go.id/'
+        },
+        {
+          title: 'Portal Resmi Badan Bahasa (EYD V & Sastra)',
+          publisher: 'Badan Bahasa Kemendikdasmen RI',
+          url: 'https://badanbahasa.kemendikdasmen.go.id/'
         }
       ]
     }
@@ -154,109 +165,131 @@ export const SUBJECTS: SubjectInfo[] = [
     speechLang: 'en-US',
     blockColor: '#2d72b8',
     accentHex: '#1f538a',
-    description: 'Modul 3 Unit: Vegetables & Preferences, Hygiene Habits, & Past Experience (My Next Words).',
+    description: 'Modul 4 Unit (My Next Words + Sidoarjo): Vegetables, Hygiene Habits, Past Tense (V2 & Was/Were), & Feelings/Recount.',
     fullMinutes: 45,
     quickMinutes: 15,
     materi: {
       ringkasan:
-        'Modul Bahasa Inggris Kelas VI Semester Ganjil memadukan materi modul ajar daerah Kabupaten Sidoarjo dan buku paket Kemendikbudristek "My Next Words Grade 6": mengenal kosakata sayuran sehat dan ungkapan suka/tidak suka, kebiasaan menjaga kebersihan diri (Hygiene Habits), serta menceritakan pengalaman masa lampau menggunakan Simple Past Tense (Verb 2, was/were, did/didn\'t) dan Time Order Words.',
+        'Modul Bahasa Inggris Kelas VI Semester Ganjil memadukan buku paket resmi Kemendikbudristek ("My Next Words Grade 6" Unit 1–6) dan modul siswa Kabupaten Sidoarjo: menguasai kosakata sayuran sehat & ungkapan kesukaan (too/either), kebiasaan hidup bersih (Hygiene Habits + modal should), tata bahasa Simple Past Tense (Regular & Irregular Verbs V2, kalimat negatif didn\'t + V1, tanya Did + S + V1, serta nominal was/were), ungkapan perasaan (feelings), WH-Questions lampau, dan Time Order Words.',
       modulBab: [
         {
           babTitle: 'Unit 1: Vegetables & Expressing Likes / Dislikes',
-          subtitle: 'Kosakata Sayuran Sehat dan Kalimat Suka/Tidak Suka',
+          subtitle: 'Kosakata Sayuran Sehat, Kandungan Gizi, Dialog Kesukaan, serta "Too" vs "Either"',
           ringkasanBab:
-            'Mempelajari nama-nama sayuran dalam bahasa Inggris, ciri fisik warna dan kandungan gizinya, serta dialog menanyakan dan menyatakan kesukaan.',
+            'Mempelajari nama sayuran dalam bahasa Inggris beserta ciri warna, bentuk, dan cara penyajiannya, serta cara menyatakan suka atau tidak suka dengan sopan.',
           materiDetail: [
-            'Sayuran Populer: Carrot (wortel — panjang berwarna oranye cerah, kaya Vitamin A untuk kesehatan mata/eyes), Spinach (bayam), Cabbage (kubis/kol — daun berlapis bulat), Lettuce (selada), Cucumber (mentimun), Tomato (tomat), Cauliflower (kembang kol), Broccoli (brokoli).',
-            'Sayuran yang Umumnya Dimasak & Ciri Fisiknya: Potato (kentang — umumnya tidak dimakan mentah, harus dimasak dulu), Eggplant / Aubergine (terong ungu panjang, lembut saat dimasak balado), Corn (jagung kuning manis, lezat dibakar/grilled), Pumpkin (labu bulat besar berkulit oranye tebal, cocok untuk sup manis atau pai).',
-            'Bumbu Dapur: Onion (bawang bombay/merah — beraroma tajam yang dapat membuat mata berair saat diiris/make eyes water), Garlic (bawang putih), Chili (cabai).',
-            'Pola Dialog Likes/Dislikes: "Do you like broccoli?" -> "Yes, I do." atau "No, I don\'t." | Menyatakan alasan: "I don\'t like onions because they make me cry." | Menyatakan kesamaan: kalimat positif memakai "too", kalimat negatif memakai "either" ("I don\'t like raw onions, either").'
+            'Sayuran Populer & Manfaatnya: Carrot (wortel — panjang berwarna oranye cerah, kaya Vitamin A untuk kesehatan mata/eyes), Spinach (bayam — sayuran hijau kaya zat besi), Cabbage (kubis/kol — bulat berdaun lapis), Lettuce (selada), Cucumber (mentimun), Tomato (tomat), Broccoli (brokoli), Cauliflower (kembang kol).',
+            'Sayuran yang Harus Dimasak & Ciri Khasnya: Potato (kentang — umumnya tidak dimakan mentah/cannot eat raw, harus dimasak dahulu), Eggplant / Aubergine (terong ungu panjang yang lembut saat digoreng atau dimasak balado), Corn (jagung kuning manis, lezat dibakar/grilled), Pumpkin (labu bulat besar berkulit oranye tebal).',
+            'Bumbu Dapur: Onion (bawang bombay/merah — berbau tajam hingga membuat mata berair/make eyes water), Garlic (bawang putih), Chili (cabai pedas).',
+            'Pola Dialog Likes/Dislikes & Kesamaan: "Do you like broccoli?" -> "Yes, I do." / "No, I don\'t." Alasan: "I don\'t like onions because they make me cry." Untuk kesamaan kalimat positif pakai "too" ("I like carrots, too"), sedangkan kalimat negatif pakai "either" ("I don\'t like raw onions, either").'
           ],
           contohNyata: [
             {
               judul: 'Dialog Tanya Jawab Sayuran Favorit',
               isi: 'Dina: "What is your favorite vegetable?" | Edo: "My favorite vegetable is corn because it is sweet and yellow."'
+            },
+            {
+              judul: 'Penggunaan "Too" vs "Either"',
+              isi: 'Positif: "Ayu likes spinach, and Budi likes spinach, TOO." | Negatif: "Siti doesn\'t like raw onions, and Ani doesn\'t like them, EITHER."'
             }
           ],
           rumusAtauAturan: [
-            'Do you like [noun]? -> Yes, I do / No, I don\'t.',
-            'Kesamaan positif memakai "too" (I like carrots, too) | Kesamaan negatif memakai "either" (I don\'t like onions, either).'
+            'Do you like [noun]? -> Yes, I do / No, I don\'t. | Positif = ... too | Negatif = ... either.'
           ]
         },
         {
-          babTitle: 'Unit 2: Our Hygiene Habits',
-          subtitle: 'Kebiasaan Sehat Menjaga Kebersihan Tubuh Sehari-Hari',
+          babTitle: 'Unit 2: Our Hygiene Habits & Giving Advice ("Should")',
+          subtitle: 'Rutinitas Kebersihan Diri Sehari-Hari, Frekuensi, & Saran Kesehatan',
           ringkasanBab:
-            'Menggunakan kosakata alat serta rutinitas kebersihan diri dan kata kerja bantu "should" untuk memberikan saran hidup sehat.',
+            'Menguasai ungkapan rutinitas menjaga kebersihan diri (oral, hand, nail, hair, body hygiene) dan memberikan saran kesehatan memakai "should / shouldn\'t".',
           materiDetail: [
-            'Brush my teeth (menggosok gigi dengan toothbrush dan toothpaste): dianjurkan minimal dua kali sehari (twice a day — pagi setelah sarapan dan malam sebelum tidur).',
-            'Wash my hands (mencuci tangan memakai sabun/soap dan air mengalir): wajib dilakukan terutama sebelum makan (before eating) dan setelah menggunakan toilet (after using the toilet) agar bebas kuman berbahaya (free from harmful germs).',
-            'Cut my nails (memotong kuku dengan nail clipper): dilakukan secara teratur seminggu sekali (once a week) agar kuman dan kotoran tidak bersembunyi di bawah kuku.',
-            'Comb my hair (menyisir rambut dengan comb di depan cermin), Wash my hair (keramas mencuci rambut menggunakan shampoo agar kulit kepala bersih), dan Take a bath / Take a shower (mandi setiap hari).'
+            'Brush my teeth (menggosok gigi dengan toothbrush & toothpaste): minimal dua kali sehari (twice a day — pagi setelah sarapan dan malam sebelum tidur).',
+            'Wash my hands (mencuci tangan dengan sabun/soap dan air mengalir): wajib dilakukan sebelum makan (before eating) dan setelah memakai toilet (after using the toilet) agar bebas kuman (free from harmful germs).',
+            'Cut my nails (memotong kuku memakai nail clipper): dilakukan rutin seminggu sekali (once a week) agar kotoran dan kuman tidak bersarang di bawah kuku.',
+            'Comb my hair (menyisir rambut dengan comb), Wash my hair (keramas mencuci rambut memakai shampoo), dan Take a bath / Take a shower (mandi setiap hari agar badan segar).',
+            'Memberi Saran Kesehatan ("Should" vs "Shouldn\'t"): Gunakan "should + Verb 1" untuk hal baik yang dianjurkan ("We should take a shower every day") dan "shouldn\'t + Verb 1" untuk hal yang harus dihindari ("We shouldn\'t eat with dirty hands").'
           ],
           contohNyata: [
             {
-              judul: 'Kalimat Saran Kesehatan (Modal "should")',
-              isi: '"To keep our body healthy and fresh, we should take a shower every day and keep our bedroom clean."'
+              judul: 'Alasan Hidup Bersih dalam Kalimat Inggris',
+              isi: '"I wash my hands before eating to keep my body healthy and free from germs." | "I brush my teeth twice a day so my teeth stay clean and strong."'
             }
           ],
           rumusAtauAturan: [
             'Brush teeth = twice a day | Cut nails = once a week | Wash hands = before eating & after using the toilet.',
-            'Saran kebaikan memakai modal "should" + Verb 1 (sebaiknya).'
+            'Saran Baik = S + should + Verb 1 | Larangan Saran = S + shouldn\'t + Verb 1.'
           ]
         },
         {
-          babTitle: 'Unit 3: Past Activities & A Trip to the Zoo (Simple Past Tense)',
-          subtitle: 'Mengacu My Next Words Grade 6: Verb 2, Was/Were, Did/Didn\'t, & Time Order',
+          babTitle: 'Unit 3: Simple Past Tense — Verbs (V2) & Nominal "Was / Were" (My Next Words 1–3)',
+          subtitle: 'Regular & Irregular Verbs, Kalimat Negatif/Tanya (Did/Didn\'t), dan Was vs Were',
           ringkasanBab:
-            'Menceritakan kegiatan atau pengalaman masa lampau (yesterday, last night, last Sunday, two days ago) menggunakan Simple Past Tense dan urutan waktu cerita.',
+            'Menceritakan aktivitas maupun keberadaan di masa lampau sesuai Unit 1–3 buku "My Next Words Grade 6" menggunakan kata kerja bentuk kedua (Verb 2) dan to be lampau (was/were).',
           materiDetail: [
-            'Irregular Verbs (Kata Kerja Tak Beraturan -> Verb 2): go -> went, see -> saw, eat -> ate, buy -> bought, feel -> felt, give -> gave (bukan gived!), make -> made, have -> had, do -> did, take -> took, come -> came, meet -> met.',
-            'Regular Verbs (Kata Kerja Beraturan +ed): study -> studied, visit -> visited, walk -> walked, play -> played, look -> looked.',
-            'To Be Masa Lampau (Nominal Past): gunakan "was" untuk subjek tunggal (I, He, She, It) dan "were" untuk subjek jamak atau You (You, We, They), misalnya: "Yesterday, Dimas was very happy, and all the elephants were very big."',
-            'Aturan Penting Kalimat Negatif & Tanya Past Tense: gunakan "didn\'t + Verb 1" ("She didn\'t go to school") dan "Did + subjek + Verb 1?" ("Did you take pictures? Yes, I did / No, I didn\'t"). Kata kerja kembali ke Verb 1!',
-            'Kata Tanya (WH-Questions): Who (siapa yang menemani), Where (tempat tujuan), When (waktu), What (kegiatan/benda), Why (alasan, misalnya "because feeding animals was forbidden" = dilarang). Time Order Words: First (pertama) -> Next / Then (kemudian) -> After that (setelah itu) -> Finally (akhirnya).'
+            'Keterangan Waktu Lampau (Adverb of Time): yesterday (kemarin), last night (tadi malam), last week (minggu lalu), last Sunday (Minggu lalu), two days ago (dua hari lalu).',
+            'Regular Verbs (+d/+ed): study -> studied, visit -> visited, watch -> watched, cook -> cooked, clean -> cleaned, wash -> washed, walk -> walked, play -> played, look -> looked.',
+            'Irregular Verbs (Bentuk V2 Tak Beraturan): go -> went, see -> saw, eat -> ate, buy -> bought, feel -> felt, give -> gave (bukan gived!), make -> made, have -> had, do -> did, take -> took, come -> came, meet -> met, drink -> drank, sleep -> slept.',
+            'Aturan Negatif & Tanya (Wajib V1!): Kalimat Positif pakai Verb 2 ("I studied last night"). Kalimat Negatif pakai "didn\'t + Verb 1" ("My sister didn\'t study"; "Rina didn\'t go"). Kalimat Tanya pakai "Did + S + Verb 1?" ("Did you visit the museum? Yes, I did / No, I didn\'t").',
+            'Nominal Past ("Was" vs "Were"): Pengganti is/am/are saat tidak ada kata kerja aksi. Gunakan "WAS" untuk I, He, She, It, nama tunggal ("I was in Bali last week"; "He wasn\'t sad"). Gunakan "WERE" untuk You, We, They, subjek jamak ("They were at the library yesterday"; "Were you tired? Yes, I was").'
+          ],
+          contohNyata: [
+            {
+              judul: 'Perbandingan Kalimat Verbal vs Nominal Lampau',
+              isi: 'Verbal (+): "Siti ATE ice cream and BOUGHT a souvenir." | Verbal (-): "She DIDN\'T EAT ice cream." | Nominal: "Cici WAS happy, and the elephants WERE big."'
+            }
+          ],
+          rumusAtauAturan: [
+            'Positif: S + V2 | Negatif: S + didn\'t + V1 | Tanya: Did + S + V1?',
+            'Nominal: I / He / She / It + was | You / We / They + were.'
+          ]
+        },
+        {
+          babTitle: 'Unit 4: Feelings, WH-Questions, & Recount Stories (My Next Words 4–6)',
+          subtitle: 'Kosakata Perasaan (Adjectives), Kata Tanya WH-, & Urutan Cerita (Time Order Words)',
+          ringkasanBab:
+            'Menanyakan dan mendeskripsikan perasaan di masa lalu, membuat kalimat tanya informatif WH-Questions, serta menyusun teks cerita pengalaman lampau (Recount Text) secara runtut.',
+          materiDetail: [
+            'Adjectives of Feelings (Kata Sifat Perasaan): happy (senang), sad (sedih), tired (lelah), hungry (lapar), thirsty (haus), angry (marah), scared (takut), worried (khawatir), nervous (gugup), excited (bersemangat). Pola: "How did Cici feel yesterday?" -> "She felt tired" / "She was happy."',
+            'WH-Questions dalam Simple Past: What (apa yang dilakukan: "What did you do yesterday?"), Where (tempat: "Where did you go?"), When (waktu: "When did you arrive?"), Who (siapa orangnya: "Who did you go with?"), Why (alasan), How (keadaan/perasaan).',
+            'Time Order Words (Kata Urutan Waktu): First (pertama/awalnya) -> Next / Then (kemudian/lalu) -> After that (setelah itu) -> Finally (akhirnya/penutup cerita).',
+            'Memahami Teks Recount (Pengalaman ke Kebun Binatang): Kenali kalimat kunci seperti "because feeding the animals was forbidden" (forbidden = dilarang) dan urutkan kegiatan sesuai penanda waktu (First, Next, After that, Finally).'
           ],
           contohNyata: [
             {
               judul: 'Teks Recount Singkat: A Trip to the Zoo',
-              isi: '"Yesterday, Edo went to the zoo. First, he bought a ticket. Next, he saw two big tigers sleeping under a tree. He didn\'t feed the animals because it was forbidden. Finally, he went home happily."'
-            },
-            {
-              judul: 'Kalimat Positif vs Negatif Simple Past',
-              isi: 'Positif (memakai Verb 2): "Last Sunday, Siti ATE ice cream and BOUGHT a souvenir." | Negatif (memakai didn\'t + Verb 1): "Rina didn\'t GO to the zoo yesterday."'
+              isi: '"Yesterday, Edo went to the zoo. First, he bought a ticket. Next, he saw two big tigers sleeping under a tree. He didn\'t feed them because it was forbidden. Finally, he went home happily."'
             }
           ],
           rumusAtauAturan: [
-            'Positif: S + Verb 2 | Negatif: S + didn\'t + Verb 1 | Tanya: Did + S + Verb 1?',
-            'Nominal: I/He/She/It + was | You/We/They + were.'
+            'WH-Question Past: WH-word + did + S + Verb 1? (atau WH-word + was/were + S?)',
+            'Urutan Cerita: First -> Next / Then -> After that -> Finally.'
           ]
         }
       ],
       poinKunci: [
-        'Carrot kaya Vitamin A untuk mata (eyes); Potato perlu dimasak dahulu; Pumpkin bulat besar kulit oranye; Eggplant/Aubergine terong ungu.',
-        'Hygiene: brush teeth twice a day, wash hands before eating & after using the toilet, cut nails once a week, wash hair = keramas.',
-        'Simple Past Verb 2: go-went, see-saw, eat-ate, buy-bought, feel-felt, give-gave, make-made, have-had, visit-visited; negatif = didn\'t + Verb 1.',
-        'Time Order Words: First -> Next / Then -> After that -> Finally; Who (siapa), forbidden (dilarang).'
+        'Carrot kaya Vitamin A untuk eyes; Potato dimasak dahulu; Eggplant/Aubergine terong ungu; Pumpkin bulat oranye besar; Onion bikin mata berair.',
+        'Hygiene: brush teeth twice a day, wash hands before eating & after using the toilet, cut nails once a week, wash hair = keramas; saran = should + V1.',
+        'Simple Past V2: go-went, see-saw, eat-ate, buy-bought, feel-felt, give-gave, make-made, have-had, study-studied; negatif = didn\'t + V1; Nominal: I/He/She/It was | You/We/They were.',
+        'Feelings (tired, happy, sad, hungry, thirsty, worried) & WH-Questions (What, Where, Who, When, Why, How); Time Order: First -> Next/Then -> After that -> Finally.'
       ],
       rumusAturan: [
-        'Past Positif = S + Verb 2 | Past Negatif = S + didn\'t + Verb 1 | Past Tanya = Did + S + Verb 1?',
-        'Past Nominal = S + was/were + kata sifat/keterangan tempat.'
+        'Verbal Past: (+) S + V2 | (-) S + didn\'t + V1 | (?) Did + S + V1?',
+        'Nominal Past: I/He/She/It + was | You/We/They + were.'
       ],
       polaPikir: [
-        'Periksa penanda waktu lampau ("yesterday", "last Sunday", "last week"): gunakan Verb 2 pada kalimat positif, namun kembalikan ke Verb 1 jika sudah ada "did" atau "didn\'t".',
-        'Gunakan "either" pada akhir kalimat negatif ("I don\'t like..., either") dan "too" pada kalimat positif.'
+        'Cek apakah ada "did" atau "didn\'t" di kalimat: jika sudah ada "did/didn\'t", kata kerjanya HARUS kembali ke bentuk dasar (Verb 1), bukan Verb 2!',
+        'Jika kalimat tidak memiliki kata kerja aksi (hanya diikuti tempat atau kata sifat seperti happy/tired/in Bali), gunakan "was" atau "were".'
       ],
       sumberResmi: [
         {
           title: "My Next Words Grade 6 - Student's Book (Kurikulum Merdeka)",
-          publisher: 'EYLC Team, Sistem Informasi Perbukuan Kemendikbudristek',
-          url: 'https://buku.kemdikbud.go.id/katalog/my-next-words-grade-6-students-book-for-elementary-school'
+          publisher: 'EYLC Team, Sistem Informasi Perbukuan Kemendikdasmen RI',
+          url: 'https://buku.kemendikdasmen.go.id/katalog/my-next-words-grade-6-students-book-for-elementary-school'
         },
         {
           title: "Teacher's Book - My Next Words Grade 6",
-          publisher: 'Sistem Informasi Perbukuan Kemendikbudristek',
-          url: 'https://buku.kemdikbud.go.id/katalog/teachers-book-my-next-words-grade-6'
+          publisher: 'Sistem Informasi Perbukuan Kemendikdasmen RI',
+          url: 'https://buku.kemendikdasmen.go.id/katalog/teachers-book-my-next-words-grade-6'
         },
         {
           title: 'Grammar Reference: Past Simple & Health Vocabulary',
@@ -274,50 +307,50 @@ export const SUBJECTS: SubjectInfo[] = [
     speechLang: 'id-ID',
     blockColor: '#946237',
     accentHex: '#704725',
-    description: 'Modul 4 Pasinaon (Tantri Basa): Teks Informasi, Tembang Pangkur, Basa Rinengga, & Unggah-Ungguh.',
+    description: 'Modul 4 Pasinaon (Tantri Basa): Teks Informasi & Pariwara, Tembang Pangkur, Basa Rinengga & Purwakanthi, & Unggah-Ungguh.',
     fullMinutes: 45,
     quickMinutes: 15,
     materi: {
       ringkasan:
-        'Modul Basa Jawa Kelas VI adhedhasar buku Tantri Basa Jawa Timur lan modul guru Kabupaten Sidoarjo nyakup 4 pasinaon pokok: mbedakake teks informasi (pawarta lan persuasi/pariwara), paugeran sarta nggancarake tembang macapat Pangkur, basa rinengga (paribasan, bebasan, saloka, panyandra, panyendhu), lan unggah-ungguh basa ngoko sarta krama kang trep.',
+        'Modul Basa Jawa Kelas VI adhedhasar buku Tantri Basa Jawa Timur (Wulangan 1–3) lan modul guru Kabupaten Sidoarjo nyakup 4 pasinaon pokok: mbedakake jinis teks informasi (pawarta 5W+1H, persuasi, pariwara/iklan, lan sesanti/slogan), paugeran sarta nggancarake 11 tembang macapat mligine Tembang Pangkur, basa rinengga (paribasan, bebasan, saloka, panyandra, panyendhu, lan purwakanthi), sarta unggah-ungguh basa Ngoko lan Krama kang trep.',
       modulBab: [
         {
-          babTitle: 'Pasinaon 1: Teks Informasi (Pawarta, Persuasi, & Pariwara)',
-          subtitle: 'Mbedakake Kabar Fakta Kedadeyan karo Ukara Ajakan',
+          babTitle: 'Pasinaon 1: Teks Informasi (Pawarta, Persuasi, Pariwara, & Sesanti)',
+          subtitle: 'Mbedakake Kabar Fakta Kedadeyan, Ajakan, Iklan, lan Slogan',
           ringkasanBab:
             'Teks informasi nduweni ancas menehi kawruh utawa katrangan adhedhasar kasunyatan nyata (fakta objektif, dudu crita khayalan utawa panemu pribadi penulis).',
           materiDetail: [
-            'Titikan utama teks informasi: isine wujud fakta nyata, ukarane lugas, gampang dimangerteni, lan ora ngemot panemu pribadi penulis.',
-            'Teks Pawarta (Berita): ngabarake kedadeyan nyata kanthi unsur 5W+1H tanpa ngajak pamaca tumindak (tuladha: pawarta udan deres lan wit ambruk ing Sidoarjo).',
-            'Teks Persuasi / Slogan: nduweni ancas ngajak, ngyakinake, utawa mbujuk pamaca supaya gelem nindakake tumindak becik (biasane ana tembung ajakan "Ayo...").',
-            'Media Cetak teks informasi: koran, majalah, lan buku pelajaran. Media Elektronik: radhio, televisi, lan internet.'
+            'Titikan Utama Teks Informasi: Isine wujud fakta nyata, ukarane lugas, gampang dimangerteni, lan ora ngemot panemu pribadi penulis.',
+            'Teks Pawarta (Berita): Ngabarake kedadeyan nyata kanthi unsur 5W+1H (Apa, Sapa, Kapan, Ing ngendi, Geneya, Kepriye) tanpa ngajak pamaca tumindak (tuladha: pawarta udan deres lan wit ambruk ing Sidoarjo).',
+            'Teks Persuasi: Nduweni ancas ngajak, ngyakinake, utawa mbujuk pamaca supaya gelem nindakake tumindak becik (biasane ana tembung ajakan "Ayo...", "Mangga...").',
+            'Pariwara (Iklan) & Sesanti (Slogan): Pariwara yaiku teks informasi kang nawakake barang utawa jasa supaya pamaca kepengin tuku/nggunakake. Sesanti (slogan) yaiku ukara cekak, mentes, lan gampang dieling-eling kanggo mbangun semangat (tuladha: "Rawe-rawe rantas, malang-malang putung").',
+            'Media Teks Informasi: Media Cetak (koran, majalah, buku pelajaran, brosur) lan Media Elektronik (radhio, televisi, internet).'
           ],
           contohNyata: [
             {
-              judul: 'Bedane Ukara Pawarta lan Persuasi',
-              isi: 'Pawarta: "Wingi sore udan deres nyebabake wit ambruk ing Sidoarjo." | Persuasi: "Ayo kabeh murid kelas enem padha sregep sinau lan njaga karesikan!"'
+              judul: 'Bedane Pawarta, Persuasi, lan Pariwara',
+              isi: 'Pawarta: "Wingi sore udan deres nyebabake wit ambruk ing Sidoarjo." | Persuasi: "Ayo kabeh murid padha njaga karesikan sekolah!" | Pariwara: "Ayo tuku Batik Tulis Jetis Sidoarjo, rega murah kualitas unggul!"'
             }
           ],
           rumusAtauAturan: [
-            'Pawarta = menehi kabar fakta kedadeyan | Persuasi = ngajak lan ngyakinake pamaca.'
+            'Pawarta = kabar fakta 5W+1H | Persuasi = ajakan tumindak becik | Pariwara = iklan barang/jasa | Sesanti = slogan cekak.'
           ]
         },
         {
           babTitle: 'Pasinaon 2: Tembang Macapat & Tembang Pangkur',
-          subtitle: 'Guru Gatra, Guru Wilangan, Guru Lagu, lan Nggancarake Tembang',
+          subtitle: '11 Jinis Macapat, Guru Gatra-Wilangan-Lagu, Watak, lan Nggancarake',
           ringkasanBab:
-            'Ing kasusastran Jawa ana 11 jinis tembang macapat (Maskumambang, Mijil, Sinom, Kinanthi, Asmaradana, Gambuh, Dhandhanggula, Durma, Pangkur, Megatruh, lan Pocung) kang kaiket dening 3 paugeran baku.',
+            'Ing kasusastran Jawa ana 11 jinis tembang macapat kang kaiket dening 3 paugeran baku, kanthi fokus ing Wulangan 2 yaiku Tembang Pangkur.',
           materiDetail: [
-            'Guru Gatra: cacahing larik utawa baris ing saben sak pada (bait).',
-            'Guru Wilangan: cacahing wanda (suku kata) ing saben sak gatra/larik.',
-            'Guru Lagu (dhong-dhinging swara): tibaning swara vokal (a, i, u, e, o) ing pungkasan saben gatra.',
-            'Tembang Pangkur nduweni watak sereng, gagah, lan tegas kanggo ngandharake pitutur utawa pepenget. Cacahing larike ana 7 gatra saben sapada.',
-            'Nggancarake tembang: kagiyatan ngowahi tembang macapat dadi karangan gancaran (prosa utawa ukara padinan biasa) supaya isi lan pitutur luhure luwih gampang dimangerteni.'
+            '11 Jinis Tembang Macapat: Maskumambang, Mijil, Sinom, Kinanthi, Asmaradana, Gambuh, Dhandhanggula, Durma, Pangkur, Megatruh, lan Pocung (nggambarake lakuning urip manungsa saka lair nganti seda).',
+            'Telung Paugeran Baku: (1) Guru Gatra = cacahing larik/baris saben sapada (bait); (2) Guru Wilangan = cacahing wanda (suku kata) saben sak gatra; (3) Guru Lagu (dhong-dhinging swara) = tibaning swara vokal (a, i, u, e, o) ing pungkasan saben gatra.',
+            'Tembang Pangkur (Serat Wulangreh / Tantri Basa): Nduweni watak sereng, gagah, tegas, lan mantep kanggo ngandharake pitutur utawa pepenget (tuladha: "Mingkar-mingkuring angkara..."). Cacahing larike ana 7 gatra saben sapada.',
+            'Nggancarake Tembang: Kagiyatan ngowahi tembang macapat dadi karangan gancaran (prosa utawa ukara padinan biasa) kanthi negesi tembung angel dhisik supaya pitutur luhure luwih gampang dimangerteni.'
           ],
           contohNyata: [
             {
-              judul: 'Ngetung Gatra Kapisan Tembang Pangkur',
-              isi: '"Ming-kar-ming-ku-ring-ang-ka-ra" -> cacahe 8 wanda, swara pungkasan "a" = 8a.'
+              judul: 'Ngetung Paugeran Gatra 1 & 2 Tembang Pangkur',
+              isi: '"Ming-kar-ming-ku-ring-ang-ka-ra" = 8 wanda, swara pungkasan "a" (8a) | "A-ka-ra-na ka-ren-an mar-di si-wi" = 11 wanda, swara "i" (11i).'
             }
           ],
           rumusAtauAturan: [
@@ -325,63 +358,64 @@ export const SUBJECTS: SubjectInfo[] = [
           ]
         },
         {
-          babTitle: 'Pasinaon 3: Basa Rinengga',
-          subtitle: 'Paribasan, Bebasan, Saloka, Panyandra, lan Panyendhu',
+          babTitle: 'Pasinaon 3: Basa Rinengga & Purwakanthi',
+          subtitle: 'Paribasan, Bebasan, Saloka, Panyandra, Panyendhu, lan Purwakanthi',
           ringkasanBab:
-            'Basa rinengga yaiku basa kang dipaesi utawa dipacaki supaya katon luwih endah lan ngresepake. (Cathetan: teks pawarta ing koran nganggo basa lugas saengga ora klebu basa rinengga).',
+            'Basa rinengga yaiku basa kang dipaesi supaya katon endah lan ngresepake ing crita utawa geguritan. (Cathetan: teks pawarta nganggo basa lugas saengga dudu basa rinengga).',
           materiDetail: [
-            'Paribasan: unen-unen kang ajeg panganggone, nduweni teges wantah (apa anane, ora ngemu surasa pepindhan). Tuladha: "Becik ketitik ala ketara" (tumindak becik lan ala mesthi bakal ketara tembe mburine), "Jer basuki mawa beya" (saben gegayuhan mbutuhake ragad utawa pangurbanan), "Adigang, adigung, adiguna" (ngendelake kekuwatan, kaluhuran/pangkat, lan kepinterane dhewe).',
-            'Bebasan: unen-unen kang ajeg panganggone, nduweni teges entar (kiasan) ngemu pepindhan tumrap kahanan, sipat, utawa tumindake manungsa. Tuladha: "Ngundhuh wohing pakarti" (nampa piwales saka tumindake dhewe), "Kaya banyu karo lenga" (sedulur utawa wong loro kang ora bisa rukun).',
-            'Saloka: unen-unen kang ajeg panganggone, nduweni teges entar (kiasan) kang ngemu pepindhan marang kewan utawa samubarang. Tuladha: "Kebo nusu gudel" (wong tuwa njaluk wuruk marang wong enom), "Gajah alingan suket teki" (wong gedhe utawa nduweni pangkat kang nyoba ndhelikake kaluputane nanging tetep ketara).',
-            'Panyandra: ukara basa rinengga kanggo ngalembana (memuji) kaendahan perangan awak utawa alam (tuladha: "Alise nanggal sepisan" tegese njlirit mlengkung tipis endah kaya rembulan tanggal siji; "Drijine mucuk eri" tegese lincip alus). Kosok baline yaiku Panyendhu kanggo nyacad utawa nyemomi perangan awak/tumindak (tuladha: irunge pesek, lambene ndomble).'
+            'Paribasan: Unen-unen ajeg panganggone, teges wantah (apa anane, ora ngemu pepindhan). Tuladha: "Becik ketitik ala ketara" (tumindak becik lan ala mesthi bakal ketara), "Jer basuki mawa beya" (gegayuhan mbutuhake ragad/pangurbanan), "Adigang, adigung, adiguna" (ngendelake kekuwatan, pangkat, lan kepinteran).',
+            'Bebasan: Unen-unen ajeg, teges entar (kiasan) ngemu pepindhan kahanan, sipat, utawa tumindake manungsa. Tuladha: "Ngundhuh wohing pakarti" (nampa piwales tumindake dhewe), "Kaya banyu karo lenga" (sedulur loro ora bisa rukun).',
+            'Saloka: Unen-unen ajeg, teges entar ngemu pepindhan kewan utawa barang minangka jejere. Tuladha: "Kebo nusu gudel" (wong tuwa njaluk wuruk marang wong enom), "Gajah alingan suket teki" (wong gedhe/pangkat sing ndhelikake kaluputane nanging tetep ketara).',
+            'Panyandra x Panyendhu: Panyandra kanggo ngalembana (memuji) kaendahan ("Alise nanggal sepisan", "Drijine mucuk eri"); Panyendhu kanggo nyacad utawa nyemomi ("Irunge pesek", "Lambene ndomble").',
+            'Purwakanthi (Gandhenge Swara/Tembung): Guru Swara = runtut swara vokale ("Ana awan ana pangan" -> an-an); Guru Sastra = runtut aksara konsonane ("Bobot, bibit, bebet" -> b); Guru Basa/Lumaksita = tembung pungkasan gatra dibaleni ing wiwitan gatra candhake.'
           ],
           contohNyata: [
             {
-              judul: 'Bedane Paribasan, Bebasan, lan Saloka',
-              isi: 'Paribasan = teges wantah (Becik ketitik ala ketara) | Bebasan = kiasan kahanan/tumindak (Ngundhuh wohing pakarti) | Saloka = kiasan kewan/barang minangka pepindhan jejer (Kebo nusu gudel, Gajah alingan suket teki).'
+              judul: 'Mbedakake Paribasan, Bebasan, Saloka, lan Purwakanthi',
+              isi: 'Paribasan = wantah (Becik ketitik ala ketara) | Bebasan = kiasan kahanan (Ngundhuh wohing pakarti) | Saloka = kiasan kewan/barang (Kebo nusu gudel) | Purwakanthi = swara/aksara runtut (Bobot, bibit, bebet).'
             }
           ],
           rumusAtauAturan: [
-            'Panyandra (memuji kaendahan) x Panyendhu (nyacad) | Adigang (kekuwatan), Adigung (kaluhuran/pangkat), Adiguna (kepinteran).'
+            'Panyandra (ngalembana) x Panyendhu (nyacad) | Adigang (kuwat), Adigung (pangkat), Adiguna (pinter).'
           ]
         },
         {
           babTitle: 'Pasinaon 4: Unggah-Ungguh Basa Jawa',
-          subtitle: 'Tata Krama Basa Ngoko lan Basa Krama Alus/Inggil',
+          subtitle: 'Ragam Ngoko Lugu, Ngoko Alus, Krama Lugu, lan Krama Inggil/Alus',
           ringkasanBab:
-            'Ngulinakake tata krama sopan santun lan nguri-uri budaya Jawa nalika guneman karo kanca sebaya, wong tuwa, utawa Bapak Ibu Guru tanpa nyampur ragam ngoko lan krama.',
+            'Ngulinakake tata krama sopan santun nalika guneman karo kanca sebaya, adhik, wong tuwa, utawa Bapak Ibu Guru tanpa nyampur ragam ngoko lan krama.',
           materiDetail: [
-            'Basa Ngoko: digunakake nalika guneman karo kanca sabangku utawa kanca raket kang wis kulina.',
-            'Basa Krama (Krama Alus): wajib digunakake siswa nalika matur marang Bapak Ibu Guru, wong tuwa, utawa tamu kang diajeni.',
-            'Aturan Baku Krama Inggil: Tembung krama inggil MUNG kena kanggo ngurmati wong liya (Bapak, Ibu, Guru), ORA kena kanggo awak dhewe ("kula"). Kanggo awak dhewe kudu nganggo tembung krama lugu/madya (upamane: nedha, nginum, tilem, kesah, matur/sanjang), aja nganggo tembung ngoko.'
+            'Ngoko Lugu & Ngoko Alus: Ngoko lugu kabeh tembunge ngoko (kanggo kanca raket/sabangku utawa wong tuwa marang bocah). Ngoko alus tembunge ngoko dicampur krama inggil kanggo ngajeni wong kang wis akrab nanging pangkate luwih dhuwur.',
+            'Krama Lugu (Madya) & Krama Alus (Inggil): Krama alus wajib digunakake siswa nalika matur marang Bapak Ibu Guru, wong tuwa, utawa tamu kang diajeni.',
+            'Aturan Emas Krama Inggil: Tembung Krama Inggil MUNG kena kanggo ngurmati wong liya (Bapak, Ibu, Simbah, Guru), ORA kena kanggo awak dhewe ("kula"). Kanggo awak dhewe wajib nganggo tembung krama lugu/madya (nedha, nginum, tilem, kesah, matur/sanjang), aja nganggo tembung ngoko.'
           ],
           contohNyata: [
             {
-              judul: 'Tabel Tembung Ngoko -> Krama Lugu/Madya (Kanggo Kula) -> Krama Inggil (Kanggo Guru/Wong Tuwa)',
-              isi: 'Mangan -> nedha (kula) / dhahar (Ibu/Bapak) | Ngombe -> nginum (kula) / ngunjuk (Bapak) | Turu -> tilem (kula) / sare (Bapak) | Lunga -> kesah (kula) / tindak (Guru) | Ngomong -> matur marang wong tuwa utawa sanjang (kula) / ngendika (Ibu Guru).'
+              judul: 'Tabel Tembung Ngoko -> Krama Lugu (Kula) -> Krama Inggil (Guru/Wong Tuwa)',
+              isi: 'Mangan -> nedha (kula) / dhahar (Ibu/Bapak) | Ngombe -> nginum (kula) / ngunjuk (Bapak) | Turu -> tilem (kula) / sare (Bapak) | Lunga -> kesah (kula) / tindak (Guru) | Ngomong -> matur/sanjang (kula) / ngendika (Guru) | Teka -> dhateng (kula) / rawuh (Guru).'
             },
             {
               judul: 'Ukara Unggah-Ungguh Kang Trep',
-              isi: '"Ibu sampun DHAHAR sekul pecel, dene kula sampun NEDHA." | "Bapak nembe NGUNJUK kopi, dene kula nembe NGINUM teh."'
+              isi: '"Ibu sampun DHAHAR sekul pecel, dene kula sampun NEDHA." | "Bapak Guru nembe NGENDIKA ing ngajeng kelas, dene kula MATUR kanthi alon."'
             }
           ],
           rumusAtauAturan: [
-            'Kanggo Bapak/Ibu/Guru: dhahar, ngunjuk, sare, tindak, ngendika. Kanggo "kula": nedha, nginum, tilem, kesah, matur.'
+            'Kanggo Bapak/Ibu/Guru: dhahar, ngunjuk, sare, tindak, ngendika, rawuh. Kanggo "kula": nedha, nginum, tilem, kesah, matur/sanjang, dhateng.'
           ]
         }
       ],
       poinKunci: [
-        'Teks pawarta = fakta 5W+1H (media cetak: koran/majalah/buku); Teks persuasi = ajakan ("Ayo...").',
-        'Paugeran Macapat Pangkur: 7 gatra (8a - 11i - 8u - 7a - 12u - 8a - 8i); 11 tembang macapat Jawa.',
-        'Paribasan (Becik ketitik ala ketara), Bebasan (Ngundhuh wohing pakarti), Saloka (Kebo nusu gudel, Gajah alingan suket teki), Panyandra (Alise nanggal sepisan) x Panyendhu.',
-        'Unggah-ungguh: Bapak/Ibu/Guru = dhahar, ngunjuk, sare, tindak, ngendika; Kula = nedha, nginum, tilem, kesah, matur.'
+        'Teks informasi: Pawarta (fakta 5W+1H), Persuasi (ajakan "Ayo..."), Pariwara (iklan barang/jasa), Sesanti (slogan cekak); media cetak vs elektronik.',
+        '11 Tembang Macapat; Paugeran Pangkur: 7 gatra (8a - 11i - 8u - 7a - 12u - 8a - 8i), watake sereng/gagah, nggancarake = ngowahi dadi prosa.',
+        'Paribasan (Becik ketitik ala ketara), Bebasan (Ngundhuh wohing pakarti), Saloka (Kebo nusu gudel, Gajah alingan suket teki), Panyandra x Panyendhu, & Purwakanthi.',
+        'Unggah-ungguh: Bapak/Ibu/Guru = dhahar, ngunjuk, sare, tindak, ngendika, rawuh; Kula = nedha, nginum, tilem, kesah, matur.'
       ],
       rumusAturan: [
         'Pangkur: 8a - 11i - 8u - 7a - 12u - 8a - 8i.',
         'Krama Inggil mligi kanggo ngurmati wong liya, ora kena kanggo awake dhewe ("kula").'
       ],
       polaPikir: [
-        'Cek jejer (subjek) ukara unggah-ungguh: yen jejere "kula", aja milih dhahar/sare/ngunjuk lan aja dicampur ngoko.',
+        'Cek jejer (subjek) ukara unggah-ungguh: yen jejere "kula", aja milih dhahar/sare/ngunjuk/rawuh lan aja dicampur tembung ngoko.',
         'Yen ana jeneng kewan utawa barang minangka pepindhan ing wiwitan unen-unen (Kebo, Gajah), iku kalebu Saloka.'
       ],
       sumberResmi: [
@@ -391,14 +425,14 @@ export const SUBJECTS: SubjectInfo[] = [
           url: 'https://dindik.jatimprov.go.id/'
         },
         {
-          title: 'Pelestarian Bahasa Daerah & Sastra Jawa',
-          publisher: 'Badan Pengembangan dan Pembinaan Bahasa Kemendikbudristek',
-          url: 'https://badanbahasa.kemdikbud.go.id/'
+          title: 'Portal Pelestarian Bahasa Daerah & Sastra Nusantara',
+          publisher: 'Badan Pengembangan dan Pembinaan Bahasa Kemendikdasmen RI',
+          url: 'https://badanbahasa.kemendikdasmen.go.id/'
         },
         {
-          title: 'Balai Bahasa Provinsi Jawa Timur (Kamus & Kesusastraan)',
-          publisher: 'Kemendikbudristek Provinsi Jawa Timur',
-          url: 'https://balaibahasajatim.kemdikbud.go.id/'
+          title: 'KBBI & Kamus Istilah Kebahasaan Resmi',
+          publisher: 'Kemendikdasmen Republik Indonesia',
+          url: 'https://kbbi.kemendikdasmen.go.id/'
         }
       ]
     }
@@ -411,30 +445,33 @@ export const SUBJECTS: SubjectInfo[] = [
     speechLang: 'id-ID',
     blockColor: '#1f8a70',
     accentHex: '#14614e',
-    description: "Modul 4 Bab: Mad Thabi'i, Mad Bertemu Hamzah/Sukun/Tasydid, Mad Khusus, & Surah Al-Qadr/Al-'Alaq.",
+    description: "Modul 4 Bab: Alif Lam & Mad Thabi'i, Mad Bertemu Sukun/Tasydid, 6 Mad Khusus, & Surah Al-Qadr/Al-'Alaq.",
     fullMinutes: 45,
     quickMinutes: 15,
     materi: {
       ringkasan:
-        "Modul BTQ Kelas VI mengupas tuntas ilmu tajwid Hukum Bacaan Mad (Mad Thabi'i dan cabang Mad Far'i lengkap dengan jumlah harakat serta contoh lafaz mushaf Al-Qur'an) serta kajian mendalam Surah Al-Qadr dan Surah Al-'Alaq.",
+        "Modul BTQ Kelas VI mengupas tuntas ilmu tajwid Hukum Bacaan Alif Lam (Qamariyah dan Syamsiyah), pembagian lengkap 13 Hukum Bacaan Mad (Mad Thabi'i dan cabang Mad Far'i lengkap dengan jumlah harakat serta contoh lafaz mushaf Al-Qur'an), dan kajian ayat, terjemahan, serta tajwid Surah Al-Qadr dan Surah Al-'Alaq.",
       modulBab: [
         {
-          babTitle: "Bab 1: Mad Thabi'i & Mad Bertemu Hamzah",
-          subtitle: "Mad Asli (2 Harakat), Mad Wajib Muttasil, dan Mad Jaiz Munfasil",
+          babTitle: "Bab 1: Alif Lam (Qamariyah/Syamsiyah), Mad Thabi'i, & Mad Hamzah",
+          subtitle: "Hukum Alif Lam (ال), Mad Asli (2 Harakat), Mad Wajib Muttasil, dan Mad Jaiz Munfasil",
           ringkasanBab:
-            "Hukum Mad dibagi menjadi Mad Thabi'i (Asli) dan Mad Far'i (Cabang karena bertemu hamzah, sukun, tasydid, atau waqaf).",
+            "Menguasai cara membaca huruf Alif Lam (ال) di awal kata benda Arab serta membedakan Mad Thabi'i dengan dua cabang Mad yang bertemu huruf Hamzah.",
           materiDetail: [
+            'Alif Lam Qamariyah (Izhar Qamariyah): Alif Lam (الْ) bertemu salah satu dari 14 huruf ا ب غ ح ج ك و خ ف ع ق ي م هـ (terhimpun: اَبْغِ حَجَّكَ وَخَفْ عَقِيْمَهُ). Tandanya huruf Lam bertanda SUKUN (ـْ) dan bunyi "L" dibaca JELAS tanpa tasydid (contoh: الْقَمَرُ، الْحَمْدُ، الْفَجْرِ، الْمَلٰئِكَةُ).',
+            'Alif Lam Syamsiyah (Idgham Syamsiyah): Alif Lam (ال) bertemu salah satu dari 14 huruf sisa (ت ث د ذ ر ز س ش ص ض ط ظ ل ن). Tandanya huruf sesudah Alif Lam bertanda TASYDID (ـّ) sehingga bunyi "L" melebur tidak dibaca jelas (contoh: الشَّمْسُ dibaca asy-syamsu, الضَّالِّيْنَ، النَّاسِ).',
             "Mad Thabi'i (Mad Asli): Alif setelah fathah, Wau sukun setelah dhammah, atau Ya sukun setelah kasrah yang tidak bertemu hamzah, sukun, maupun tasydid -> dibaca panjang 2 harakat / 1 alif (contoh: قَالَ، يَقُوْلُ، لَيَطْغٰى، يَتَوَلّٰى).",
             "Mad Wajib Muttasil: Mad Thabi'i bertemu huruf Hamzah (ء) DALAM SATU KATA bersambung -> wajib dibaca panjang 4–5 harakat (contoh: جَاءَ، السَّمَاءُ، الشِّتَاءِ، الْمَلٰئِكَةُ).",
             "Mad Jaiz Munfasil: Mad Thabi'i bertemu huruf Hamzah (أ / إ) TERPISAH DI LAIN KATA -> boleh dibaca panjang 2, 4, atau 5 harakat (contoh: إِنَّا أَنْزَلْنٰهُ، كَلَّا إِنَّهَا)."
           ],
           contohNyata: [
             {
-              judul: 'Cara Mudah Membedakan Wajib vs Jaiz',
-              isi: 'Lihat posisi Hamzah: jika menyatu dalam satu kata (جَاءَ / الْمَلٰئِكَةُ) = Mad Wajib Muttasil. Jika terpisah di kata berikutnya (إِنَّا أَنْزَلْنٰهُ) = Mad Jaiz Munfasil.'
+              judul: 'Membedakan Alif Lam & Wajib vs Jaiz',
+              isi: 'Alif Lam bersukun tanpa tasydid = Qamariyah (الْفَجْرِ); bertasydid tanpa sukun Lam = Syamsiyah (النَّاسِ). Hamzah 1 kata = Wajib Muttasil (جَاءَ); lain kata = Jaiz Munfasil (إِنَّا أَنْزَلْنٰهُ).'
             }
           ],
           rumusAtauAturan: [
+            'Qamariyah = Lam sukun dibaca jelas "L" | Syamsiyah = huruf setelahnya bertasydid, "L" melebur.',
             "Mad Thabi'i = 2 harakat | Mad Wajib Muttasil = 4–5 harakat (1 kata) | Mad Jaiz Munfasil = lain kata."
           ]
         },
@@ -442,19 +479,19 @@ export const SUBJECTS: SubjectInfo[] = [
           babTitle: 'Bab 2: Mad Bertemu Sukun, Tasydid, & Fawatihus Suwar',
           subtitle: "Mad Lazim Kilmi/Harfi, Mad 'Arid Lissukun, dan Mad Layyin",
           ringkasanBab:
-            'Mengenal mad berharakat panjang 6 ketukan ketika bertemu tasydid atau sukun, huruf pembuka surah (Fawatihus Suwar), serta mad saat waqaf.',
+            'Mengenal hukum mad berharakat panjang 6 ketukan ketika bertemu tasydid atau sukun asli, huruf pembuka surah (Fawatihus Suwar), serta mad saat berhenti (waqaf).',
           materiDetail: [
-            'Mad Lazim Mutsaqqal Kilmi (6 harakat): Mad Thabi\'i bertemu huruf bertanda TASYDID (ـّ) dalam satu kata (contoh: وَلَا الضَّالِّيْنَ، الْحَاقَّةُ).',
-            'Mad Lazim Mukhaffaf Kilmi (6 harakat): Mad Thabi\'i bertemu huruf bersukun asli dalam satu kata tanpa tasydid. Di seluruh Al-Qur\'an hanya terdapat pada kata آلْآنَ (aal-aana) dalam Surah Yunus ayat 51 dan 91.',
-            'Mad Lazim Mutsaqqal Harfi / Harfi Musyba\' (6 harakat): Huruf pembuka surah (Fawatihus Suwar) dari kelompok نَقَصَ عَسَلُكُمْ (ن، ق، ص، ع، س، ل، ك، م) yang dieja tiga huruf dan diidghamkan (dilebur bertasydid ke huruf sesudahnya), contohnya huruf Lam pada الۤمّۤ dan huruf Sin pada طٰسۤمّۤ. (Jika dieja 3 huruf tanpa diidghamkan seperti huruf Mim di akhir الۤمّۤ disebut Mukhaffaf Harfi 6 harakat).',
-            'Mad Lazim Mukhaffaf Harfi / Mad Thabi\'i Harfi (2 harakat): Huruf pembuka surah yang tergabung dalam kalimat حَيٌّ طَهُرَ (ح، ي، ط، هـ، ر) yang dieja dua huruf dan dibaca 2 harakat, contoh: طٰهٰ (Thaa Haa) dan huruf Ya pada يٰسۤ.',
-            'Mad \'Arid Lissukun (2, 4, atau 6 harakat): Mad Thabi\'i diikuti huruf hidup yang disukunkan karena berhenti (waqaf) di akhir ayat (contoh: إِلٰهِ النَّاسِ، رَبِّ الْعَالَمِيْنَ).',
-            'Mad Layyin / Lin (2, 4, atau 6 harakat): Wau sukun (وْ) atau Ya sukun (يْ) didahului harakat fathah lalu diikuti huruf hidup yang diwaqafkan (contoh: مِنْ خَوْفٍ، قُرَيْشٍ، الصَّيْفِ).'
+            "Mad Lazim Mutsaqqal Kilmi (6 harakat): Mad Thabi'i bertemu huruf bertanda TASYDID (ـّ) dalam satu kata (contoh: وَلَا الضَّالِّيْنَ، الْحَاقَّةُ).",
+            "Mad Lazim Mukhaffaf Kilmi (6 harakat): Mad Thabi'i bertemu huruf bersukun asli dalam satu kata tanpa tasydid. Di seluruh Al-Qur'an hanya terdapat pada kata آلْآنَ (aal-aana) dalam Surah Yunus ayat 51 dan 91.",
+            "Mad Lazim Mutsaqqal Harfi / Harfi Musyba' (6 harakat): Huruf pembuka surah (Fawatihus Suwar) dari kelompok نَقَصَ عَسَلُكُمْ (ن، ق، ص، ع، س، ل، ك، م) yang dieja tiga huruf dan diidghamkan (dilebur bertasydid ke huruf sesudahnya), contohnya huruf Lam pada الۤمّۤ dan huruf Sin pada طٰسۤمّۤ. (Jika dieja 3 huruf tanpa diidghamkan seperti Mim di akhir الۤمّۤ disebut Mukhaffaf Harfi 6 harakat).",
+            "Mad Lazim Mukhaffaf Harfi / Mad Thabi'i Harfi (2 harakat): Huruf pembuka surah yang tergabung dalam kalimat حَيٌّ طَهُرَ (ح، ي، ط، هـ، ر) yang dieja dua huruf dan dibaca 2 harakat, contoh: طٰهٰ (Thaa Haa) dan huruf Ya pada يٰسۤ.",
+            "Mad 'Arid Lissukun (2, 4, atau 6 harakat): Mad Thabi'i diikuti huruf hidup yang disukunkan karena berhenti (waqaf) di akhir ayat (contoh: إِلٰهِ النَّاسِ، رَبِّ الْعَالَمِيْنَ).",
+            "Mad Layyin / Lin (2, 4, atau 6 harakat): Wau sukun (وْ) atau Ya sukun (يْ) didahului harakat fathah lalu diikuti huruf hidup yang diwaqafkan (contoh: مِنْ خَوْفٍ، قُرَيْشٍ، الصَّيْفِ)."
           ],
           contohNyata: [
             {
               judul: 'Pengecualian Unik dalam Mushaf',
-              isi: 'Mad Lazim Mukhaffaf Kilmi hanya ada pada kata آلْآنَ (QS Yunus: 51 & 91). Huruf pembuka surah 2 harakat ingat rumus: حَيٌّ طَهُرَ (seperti طٰهٰ); huruf 6 harakat diidghamkan: نَقَصَ عَسَلُكُمْ (Mutsaqqal Harfi).'
+              isi: 'Mad Lazim Mukhaffaf Kilmi hanya ada pada kata آلْآنَ (QS Yunus: 51 & 91). Huruf pembuka surah 2 harakat ingat rumus: حَيٌّ طَهُرَ (طٰهٰ); huruf 6 harakat diidghamkan: نَقَصَ عَسَلُكُمْ.'
             }
           ],
           rumusAtauAturan: [
@@ -462,21 +499,21 @@ export const SUBJECTS: SubjectInfo[] = [
           ]
         },
         {
-          babTitle: "Bab 3: Mad Khusus (Badal, 'Iwad, Silah, Tamkin, Farqi)",
-          subtitle: 'Lima Hukum Mad Khusus dalam Ilmu Tajwid',
+          babTitle: "Bab 3: Enam Hukum Mad Khusus (Badal, 'Iwad, Silah, Tamkin, Farqi)",
+          subtitle: 'Ciri Khas Hamzah, Tanwin Fathah Waqaf, Ha\' Dhamir, Dua Ya, & Hamzah Tanya',
           ringkasanBab:
-            'Mengidentifikasi ciri khas huruf Hamzah, tanwin fathah saat waqaf, Ha\' dhamir, pertemuan dua Ya, dan mad pembeda kalimat tanya.',
+            'Mengidentifikasi ciri khas huruf Hamzah di awal kata, tanwin fathah saat waqaf, Ha\' dhamir, pertemuan dua Ya, dan mad pembeda kalimat tanya.',
           materiDetail: [
-            'Mad Badal (2 harakat): Hamzah bertemu huruf mad dalam satu kata, asalnya dua hamzah berurutan lalu hamzah kedua diganti huruf mad (contoh: اٰمَنُوْا، اُوْتُوْا، إِيْمَانًا).',
-            'Mad \'Iwad (2 harakat): Berhenti (waqaf) pada akhir ayat berharakat fathatain (ـً) selain huruf ta\' marbuthah (ة) sehingga tanwin fathah dibaca fathah panjang 2 harakat (contoh: عَلِيْمًا حَكِيْمًا dibaca hakiimaa, اَفْوَاجًا dibaca afwaajaa).',
-            'Mad Silah Qasirah (2 harakat): Huruf Ha\' dhamir (ـهٗ / ـهٖ) diapit dua huruf berharakat hidup dan TIDAK bertemu hamzah (contoh: لَهٗ مَا، إِنَّهٗ كَانَ).',
-            'Mad Silah Tawilah (4–5 harakat): Ha\' dhamir diapit dua huruf berharakat hidup dan BERTEMU Hamzah pada kata berikutnya (contoh: بِهٖ أَحَدٌ، مَالَهٗ أَخْلَدَهٗ).',
-            'Mad Tamkin (2 harakat): Pertemuan dua huruf Ya dalam satu kata, Ya pertama kasrah bertasydid (يِّ) dan Ya kedua sukun (يْ) (contoh: حُيِّيْتُمْ، النَّبِيِّيْنَ).',
-            'Mad Farqi (6 harakat): Mad Badal (hamzah tanya/istifham) bertemu tasydid alif-lam untuk membedakan kalimat tanya dan kalimat berita (contoh: قُلْ آلذَّكَرَيْنِ). Dalam buku tajwid BTQ, bacaan Mad Farqi hanya terdapat di 4 tempat dalam Al-Qur\'an (QS Al-An\'am 143–144, Yunus 59, dan An-Naml 59).'
+            "Mad Badal (2 harakat): Hamzah bertemu huruf mad dalam satu kata, asalnya dua hamzah berurutan lalu hamzah kedua diganti huruf mad (contoh: اٰمَنُوْا، اُوْتُوْا، إِيْمَانًا).",
+            "Mad 'Iwad (2 harakat): Berhenti (waqaf) pada akhir ayat berharakat fathatain (ـً) selain huruf ta' marbuthah (ة) sehingga tanwin fathah dibaca fathah panjang 2 harakat (contoh: عَلِيْمًا حَكِيْمًا dibaca hakiimaa, اَفْوَاجًا dibaca afwaajaa).",
+            "Mad Silah Qasirah (2 harakat): Huruf Ha' dhamir (ـهٗ / ـهٖ) diapit dua huruf berharakat hidup dan TIDAK bertemu hamzah (contoh: لَهٗ مَا، إِنَّهٗ كَانَ).",
+            "Mad Silah Tawilah (4–5 harakat): Ha' dhamir diapit dua huruf berharakat hidup dan BERTEMU Hamzah pada kata berikutnya (contoh: بِهٖ أَحَدٌ، مَالَهٗ أَخْلَدَهٗ).",
+            "Mad Tamkin (2 harakat): Pertemuan dua huruf Ya dalam satu kata, Ya pertama kasrah bertasydid (يِّ) dan Ya kedua sukun (يْ) (contoh: حُيِّيْتُمْ، النَّبِيِّيْنَ).",
+            "Mad Farqi (6 harakat): Mad Badal (hamzah tanya/istifham) bertemu tasydid alif-lam untuk membedakan kalimat tanya dan kalimat berita (contoh: قُلْ آلذَّكَرَيْنِ). Terdapat di 4 tempat dalam Al-Qur'an (QS Al-An'am 143–144, Yunus 59, An-Naml 59)."
           ],
           contohNyata: [
             {
-              judul: 'Pasangan Kunci Cepat',
+              judul: 'Pasangan Kunci Cepat Mad Khusus',
               isi: 'Ha\' dhamir tanpa hamzah = Qasirah (2h) | Ha\' dhamir + hamzah = Tawilah (4–5h) | Dua Ya = Tamkin | Fathatain waqaf selain ة = \'Iwad.'
             }
           ],
@@ -486,39 +523,40 @@ export const SUBJECTS: SubjectInfo[] = [
         },
         {
           babTitle: "Bab 4: Kajian Surah Al-Qadr & Surah Al-'Alaq",
-          subtitle: 'Kandungan Ayat, Sejarah Wahyu Pertama, dan Tajwid Surah',
+          subtitle: 'Kandungan Ayat, Sejarah Wahyu Pertama, dan Analisis Tajwid Surah',
           ringkasanBab:
             'Memahami makna, jumlah ayat, sejarah turunnya, serta hukum tajwid pada Surah Al-Qadr (ke-97) dan Surah Al-\'Alaq (ke-96).',
           materiDetail: [
             'Surah Al-Qadr (surah ke-97, 5 ayat, Makkiyah): artinya Kemuliaan (malam Lailatul Qadar). Kemuliaan beribadah pada Lailatul Qadar lebih baik daripada seribu bulan (ayat 3: خَيْرٌ مِّنْ اَلْفِ شَهْرٍ).',
-            'Pada ayat 4 Surah Al-Qadr, lafaz وَالرُّوْحُ (Ar-Ruh) yang turun bersama malaikat adalah Malaikat Jibril a.s. Kata الْمَلٰئِكَةُ mengandung Mad Wajib Muttasil; ayat 1 إِنَّا أَنْزَلْنٰهُ mengandung Mad Jaiz Munfasil.',
+            'Pada ayat 4 Surah Al-Qadr, lafaz وَالرُّوْحُ (Ar-Ruh) yang turun bersama malaikat adalah Malaikat Jibril a.s. Kata الْمَلٰئِكَةُ mengandung Mad Wajib Muttasil + Alif Lam Qamariyah; ayat 1 إِنَّا أَنْزَلْنٰهُ mengandung Mad Jaiz Munfasil.',
             'Ayat 5 penutup Surah Al-Qadr: سَلٰمٌ هِيَ حَتّٰى مَطْلَعِ الْفَجْرِ artinya "Sejahteralah (malam itu) sampai terbit fajar".',
-            'Surah Al-\'Alaq (surah ke-96, 19 ayat, Makkiyah): artinya Segumpal Darah. Ayat 1–5 adalah WAHYU PERTAMA kepada Nabi Muhammad saw. di Gua Hira dengan kata pertama اِقْرَأْ (Iqra\' = Bacalah!) — mengajarkan pentingnya membaca dan menuntut ilmu dengan perantaraan pena/kalam (ayat 4: الَّذِيْ عَلَّمَ بِالْقَلَمِ).',
-            'Ayat 3 Surah Al-\'Alaq (اِقْرَأْ وَرَبُّكَ الْأَكْرَمُ) tidak mengandung hukum bacaan mad sama sekali. Ayat 5 berbunyi عَلَّمَ الْإِنْسَانَ مَا لَمْ يَعْلَمْ (Dia mengajarkan manusia apa yang tidak diketahuinya).',
-            'Ayat 6–19 mengecam manusia yang melampaui batas (seperti Abu Jahal yang melarang Nabi salat di sisi Ka\'bah), dan ditutup ayat 19: "كَلَّا لَا تُطِعْهُ وَاسْجُدْ وَاقْتَرِبْ" (perintah bersujud dan mendekatkan diri kepada Allah).'
+            "Surah Al-'Alaq (surah ke-96, 19 ayat, Makkiyah): artinya Segumpal Darah. Ayat 1–5 adalah WAHYU PERTAMA kepada Nabi Muhammad saw. di Gua Hira dengan kata pertama اِقْرَأْ (Iqra' = Bacalah!) — mengajarkan pentingnya membaca dan menuntut ilmu dengan perantaraan pena/kalam (ayat 4: الَّذِيْ عَلَّمَ بِالْقَلَمِ).",
+            "Ayat 3 Surah Al-'Alaq (اِقْرَأْ وَرَبُّكَ الْأَكْرَمُ) tidak mengandung hukum bacaan mad sama sekali. Ayat 5 berbunyi عَلَّمَ الْإِنْسَانَ مَا لَمْ يَعْلَمْ (Dia mengajarkan manusia apa yang tidak diketahuinya).",
+            "Ayat 6–19 mengecam manusia yang melampaui batas (seperti Abu Jahal yang melarang Nabi salat di sisi Ka'bah), dan ditutup ayat 19: \"كَلَّا لَا تُطِعْهُ وَاسْجُدْ وَاقْتَرِبْ\" (perintah bersujud dan mendekatkan diri kepada Allah)."
           ],
           contohNyata: [
             {
-              judul: 'Cek Tajwid Ayat Pilihan Al-\'Alaq',
-              isi: 'لَيَطْغٰى (ayat 6) & يَتَوَلّٰى (ayat 13) memiliki tanda fathah berdiri di huruf akhir -> hukum bacaannya Mad Thabi\'i (2 harakat). Ayat 3 اِقْرَأْ وَرَبُّكَ الْأَكْرَمُ -> tidak ada bacaan mad.'
+              judul: "Cek Tajwid Ayat Pilihan Al-'Alaq",
+              isi: "لَيَطْغٰى (ayat 6) & يَتَوَلّٰى (ayat 13) memiliki fathah berdiri di akhir -> Mad Thabi'i (2 harakat). الْقَلَمِ = Alif Lam Qamariyah. Ayat 3 اِقْرَأْ وَرَبُّكَ الْأَكْرَمُ -> tidak ada bacaan mad."
             }
           ],
           rumusAtauAturan: [
-            'Al-Qadr = ke-97 (5 ayat, Kemuliaan, > 1000 bulan) | Al-\'Alaq = ke-96 (19 ayat, Segumpal Darah, wahyu pertama ayat 1–5).'
+            "Al-Qadr = ke-97 (5 ayat, Kemuliaan, > 1000 bulan) | Al-'Alaq = ke-96 (19 ayat, Segumpal Darah, wahyu pertama ayat 1–5)."
           ]
         }
       ],
       poinKunci: [
-        'Wajib Muttasil (hamzah 1 kata, 4–5h), Jaiz Munfasil (hamzah lain kata), Mutsaqqal Kilmi (tasydid 1 kata, 6h).',
-        'Mukhaffaf Kilmi pada آلْآنَ (6h); Fawatihus Suwar: حَيٌّ طَهُرَ (2h) vs نَقَصَ عَسَلُكُمْ (6h Mutsaqqal Harfi); Mad Farqi 4 tempat (6h).',
-        'Surah Al-Qadr (97, 5 ayat): Lailatul Qadar > 1000 bulan, Ar-Ruh = Malaikat Jibril a.s., ayat 5 = sejahtera sampai terbit fajar.',
-        'Surah Al-\'Alaq (96, 19 ayat): Wahyu pertama (1–5) perintah membaca & belajar dengan kalam; ayat 3 tanpa mad; ayat 19 wasjud waqtarib.'
+        'Alif Lam Qamariyah (Lam sukun dibaca jelas L: اَبْغِ حَجَّكَ وَخَفْ عَقِيْمَهُ) x Alif Lam Syamsiyah (huruf bertasydid, L melebur).',
+        "Mad Thabi'i (2h), Wajib Muttasil (hamzah 1 kata, 4–5h), Jaiz Munfasil (hamzah lain kata), Mutsaqqal Kilmi (tasydid 1 kata, 6h), Mukhaffaf Kilmi (آلْآنَ, 6h).",
+        "Fawatihus Suwar: حَيٌّ طَهُرَ (2h) vs نَقَصَ عَسَلُكُمْ (6h); Badal (2h), 'Iwad (2h), Silah Qasirah (2h)/Tawilah (4–5h), Tamkin (2h), Farqi (6h).",
+        "Surah Al-Qadr (97, 5 ayat, >1000 bulan, Ar-Ruh = Jibril a.s.) & Al-'Alaq (96, 19 ayat, wahyu pertama 1–5, ayat 3 tanpa mad)."
       ],
       rumusAturan: [
-        'Mad Badal = 2h | Mad \'Iwad = 2h | Silah Qasirah = 2h | Silah Tawilah = 4–5h | Tamkin = 2h | Farqi = 6h.'
+        "Mad Badal = 2h | 'Iwad = 2h | Silah Qasirah = 2h | Silah Tawilah = 4–5h | Tamkin = 2h | Farqi = 6h.",
+        "Qamariyah = Lam bertanda sukun (الْ) | Syamsiyah = huruf sesudah Lam bertasydid (الشَّ)."
       ],
       polaPikir: [
-        'Periksa letak huruf hamzah, sukun, atau tasydid terhadap huruf mad sebelum menentukan nama hukum mad.',
+        'Periksa letak tanda sukun vs tasydid pada Alif Lam, serta posisi hamzah, sukun, atau tasydid pada huruf Mad sebelum menentukan nama hukumnya.',
         'Ingat ciri khas ayat-ayat Surah Al-Qadr dan Al-\'Alaq agar tidak tertukar terjemahan maupun hukum tajwidnya.'
       ],
       sumberResmi: [
@@ -528,14 +566,14 @@ export const SUBJECTS: SubjectInfo[] = [
           url: 'https://quran.kemenag.go.id/'
         },
         {
-          title: "Pedoman Ilmu Tajwid & Baca Tulis Al-Qur'an",
-          publisher: 'Kementerian Agama Republik Indonesia',
-          url: 'https://bimasislam.kemenag.go.id/'
+          title: 'Buku PAI dan Budi Pekerti Kelas VI SD (Pembelajaran Al-Qur\'an & Tajwid)',
+          publisher: 'Kemendikdasmen & Kementerian Agama RI',
+          url: 'https://buku.kemendikdasmen.go.id/katalog/pendidikan-agama-islam-dan-budi-pekerti-untuk-sd-kelas-vi'
         },
         {
-          title: 'Portal Perbukuan Pendidikan Agama Islam',
-          publisher: 'Kemendikbudristek & Kemenag RI',
-          url: 'https://buku.kemdikbud.go.id/'
+          title: 'Katalog Perbukuan Pendidikan Dasar Resmi',
+          publisher: 'Sistem Informasi Perbukuan Kemendikdasmen RI',
+          url: 'https://buku.kemendikdasmen.go.id/'
         }
       ]
     }
@@ -1328,6 +1366,357 @@ export const SUBJECTS: SubjectInfo[] = [
           title: 'Warisan Kriya Anyaman & Budaya Nusantara',
           publisher: 'Direktorat Jenderal Kebudayaan Kemendikbudristek',
           url: 'https://warisanbudaya.kemdikbud.go.id/'
+        }
+      ]
+    }
+  },
+  {
+    id: 'seni-musik',
+    name: 'Seni Musik',
+    shortName: 'Seni Musik',
+    code: 'SMUS',
+    speechLang: 'id-ID',
+    blockColor: '#c2410c',
+    accentHex: '#7c2d12',
+    description: 'Modul 4 Unit (Kemendikbud): Teknik Vokal & Notasi, Alat Musik & Sumber Bunyi, Irama & Aransemen, & Pergelaran.',
+    fullMinutes: 45,
+    quickMinutes: 15,
+    materi: {
+      ringkasan:
+        'Modul Seni Musik Kelas VI disusun sesuai Buku Panduan Guru Seni Musik Kelas VI Kurikulum Merdeka Kemendikbudristek (Unit 1–4): teknik bernyanyi yang benar, membaca notasi angka/balok serta tangga nada mayor, minor, dan pentatonis, mengenal lagu daerah Nusantara dan Jawa Timur serta klasifikasi sumber bunyi alat musik, menyusun pola irama dan aransemen sederhana, hingga etika pergelaran musik.',
+      modulBab: [
+        {
+          babTitle: 'Unit 1: Bernyanyi dengan Baik & Membaca Notasi Musik',
+          subtitle: 'Teknik Vokal, Not Angka/Balok, Tangga Nada, Dinamika, & Tempo',
+          ringkasanBab:
+            'Bernyanyi merdu membutuhkan teknik vokal yang benar serta pemahaman simbol notasi, tangga nada, tempo, dan dinamika lagu.',
+          materiDetail: [
+            'Teknik Vokal Baku: Intonasi (ketepatan tinggi rendahnya bunyi nada agar tidak sumbang/fals), Artikulasi (kejelasan pengucapan huruf vokal A-I-U-E-O dan konsonan), Phrasering (pemenggalan kalimat musik sesuai makna syair dan pengaturan napas), serta Ekspresi (mimik wajah dan penghayatan suasana lagu).',
+            'Pernapasan & Sikap Bernyanyi: Pernapasan paling dianjurkan adalah pernapasan diafragma (antara dada dan perut) karena ruang udara lebih lapang tanpa menegangkan bahu. Sikap tubuh yang benar adalah berdiri atau duduk tegak rileks dengan pandangan lurus ke depan.',
+            'Notasi Angka & Balok: Dalam birama 4/4, satu angka berdiri sendiri bernilai 1 ketuk; setiap tanda titik di kanan menambah 1 ketuk (misal `5 . . .` bernilai 4 ketuk); garis datar di atas dua angka (`3̅ 4̅`) berarti tiap nada bernilai setengah (1/2) ketuk. Notasi balok ditulis pada 5 garis sejajar dan 4 spasi yang disebut garis paranada.',
+            'Tangga Nada: Diatonis Mayor berinterval `1-1-1/2-1-1-1-1/2` (bersifat riang, gembira, bersemangat); Diatonis Minor berinterval `1-1/2-1-1-1/2-1-1` (bersifat syahdu, khidmat, haru seperti "Syukur" dan "Mengheningkan Cipta"); Pentatonis terdiri atas 5 nada pokok pada gamelan Nusantara yaitu laras slendro dan pelog.',
+            'Unsur Tempo & Dinamika: Melodi (rangkaian nada teratur), Harmoni (keselarasan paduan nada), Tempo (cepat-lambat lagu: Allegro = cepat riang, Andante = sedang seperti berjalan, Largo = lambat), serta Dinamika (keras-lembut bunyi: forte / f = keras, piano / p = lembut).'
+          ],
+          contohNyata: [
+            {
+              judul: 'Menghitung Nilai Ketukan Not Angka (Birama 4/4)',
+              isi: '`5` = 1 ketuk | `5 .` = 2 ketuk | `5 . . .` = 1 + 3 = 4 ketuk | Dua not dengan 1 garis atas (`3̅ 4̅`) = masing-masing 1/2 ketuk.'
+            }
+          ],
+          rumusAtauAturan: [
+            'Mayor (riang): 1-1-1/2-1-1-1-1/2 | Minor (haru/khidmat): 1-1/2-1-1-1/2-1-1 | Dinamika: f (keras), p (lembut).'
+          ]
+        },
+        {
+          babTitle: 'Unit 2: Lagu Daerah & Mengenal Alat Musik',
+          subtitle: 'Lagu Daerah Jawa Timur, Fungsi Musik, dan Sumber Bunyi Instrumen',
+          ringkasanBab:
+            'Mengapresiasi warisan lagu daerah Nusantara serta mengelompokkan alat musik berdasarkan fungsi permainan dan sumber bunyinya.',
+          materiDetail: [
+            'Lagu Daerah Jawa Timur & Nusantara: "Rek Ayo Rek" (dialek Suroboyoan Jawa Timur), "Tanduk Majeng" (nelayan Madura Jawa Timur), "Cublak-Cublak Suweng" dan "Gundul-Gundul Pacul" (Jawa Tengah/Timur), "Manuk Dadali" (Jawa Barat), "Suwe Ora Jamu" (DI Yogyakarta), dan "Apuse" (Papua) mewariskan nilai moral serta cinta daerah.',
+            'Fungsi Alat Musik: (1) Alat Musik Ritmis (pengatur irama/ketukan tanpa nada tetap: kendang, tamborin, triangle, marakas); (2) Alat Musik Melodis (membawa susunan nada utama: pianika, rekorder, seruling, biola); (3) Alat Musik Harmonis (pengiring akor dan melodi: gitar, piano, sasando).',
+            'Sumber Bunyi Alat Musik: Idiofon (badan alat bergetar sendiri: angklung digoyang, saron, kolintang), Membranofon (selaput kulit bergetar: kendang, tifa, drum), Aerofon (udara ditiup: rekorder, suling bambu), dan Kordofon (senar/dawai dipetik atau digesek: gitar, kecapi, sasando, biola).',
+            'Teknik Rekorder Soprano & Ansambel: tiup lembut "tu-tu-tu" dan tutup lubang rapat dengan bagian dalam ujung jari agar udara tidak bocor (fals). Gabungan berbagai jenis alat musik yang dimainkan bersama disebut ansambel campuran.'
+          ],
+          contohNyata: [
+            {
+              judul: 'Pasangan Sumber Bunyi & Cara Main',
+              isi: 'Angklung = Idiofon (digoyangkan) | Kendang = Membranofon (ditabuh) | Rekorder = Aerofon (ditiup) | Kecapi & Sasando = Kordofon (dipetik).'
+            }
+          ],
+          rumusAtauAturan: [
+            'Ritmis = ketukan/irama | Melodis = susunan nada | Idiofon (badan), Membranofon (kulit), Aerofon (udara), Kordofon (dawai).'
+          ]
+        },
+        {
+          babTitle: 'Unit 3–4: Karya Musik Sederhana & Pergelaran Kelas',
+          subtitle: 'Instrumen Benda Sekitar, Pola Birama, Aransemen, & Gladi Bersih',
+          ringkasanBab:
+            'Berkreasi menyusun iringan ritmik dari benda sekitar, mengaransemen lagu sederhana, dan menampilkan karya musik secara tertib.',
+          materiDetail: [
+            'Alat Musik Ritmis Alternatif: benda sekitar seperti botol berisi biji kacang hijau (pengganti marakas) dan galon air bekas (pengganti drum/kendang) berperan sebagai alat musik ritmis sederhana pembentuk pola ketukan.',
+            'Birama & Aransemen: Tanda birama `4/4` berarti ada 4 ketukan penuh pada setiap satu ruas garis birama (not seperempat bernilai 1 ketuk). Mengaransemen musik adalah menata ulang atau menambahkan iringan alat musik maupun suara vokal pada lagu yang sudah ada tanpa mengubah melodi pokok aslinya.',
+            'Pergelaran & Gladi Bersih: Sebelum pentas kelas, kelompok melakukan gladi bersih (latihan gabungan terakhir menyerupai pementasan sesungguhnya lengkap dengan posisi dan cek alat). Penonton yang baik menyimak dengan tertib dan memberi tepuk tangan apresiasi saat lagu selesai.'
+          ],
+          contohNyata: [
+            {
+              judul: 'Mencipta Lagu vs Mengaransemen',
+              isi: 'Membuat melodi dan lirik baru dari nol = Mencipta lagu. Menambah iringan kendang dan gitar pada lagu "Ampar-Ampar Pisang" = Mengaransemen.'
+            }
+          ],
+          rumusAtauAturan: [
+            'Birama 4/4 = 4 ketuk per ruas | Aransemen = menata ulang iringan lagu | Gladi Bersih = latihan akhir sebelum pentas.'
+          ]
+        }
+      ],
+      poinKunci: [
+        'Teknik vokal: Intonasi (tepat nada), Artikulasi (jelas huruf), Phrasering (penggal kalimat), Pernapasan Diafragma, sikap tegak rileks.',
+        'Notasi & Tangga Nada: `5 . . .` = 4 ketuk, garis atas = 1/2 ketuk, paranada = 5 garis 4 spasi; Mayor (riang), Minor (haru), Pentatonis (5 nada slendro/pelog).',
+        'Sumber Bunyi: Idiofon (angklung), Membranofon (kendang), Aerofon (rekorder), Kordofon (sasando/kecapi dipetik); Rek Ayo Rek & Tanduk Majeng asal Jawa Timur.',
+        'Ritmis benda sekitar (botol biji/galon), Ansambel campuran, Aransemen iringan lagu, Gladi bersih, dan etika apresiasi penonton.'
+      ],
+      rumusAturan: [
+        'Dinamika: forte (f) = keras, piano (p) = lembut | Tempo: Allegro = cepat riang, Andante = sedang.',
+        'Angka pembilang tanda birama (misal 4/4) = jumlah ketukan dalam 1 ruas birama.'
+      ],
+      polaPikir: [
+        'Bedakan sumber bunyi alat musik dengan membayangkan bagian mana yang bergetar: badan alat (idiofon), selaput kulit (membranofon), udara (aerofon), atau senar (kordofon).',
+        'Bedakan fungsi teknik vokal: intonasi untuk tinggi nada, artikulasi untuk kejelasan huruf, phrasering untuk napas dan kalimat.'
+      ],
+      sumberResmi: [
+        {
+          title: 'Buku Panduan Guru Seni Musik SD/MI Kelas VI (Kurikulum Merdeka)',
+          publisher: 'Maylan Sofian & Rohadi Sukton Nurjamal, Kemendikbudristek',
+          url: 'https://buku.kemdikbud.go.id/katalog/buku-panduan-guru-seni-musik-untuk-sdmi-kelas-vi'
+        },
+        {
+          title: 'Portal Direktorat Sekolah Dasar Kemendikbudristek',
+          publisher: 'Direktorat SD Kemendikbudristek RI',
+          url: 'https://ditpsd.kemdikbud.go.id/'
+        },
+        {
+          title: 'Warisan Budaya Musik & Lagu Daerah Nusantara',
+          publisher: 'Direktorat Jenderal Kebudayaan Kemendikbudristek',
+          url: 'https://warisanbudaya.kemdikbud.go.id/'
+        }
+      ]
+    }
+  },
+  {
+    id: 'seni-tari',
+    name: 'Seni Tari',
+    shortName: 'Seni Tari',
+    code: 'STAR',
+    speechLang: 'id-ID',
+    blockColor: '#be185d',
+    accentHex: '#831843',
+    description: 'Modul 4 Unit (Kemendikbud): Unsur & Jenis Gerak Tari, Tari Jawa Timur & Pola Lantai, Properti, & Pergelaran.',
+    fullMinutes: 45,
+    quickMinutes: 15,
+    materi: {
+      ringkasan:
+        'Modul Seni Tari Kelas VI mengacu pada Buku Panduan Guru Seni Tari Kelas VI Kurikulum Merdeka Kemendikbudristek (Unit 1–4) dan kekayaan budaya Jawa Timur/Sidoarjo: mengenal gerak sebagai media utama tari (murni vs maknawi), empat unsur tari dan Wiraga-Wirama-Wirasa, bentuk penyajian tari serta Tari Banjar Kemuning dan Tari Remo, eksplorasi level serta pola lantai, unsur pendukung tari, penciptaan tari kreasi baru, hingga pementasan.',
+      modulBab: [
+        {
+          babTitle: 'Unit 1: Mengenal Gerak, Unsur Utama, & Tari Tradisional',
+          subtitle: 'Gerak Murni vs Maknawi, 4 Unsur Tari, Wiraga-Wirama-Wirasa, & Tari Daerah',
+          ringkasanBab:
+            'Seni tari mengekspresikan jiwa manusia melalui media utama gerak tubuh yang ritmis, teratur, dan indah.',
+          materiDetail: [
+            'Media Pokok & Jenis Gerak: Media utama seni tari adalah gerak tubuh ritmis. Gerak Murni (Wantah) hanya mengutamakan keindahan visual tanpa arti khusus; Gerak Maknawi (Gestur) adalah penghalusan aktivitas manusia sehingga mengandung pesan/simbol tertentu (contoh: gerakan mendayung dan menebar jala nelayan pesisir).',
+            'Empat Unsur Utama Tari & Penilaian Jawa: (1) Gerak, (2) Ruang, (3) Waktu (tempo cepat-lambat), dan (4) Tenaga (pengendali kuat-lemahnya hentakan maupun ayunan lembut). Kualitas penari dinilai dari Wiraga (penguasaan gerak), Wirama (ketepatan irama), dan Wirasa (penjiwaan karakter dan ekspresi).',
+            'Bentuk Penyajian Tari: Tari Tunggal/Solo (1 penari), Tari Berpasangan/Duet (2 penari saling berinteraksi), dan Tari Kelompok/Massal (3 penari atau lebih secara serempak).',
+            'Tari Khas Sidoarjo & Nusantara: Tari Banjar Kemuning khas pesisir Sedati Sidoarjo menggambarkan ketangguhan dan semangat perempuan/istri nelayan menunggu suami melaut; Tari Remo dari Jawa Timur memakai gongseng (lonceng pergelangan kaki) yang berbunyi nyaring saat kaki dihentakkan. Tari Saman (Aceh), Tari Piring (Sumatera Barat), Tari Kecak (Bali), dan Tari Serimpi (Jawa Tengah/DIY).'
+          ],
+          contohNyata: [
+            {
+              judul: 'Membedakan Gerak Murni dan Gerak Maknawi',
+              isi: 'Memutar pergelangan tangan agar terlihat luwes = Gerak Murni. Gerak menebar jala nelayan Banjar Kemuning = Gerak Maknawi.'
+            }
+          ],
+          rumusAtauAturan: [
+            '4 Unsur: Gerak, Ruang, Waktu, Tenaga | Wiraga (raga) · Wirama (irama) · Wirasa (rasa/ekspresi).'
+          ]
+        },
+        {
+          babTitle: 'Unit 2: Level, Pola Lantai, & Tari Kreasi Baru',
+          subtitle: 'Ketinggian Gerak, Jenis Pola Lantai Kelompok, dan Tahap Mencipta Tari',
+          ringkasanBab:
+            'Eksplorasi ruang gerak lewat level tubuh dan garis pola lantai menjadikan pertunjukan tari kelompok seimbang, rapi, dan memikat.',
+          materiDetail: [
+            'Level Gerak Tari: tingkat ketinggian tubuh penari di panggung, yaitu level tinggi (berdiri jinjit/melompat), level sedang (membungkuk/lutut ditekuk), dan level rendah (duduk bersimpuh/rebah).',
+            'Pola Lantai: garis lintasan atau formasi perpindahan tempat penari di lantai panggung. Pola garis lurus (horizontal pada Tari Saman, vertikal, atau diagonal menyudut pojok ke pojok) memberi kesan kokoh dan tegas; pola garis lengkung/lingkaran (pada Tari Kecak) memberi kesan lembut, akrab, dan menyatu.',
+            'Tari Kreasi Baru & Langkah Penciptaan: berakar dari gerak tradisi yang dikembangkan sesuai inspirasi masa kini (misal meniru burung terbang atau nelayan). Urutan runtut mencipta tari: menentukan tema -> eksplorasi gerak -> merangkai gerak dan pola lantai. Saat berlatih kelompok, hitung ketukan bersama dan tandai posisi lantai agar transisi pola tidak bertabrakan.'
+          ],
+          contohNyata: [
+            {
+              judul: 'Pola Lantai Tari Nusantara Terkenal',
+              isi: 'Tari Saman (Aceh) = duduk berjajar garis lurus horizontal | Tari Kecak (Bali) = melingkar akrab | Formasi V/miring sudut ke sudut = diagonal.'
+            }
+          ],
+          rumusAtauAturan: [
+            'Mencipta Tari: Tentukan Tema -> Eksplorasi Gerak -> Merangkai Pola Lantai & Iringan.'
+          ]
+        },
+        {
+          babTitle: 'Unit 3–4: Unsur Pendukung & Pergelaran Tari',
+          subtitle: 'Musik Internal/Eksternal, Properti, Tata Busana/Cahaya, & Panggung',
+          ringkasanBab:
+            'Pementasan tari menjadi utuh dan dramatis berkat dukungan musik pengiring, properti, tata rias/busana, tata cahaya, serta jenis panggung yang sesuai.',
+          materiDetail: [
+            'Musik Pengiring Tari: Musik Internal berasal dari suara tubuh penari sendiri (tepuk tangan, petikan jari, hentakan kaki, seruan "cak"); Musik Eksternal berasal dari luar diri penari (permainan langsung gamelan slendro atau rekaman audio MP3).',
+            'Properti, Tata Rias, Busana, & Cahaya: Properti adalah benda yang dimainkan penari untuk menguatkan karakter dan estetika (piring pada Tari Piring, kipas pada Tari Pakarena/Legong, sampur/selendang untuk mempertegas keluwesan gerak tangan). Tata rias mempertegas watak tokoh; tata busana harus indah sekaligus nyaman dan aman untuk bergerak; tata cahaya (lighting) menerangi pentas serta membangun suasana dramatis (tata boga bukanlah unsur pendukung tari).',
+            'Jenis Panggung, Gladi Bersih, & Nilai Karakter: Panggung Proscenium ditonton dari satu arah depan berbingkai tirai; Panggung Arena terbuka (pendopo/lapangan) dikelilingi penonton segala sisi sehingga terasa akrab dan interaktif. Sebelum tampil dilakukan gladi bersih (uji coba lengkap berkostum dan musik). Latihan tari menumbuhkan nilai Profil Pelajar Pancasila: gotong royong, kreatif, dan berkebinekaan global.'
+          ],
+          contohNyata: [
+            {
+              judul: 'Pasangan Properti Tari Nusantara',
+              isi: 'Tari Piring (Sumbar) = piring | Tari Pakarena (Sulsel) & Legong (Bali) = kipas | Tari Jawa/Banjar Kemuning = sampur (selendang) | Tari Remo = gongseng kaki.'
+            }
+          ],
+          rumusAtauAturan: [
+            'Musik Internal (tubuh penari) x Eksternal (gamelan/rekaman) | Proscenium (1 arah depan) x Arena (segala sisi).'
+          ]
+        }
+      ],
+      poinKunci: [
+        'Gerak murni (keindahan saja) vs maknawi (bermakna simbolik); 4 unsur: gerak, ruang, waktu, tenaga; Wiraga-Wirama-Wirasa.',
+        'Tari Banjar Kemuning (pesisir Sidoarjo) & Tari Remo (gongseng kaki); Solo (1), Duet (2), Kelompok (>=3).',
+        'Level (tinggi/sedang/rendah) & Pola Lantai (horizontal Saman, melingkar Kecak, diagonal menyudut); urutan cipta: tema -> eksplorasi -> rangkai.',
+        'Iringan internal vs eksternal; Properti (piring, kipas, sampur); Tata cahaya bangun suasana; Panggung Proscenium vs Arena; Gladi bersih.'
+      ],
+      rumusAturan: [
+        'Urutan Cipta Tari: Tema -> Eksplorasi Gerak -> Merangkai Pola Lantai & Musik -> Gladi Bersih.',
+        'Garis Lurus = kesan kokoh/tegas | Garis Lengkung/Lingkaran = kesan lembut, akrab, menyatu.'
+      ],
+      polaPikir: [
+        'Tanyakan asal bunyi pengiringnya: jika keluar dari tubuh penari sendiri = musik internal; jika dari alat musik atau audio = musik eksternal.',
+        'Perhatikan arah pandang penonton: 1 arah bingkai depan = proscenium; melingkari segala sisi = arena.'
+      ],
+      sumberResmi: [
+        {
+          title: 'Buku Panduan Guru Seni Tari SD/MI Kelas VI (Kurikulum Merdeka)',
+          publisher: 'Agus Budiman & Dyan Indah Purnama Sari, Kemendikbudristek',
+          url: 'https://buku.kemdikbud.go.id/katalog/buku-panduan-guru-seni-tari-untuk-sdmi-kelas-vi'
+        },
+        {
+          title: 'Warisan Budaya Takbenda: Tari Banjar Kemuning Sidoarjo & Tari Remo',
+          publisher: 'Direktorat Jenderal Kebudayaan Kemendikbudristek',
+          url: 'https://warisanbudaya.kemdikbud.go.id/'
+        },
+        {
+          title: 'Portal Direktorat Sekolah Dasar Kemendikbudristek',
+          publisher: 'Direktorat SD Kemendikbudristek RI',
+          url: 'https://ditpsd.kemdikbud.go.id/'
+        }
+      ]
+    }
+  },
+  {
+    id: 'plh',
+    name: 'Pendidikan Lingkungan Hidup (PLH)',
+    shortName: 'PLH',
+    code: 'PLH',
+    speechLang: 'id-ID',
+    blockColor: '#4d7c0f',
+    accentHex: '#365314',
+    description: 'Modul 4 Bab (Mulok Sidoarjo/Jatim): Reboisasi & Mangrove, 3R & PHBS, SDA & Hemat Energi, & Biopori Air Tanah.',
+    fullMinutes: 45,
+    quickMinutes: 15,
+    materi: {
+      ringkasan:
+        'Modul Muatan Lokal Pendidikan Lingkungan Hidup (PLH) Kelas VI SD Kabupaten Sidoarjo dan Jawa Timur membahas pelestarian hutan dan mangrove pesisir, pembibitan tanaman serta terasering, pengelolaan sampah prinsip 3R (Reduce, Reuse, Recycle) dan PHBS, pelestarian Sumber Daya Alam serta hemat energi, perlindungan air tanah melalui lubang resapan biopori dan sumur resapan, Sekolah Adiwiyata, hingga pencegahan pencemaran dan gerakan 3M Plus.',
+      modulBab: [
+        {
+          babTitle: 'Bab 1: Pelestarian Alam, Pembibitan, & Pesisir Sidoarjo',
+          subtitle: 'Reboisasi, Hutan Mangrove Sedati-Jabon, Pembibitan, & Terasering',
+          ringkasanBab:
+            'Memulihkan lahan kritis, melindungi pesisir timur Sidoarjo dan aliran Kali Brantas/Sungai Porong, serta memperbanyak tanaman secara tepat.',
+          materiDetail: [
+            'Reboisasi & Terasering: Reboisasi adalah penanaman kembali hutan atau lahan kritis yang gundul agar fungsi resapan air pulih. Di lereng perbukitan, petani menerapkan terasering (sengkedan bertingkat seperti anak tangga) untuk memperlambat aliran air hujan dan mencegah erosi/longsor.',
+            'Hutan Mangrove Sidoarjo & Jalur Hijau Kota: Di pesisir timur Sidoarjo (Kecamatan Sedati dan Jabon), penanaman bakau (mangrove) bermanfaat utama menahan abrasi ombak pantai serta menjadi habitat ikan, udang, dan kepiting. Di tepi jalan raya perkotaan, jalur hijau pohon menyerap gas karbon dioksida ($CO_2$), menyaring debu, dan menghasilkan oksigen segar ($O_2$).',
+            'Teknik Pembibitan Tanaman: Menyemai biji pada polybag/wadah humus (tomat, cabai) menjaga bibit muda terlindung hingga kuat ditanam; Setek batang (singkong, tebu); Mencangkok cabang dahan berkayu (mangga, jambu) menghasilkan bibit cepat berbuah dan sama dengan induknya.',
+            'Menjaga Sungai Porong & Kali Brantas: Membuang sampah plastik rumah tangga ke aliran sungai memicu pencemaran ekosistem dan luapan banjir saat musim hujan.'
+          ],
+          contohNyata: [
+            {
+              judul: 'Pasangan Cara Pembibitan Tanaman',
+              isi: 'Biji disemai = tomat & cabai | Setek batang = singkong & tebu | Cangkok dahan = mangga & jambu.'
+            }
+          ],
+          rumusAtauAturan: [
+            'Mangrove pesisir = cegah abrasi pantai | Terasering bukit = cegah erosi & longsor | Sampah di sungai = picu banjir.'
+          ]
+        },
+        {
+          babTitle: 'Bab 2: Pengelolaan Sampah 3R, Limbah B3, & PHBS',
+          subtitle: 'Reduce-Reuse-Recycle, Pemilahan Sampah, PHBS, dan Gerakan 3M Plus',
+          ringkasanBab:
+            'Menekan timbulan sampah dari sumbernya dengan memilah jenis limbah dan membiasakan Perilaku Hidup Bersih dan Sehat.',
+          materiDetail: [
+            'Prinsip 3R: Reduce (mengurangi pemakaian barang sekali pakai, misal membawa botol tumbler dan kotak makan sendiri), Reuse (memakai ulang tanpa mengolah lagi, misal kaleng bekas jadi tempat pensil), dan Recycle (mendaur ulang menjadi produk baru bernilai, misal kompos daun atau kertas daur ulang).',
+            'Jenis Sampah: Sampah Organik (daun gugur, kulit buah, sisa sayur) mudah terurai mikroba menjadi kompos; Sampah Anorganik (botol plastik, kaleng, kaca) sulit hancur ratusan tahun sehingga dipilah bersih dan disetor ke bank sampah — membakar plastik terbuka justru melepas asap beracun bagi paru-paru; Limbah B3 / Bahan Berbahaya Beracun (baterai bekas, lampu neon pecah, kaleng obat nyamuk) wajib ditangani khusus agar tidak meracuni tanah.',
+            'PHBS & Gerakan 3M Plus: Cuci tangan memakai sabun dan air mengalir mencegah penyakit diare; buka jendela dan ventilasi agar sirkulasi udara kelas segar alami tanpa boros AC; cegah jentik nyamuk Aedes aegypti lewat 3M Plus (Menguras bak, Menutup rapat penampungan, Memanfaatkan/mendaur ulang barang bekas).'
+          ],
+          contohNyata: [
+            {
+              judul: 'Membedakan Reduce, Reuse, dan Recycle',
+              isi: 'Bawa tumbler minum = Reduce | Kaleng bekas untuk tempat pensil = Reuse | Daun kering diolah di tong komposter = Recycle.'
+            }
+          ],
+          rumusAtauAturan: [
+            '3R: Reduce (kurangi), Reuse (pakai ulang), Recycle (daur ulang) | Limbah B3: baterai, lampu neon, kaleng semprot kimia.'
+          ]
+        },
+        {
+          babTitle: 'Bab 3: Sumber Daya Alam & Hemat Energi',
+          subtitle: 'SDA Terbarukan vs Tak Terbarukan, Tambak Sidoarjo, & Energi Bersih',
+          ringkasanBab:
+            'Memanfaatkan kekayaan alam secara bijak dan beralih pada kebiasaan hemat listrik serta bahan bakar ramah lingkungan.',
+          materiDetail: [
+            'Klasifikasi SDA: SDA Terbarukan dapat pulih alami atau dibudidayakan kembali (tumbuhan, hewan, air, angin, sinar matahari; contoh khas Sidoarjo adalah budidaya perikanan tambak bandeng dan udang windu berkelanjutan). SDA Tak Terbarukan terbatas karena terbentuk jutaan tahun (minyak bumi, batu bara, gas alam, logam tambang).',
+            'Energi Alternatif & Penghematan: Panel surya memanfaatkan sinar matahari tropis menjadi listrik bebas polusi asap. Pelajar menghemat listrik dengan mematikan lampu dan kipas saat keluar ruangan serta berjalan kaki atau bersepeda untuk jarak dekat ke sekolah agar bebas emisi BBM.'
+          ],
+          contohNyata: [
+            {
+              judul: 'Potensi SDA Sidoarjo Berkelanjutan',
+              isi: 'Tambak ikan bandeng dan udang windu (SDA hayati terbarukan) akan terus lestari selama air tambak dijaga bersih dari limbah.'
+            }
+          ],
+          rumusAtauAturan: [
+            'Tak Terbarukan = minyak bumi, batu bara, gas alam | Terbarukan = surya, angin, air, hayati budidaya.'
+          ]
+        },
+        {
+          babTitle: 'Bab 4: Pelestarian Air Tanah, Adiwiyata, & Pencemaran',
+          subtitle: 'Biopori, Sumur Resapan, Hemat Air, TOGA, & Pengendalian Pencemaran',
+          ringkasanBab:
+            'Menjaga cadangan air bersih di dalam tanah, membudidayakan Sekolah Adiwiyata dan apotek hidup, serta mencegah penurunan mutu lingkungan.',
+          materiDetail: [
+            'Menjaga Air Tanah: Penutupan tanah oleh beton dan aspal menghambat air hujan meresap ke tanah. Solusinya membuat lubang resapan biopori (lubang silinder vertikal sedalam 80–100 cm diameter 10 cm diisi daun organik untuk menyerap air dan membuat kompos) serta sumur resapan (sedalam 1,5–3 m menampung air talang atap rumah).',
+            'Perlindungan & Hemat Air: Sumur air bersih wajib berjarak minimal 10 meter dari tangki septik agar tidak tercemar bakteri. Biasakan menutup rapat keran air setelah selesai dipakai dan memanfaatkan air bekas cucian beras/sayuran untuk menyiram tanaman pot.',
+            'Sekolah Adiwiyata & Pencemaran: Sekolah Adiwiyata adalah program penghargaan sekolah peduli dan berbudaya lingkungan hidup, termasuk merawat taman obat keluarga / apotek hidup / TOGA (jahe, kunyit, kencur, serai, lidah buaya). Menurut UU Lingkungan Hidup, masuknya zat, energi, atau komponen asing akibat ulah manusia sehingga mutu lingkungan turun disebut pencemaran lingkungan.'
+          ],
+          contohNyata: [
+            {
+              judul: 'Perbedaan Biopori dan Sumur Resapan',
+              isi: 'Biopori = lubang silinder kecil (diameter ~10 cm) diisi sampah daun | Sumur Resapan = bangunan sumur besar (1,5–3 m) penampung air atap rumah.'
+            }
+          ],
+          rumusAtauAturan: [
+            'Jarak aman sumur bersih dari tangki septik >= 10 meter | 3M = Menguras, Menutup, Memanfaatkan barang bekas.'
+          ]
+        }
+      ],
+      poinKunci: [
+        'Reboisasi (tanam kembali), Hutan mangrove Sedati & Jabon (cegah abrasi & habitat ikan), Pembibitan (biji semai, setek batang, cangkok berkayu), Terasering bukit.',
+        'Prinsip 3R (Reduce, Reuse, Recycle), Organik (kompos), Anorganik (bank sampah, jangan dibakar), Limbah B3 (baterai/neon), PHBS & 3M Plus.',
+        'SDA Tak Terbarukan (minyak bumi, batu bara, gas alam) x Terbarukan (panel surya, tambak bandeng); hemat listrik dan bersepeda.',
+        'Biopori (80–100 cm + daun organik), Sumur resapan, jarak sumur >=10 m dari septik, air cucian beras siram tanaman, Sekolah Adiwiyata & TOGA.'
+      ],
+      rumusAturan: [
+        'Pencemaran Lingkungan (UU PLH) = masuknya zat/energi/komponen asing sehingga mutu lingkungan menurun.',
+        'Pengendalian vektor demam berdarah = 3M Plus (Menguras, Menutup, Memanfaatkan barang bekas).'
+      ],
+      polaPikir: [
+        'Pada soal 3R, cek apakah sampah tidak jadi dipakai (Reduce), dipakai ulang langsung dalam bentuk sama (Reuse), atau diolah menjadi benda/kompos baru (Recycle).',
+        'Untuk soal air tanah, pilih tindakan yang memberi ruang resapan ke tanah (biopori, sumur resapan, pepohonan) dan menjauhkan sumber limbah.'
+      ],
+      sumberResmi: [
+        {
+          title: 'Program Sekolah Adiwiyata & Pendidikan Lingkungan Hidup',
+          publisher: 'Kementerian Lingkungan Hidup dan Kehutanan (KLHK RI)',
+          url: 'https://www.menlhk.go.id/'
+        },
+        {
+          title: 'Informasi Lingkungan Hidup Kabupaten Sidoarjo',
+          publisher: 'Dinas Lingkungan Hidup dan Kebersihan Kabupaten Sidoarjo',
+          url: 'https://dlh.sidoarjokab.go.id/'
+        },
+        {
+          title: 'Portal Pembelajaran SD & Penguatan Profil Pelajar Pancasila',
+          publisher: 'Direktorat Sekolah Dasar Kemendikbudristek RI',
+          url: 'https://ditpsd.kemdikbud.go.id/'
         }
       ]
     }

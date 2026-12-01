@@ -576,7 +576,10 @@ export default function App() {
             © {new Date().getFullYear()} SAS Pintar · MauPintar Bimbingan Belajar (Kelas 6 SD
             Kurikulum Merdeka)
           </span>
-          <span>10 Mata Pelajaran · 300 Soal Persiapan SAS Ganjil Kabupaten Sidoarjo</span>
+          <span>
+            {SUBJECTS.length} Mata Pelajaran · {SUBJECTS.length * 30} Soal Persiapan SAS Ganjil
+            Kabupaten Sidoarjo
+          </span>
         </div>
       </footer>
     </div>
