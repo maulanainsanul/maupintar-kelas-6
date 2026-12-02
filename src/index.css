@@ -327,3 +327,79 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Print Typography & Layout Standards (11pt font, single line spacing, sharp table grids) */
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 10mm 12mm 12mm 12mm;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #181a1f !important;
+    font-size: 11pt !important;
+    line-height: 1.18 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  /* Hide UI elements not meant for print */
+  header,
+  nav,
+  button,
+  .no-print,
+  .mc-world-bg::before,
+  .mc-grass-strip,
+  .mc-dirt-strip {
+    display: none !important;
+  }
+
+  /* Table styles: clean borders, compact single spacing */
+  table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    margin-bottom: 8pt !important;
+    page-break-inside: auto !important;
+  }
+
+  thead {
+    display: table-header-group !important;
+  }
+
+  tr {
+    page-break-inside: avoid !important;
+  }
+
+  th {
+    background-color: #181a1f !important;
+    color: #ffd84d !important;
+    font-weight: 700 !important;
+    font-size: 10pt !important;
+    line-height: 1.15 !important;
+    padding: 4pt 6pt !important;
+    border: 1pt solid #0f172a !important;
+    text-align: left !important;
+  }
+
+  td {
+    font-size: 10pt !important;
+    line-height: 1.18 !important;
+    padding: 4pt 6pt !important;
+    border: 1pt solid #cbd5e1 !important;
+    color: #181a1f !important;
+  }
+
+  tbody tr:nth-child(even) {
+    background-color: #f8fafc !important;
+  }
+
+  .mc-panel,
+  .mc-panel-subtle {
+    background: #ffffff !important;
+    border: 1pt solid #94a3b8 !important;
+    box-shadow: none !important;
+    page-break-inside: avoid !important;
+  }
+}
+

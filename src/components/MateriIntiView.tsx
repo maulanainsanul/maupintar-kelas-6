@@ -11,6 +11,7 @@ import {
   Printer,
   ScrollText,
   Sparkles,
+  Table,
 } from 'lucide-react';
 import type { ModulBab, SubjectInfo } from '../types';
 import { SUBJECTS } from '../data/subjects';
@@ -63,28 +64,83 @@ const BabCard: React.FC<{
           </p>
         </div>
 
-        {/* Penjelasan Mendalam */}
-        <div className="space-y-3">
-          <h3 className="text-sm sm:text-base font-extrabold text-[#181a1f] flex items-center gap-2">
-            <Layers className="w-4 h-4 text-[#3b8526] shrink-0" />
-            <span>Uraian Materi Lengkap</span>
-          </h3>
-          <ul className="space-y-2.5">
-            {bab.materiDetail.map((detail, idx) => (
-              <li
-                key={idx}
-                className="flex items-start gap-3 bg-white p-3.5 sm:p-4 border-2 border-[#2b2d34] shadow-[2px_2px_0_#cfc5b2] text-sm sm:text-base text-[#181a1f] leading-relaxed"
-              >
-                <span className="font-mono-tabular font-bold text-xs bg-[#181a1f] text-[#ffd84d] border border-[#14161a] px-2 py-0.5 shrink-0 mt-0.5">
-                  {String(idx + 1).padStart(2, '0')}
-                </span>
-                <span>
-                  <RichText text={detail} />
-                </span>
-              </li>
-            ))}
-          </ul>
-        </div>
+        {/* TABEL INTI MATERI WAJIB HAFAL (1 Tarikan Napas) */}
+        {bab.tabelMateri && (
+          <div className="space-y-2.5">
+            <div className="flex items-center justify-between gap-2">
+              <h3 className="text-xs sm:text-sm font-extrabold text-[#181a1f] uppercase tracking-wider flex items-center gap-2">
+                <Table className="w-4 h-4 text-[#3b8526] shrink-0" />
+                <span>{bab.tabelMateri.judul || `Tabel Inti Wajib Hafal Bab ${babIndex + 1}`}</span>
+              </h3>
+              <span className="text-[11px] font-bold text-[#3b8526] bg-[#eaf5e5] px-2 py-0.5 border border-[#3b8526]/40">
+                1 Tarikan Napas
+              </span>
+            </div>
+
+            <div className="overflow-x-auto border-2 border-[#181a1f] shadow-[3px_3px_0_rgba(24,26,31,0.2)] bg-white">
+              <table className="w-full border-collapse text-left text-xs sm:text-sm">
+                <thead>
+                  <tr className="bg-[#181a1f] text-[#ffd84d]">
+                    {bab.tabelMateri.headers.map((h, hIdx) => (
+                      <th
+                        key={hIdx}
+                        className="px-3.5 py-2.5 font-extrabold border-b-2 border-r border-[#333845] last:border-r-0 whitespace-nowrap"
+                      >
+                        {h}
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {bab.tabelMateri.rows.map((row, rIdx) => (
+                    <tr
+                      key={rIdx}
+                      className={rIdx % 2 === 0 ? 'bg-white hover:bg-[#fbf9f4]' : 'bg-[#f4f1ea] hover:bg-[#ede7da]'}
+                    >
+                      {row.map((cell, cIdx) => (
+                        <td
+                          key={cIdx}
+                          className={`px-3.5 py-2.5 text-[#181a1f] border-b border-r border-[#cfc6b4] last:border-r-0 align-top ${
+                            cIdx === 0
+                              ? 'font-bold text-[#2f6b1e] whitespace-nowrap'
+                              : 'font-medium'
+                          }`}
+                        >
+                          <RichText text={cell} />
+                        </td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        )}
+
+        {/* Penjelasan Tambahan / Materi Detail */}
+        {bab.materiDetail && bab.materiDetail.length > 0 && (
+          <div className="space-y-3">
+            <h3 className="text-sm sm:text-base font-extrabold text-[#181a1f] flex items-center gap-2">
+              <Layers className="w-4 h-4 text-[#3b8526] shrink-0" />
+              <span>Poin Penting & Pembahasan Tambahan</span>
+            </h3>
+            <ul className="space-y-2.5">
+              {bab.materiDetail.map((detail, idx) => (
+                <li
+                  key={idx}
+                  className="flex items-start gap-3 bg-white p-3.5 sm:p-4 border-2 border-[#2b2d34] shadow-[2px_2px_0_#cfc5b2] text-sm sm:text-base text-[#181a1f] leading-relaxed"
+                >
+                  <span className="font-mono-tabular font-bold text-xs bg-[#181a1f] text-[#ffd84d] border border-[#14161a] px-2 py-0.5 shrink-0 mt-0.5">
+                    {String(idx + 1).padStart(2, '0')}
+                  </span>
+                  <span>
+                    <RichText text={detail} />
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
 
         {/* Contoh Nyata / Penerapan Soal */}
         {bab.contohNyata && bab.contohNyata.length > 0 && (

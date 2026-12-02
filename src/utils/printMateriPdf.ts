@@ -235,6 +235,7 @@ function drawWrappedLines(
 type FlowBlock =
   | { kind: 'overview'; text: string }
   | { kind: 'bab_header'; babIndex: number; totalBabs: number; bab: ModulBab }
+  | { kind: 'bab_table'; babIndex: number; title?: string; headers: string[]; rows: string[][] }
   | { kind: 'bab_detail'; numLabel: string; text: string }
   | { kind: 'bab_examples'; examples: Array<{ judul: string; isi: string }> }
   | { kind: 'bab_rules'; babIndex: number; rules: string[] }
@@ -256,18 +257,30 @@ function buildSubjectFlowBlocks(subject: SubjectInfo): FlowBlock[] {
       totalBabs: babs.length,
       bab,
     });
-    bab.materiDetail.forEach((detail, dIdx) => {
+    if (bab.tabelMateri && bab.tabelMateri.rows.length > 0) {
       blocks.push({
-        kind: 'bab_detail',
-        numLabel: String(dIdx + 1).padStart(2, '0'),
-        text: detail,
+        kind: 'bab_table',
+        babIndex: idx,
+        title: bab.tabelMateri.judul,
+        headers: bab.tabelMateri.headers,
+        rows: bab.tabelMateri.rows,
       });
-    });
-    if (bab.contohNyata && bab.contohNyata.length > 0) {
-      blocks.push({
-        kind: 'bab_examples',
-        examples: bab.contohNyata,
-      });
+    } else {
+      if (bab.materiDetail && bab.materiDetail.length > 0) {
+        bab.materiDetail.forEach((detail, dIdx) => {
+          blocks.push({
+            kind: 'bab_detail',
+            numLabel: String(dIdx + 1).padStart(2, '0'),
+            text: detail,
+          });
+        });
+      }
+      if (bab.contohNyata && bab.contohNyata.length > 0) {
+        blocks.push({
+          kind: 'bab_examples',
+          examples: bab.contohNyata,
+        });
+      }
     }
     if (bab.rumusAtauAturan && bab.rumusAtauAturan.length > 0) {
       blocks.push({
@@ -470,6 +483,192 @@ function measureOrDrawBlock(
     }
 
     return totalH;
+  }
+
+  if (block.kind === 'bab_table') {
+    const numCols = Math.max(1, block.headers.length);
+    // Proportional column distribution
+    let ratios: number[] = [];
+    if (numCols === 4) {
+      ratios = [0.22, 0.30, 0.26, 0.22];
+    } else if (numCols === 3) {
+      ratios = [0.26, 0.44, 0.30];
+    } else if (numCols === 2) {
+      ratios = [0.38, 0.62];
+    } else {
+      ratios = Array(numCols).fill(1 / numCols);
+    }
+
+    const colWidths: number[] = [];
+    let allocatedW = 0;
+    for (let c = 0; c < numCols - 1; c += 1) {
+      const cw = Math.floor(w * ratios[c]);
+      colWidths.push(cw);
+      allocatedW += cw;
+    }
+    colWidths.push(w - allocatedW);
+
+    const cellPadX = Math.max(5, Math.round(7 * (m.smallPx / 14)));
+    const cellPadY = Math.max(4, Math.round(5 * (m.smallPx / 14)));
+    const tableFontPx = Math.max(8.5, m.smallPx * 0.9);
+    // Single line spacing (spasi 1 = 1.18 - 1.20)
+    const tableLineH = Math.round(tableFontPx * 1.2 * 10) / 10;
+    const headerFontPx = Math.max(9, m.smallPx * 0.92);
+    const headerLineH = Math.round(headerFontPx * 1.25 * 10) / 10;
+
+    // Optional table title
+    let titleH = 0;
+    let titleLines: WrappedLine[] = [];
+    if (block.title) {
+      titleLines = measureAndWrapMixedText(ctx, block.title, w - radiusPad * 2, headerFontPx, true);
+      titleH = Math.max(Math.round(headerFontPx * 1.4), titleLines.length * headerLineH + cellPadY * 2);
+    }
+
+    // Measure Header Row
+    const headerColLines = block.headers.map((h, c) => {
+      const availW = colWidths[c] - cellPadX * 2;
+      return measureAndWrapMixedText(ctx, h, availW, headerFontPx, true);
+    });
+    const headerMaxLines = Math.max(...headerColLines.map((ls) => ls.length), 1);
+    const headerRowH = Math.max(Math.round(headerFontPx * 1.5), headerMaxLines * headerLineH + cellPadY * 2);
+
+    // Measure Data Rows
+    interface MeasuredRow {
+      colLines: WrappedLine[][];
+      rowH: number;
+    }
+    const measuredRows: MeasuredRow[] = block.rows.map((row) => {
+      const colLines = block.headers.map((_, c) => {
+        const text = row[c] || '';
+        const availW = colWidths[c] - cellPadX * 2;
+        const isBold = c === 0;
+        return measureAndWrapMixedText(ctx, text, availW, tableFontPx, isBold);
+      });
+      const maxLines = Math.max(...colLines.map((ls) => ls.length), 1);
+      const rowH = maxLines * tableLineH + cellPadY * 2;
+      return { colLines, rowH };
+    });
+
+    const totalTableH = titleH + headerRowH + measuredRows.reduce((acc, r) => acc + r.rowH, 0);
+
+    if (draw) {
+      let curY = y;
+
+      // Draw Title Bar if present
+      if (block.title && titleH > 0) {
+        ctx.fillStyle = '#1e293b';
+        ctx.fillRect(x, curY, w, titleH);
+        ctx.strokeStyle = '#0f172a';
+        ctx.lineWidth = 1.5;
+        ctx.strokeRect(x, curY, w, titleH);
+
+        drawWrappedLines(
+          ctx,
+          titleLines,
+          x + cellPadX * 1.5,
+          curY + cellPadY,
+          headerLineH,
+          headerFontPx,
+          '#ffd84d',
+          true
+        );
+        curY += titleH;
+      }
+
+      // Draw Header Row
+      ctx.fillStyle = '#181a1f';
+      ctx.fillRect(x, curY, w, headerRowH);
+
+      let colX = x;
+      for (let c = 0; c < numCols; c += 1) {
+        const cw = colWidths[c];
+        const ls = headerColLines[c];
+
+        drawWrappedLines(
+          ctx,
+          ls,
+          colX + cellPadX,
+          curY + cellPadY,
+          headerLineH,
+          headerFontPx,
+          '#ffd84d',
+          true
+        );
+
+        // Header column vertical separator
+        if (c < numCols - 1) {
+          ctx.strokeStyle = '#374151';
+          ctx.lineWidth = 1;
+          ctx.beginPath();
+          ctx.moveTo(colX + cw, curY);
+          ctx.lineTo(colX + cw, curY + headerRowH);
+          ctx.stroke();
+        }
+
+        colX += cw;
+      }
+
+      // Outer border around header
+      ctx.strokeStyle = '#181a1f';
+      ctx.lineWidth = 1.5;
+      ctx.strokeRect(x, curY, w, headerRowH);
+      curY += headerRowH;
+
+      // Draw Data Rows with alternating zebra fill
+      measuredRows.forEach((r, rIdx) => {
+        const isEven = rIdx % 2 === 0;
+        ctx.fillStyle = isEven ? '#ffffff' : '#f8fafc';
+        ctx.fillRect(x, curY, w, r.rowH);
+
+        let rowColX = x;
+        for (let c = 0; c < numCols; c += 1) {
+          const cw = colWidths[c];
+          const ls = r.colLines[c];
+          const isConceptCol = c === 0;
+          const fontColor = isConceptCol ? '#1b5e20' : '#1e293b';
+
+          drawWrappedLines(
+            ctx,
+            ls,
+            rowColX + cellPadX,
+            curY + cellPadY,
+            tableLineH,
+            tableFontPx,
+            fontColor,
+            isConceptCol
+          );
+
+          // Vertical separator
+          if (c < numCols - 1) {
+            ctx.strokeStyle = '#e2e8f0';
+            ctx.lineWidth = 1;
+            ctx.beginPath();
+            ctx.moveTo(rowColX + cw, curY);
+            ctx.lineTo(rowColX + cw, curY + r.rowH);
+            ctx.stroke();
+          }
+
+          rowColX += cw;
+        }
+
+        // Horizontal row divider
+        ctx.strokeStyle = '#cbd5e1';
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        ctx.moveTo(x, curY + r.rowH);
+        ctx.lineTo(x + w, curY + r.rowH);
+        ctx.stroke();
+
+        curY += r.rowH;
+      });
+
+      // Outer border around entire table
+      ctx.strokeStyle = '#181a1f';
+      ctx.lineWidth = 1.8;
+      ctx.strokeRect(x, y, w, totalTableH);
+    }
+
+    return totalTableH;
   }
 
   if (block.kind === 'bab_detail') {

@@ -65,16 +65,16 @@ export const PAI_QUESTIONS: ExamQuestion[] = [
     id: 'pai-5',
     number: 5,
     question:
-      'Perhatikan ayat kesebelas yang menjadi penutup Surah Ad-Duha: "وَاَمَّا بِنِعْمَةِ رَبِّكَ فَحَدِّثْ" (Wa ammaa bini\'mati rabbika fahaddits). Kandungan pokok ayat terakhir tersebut memerintahkan umat Islam agar senantiasa ....',
+      'Dalam membaca Al-Qur\'an termasuk Surah Ad-Duha, hukum bacaan Lam Jalalah (اللّٰه) dan huruf Ra (ر) terbagi menjadi tafkhim (tebal) dan tarqiq (tipis). Contoh bacaan Lam Jalalah yang wajib dibaca tebal (tafkhim) karena didahului harakat fathah atau dhammah adalah ....',
     options: [
-      'mensyukuri dan menyatakan nikmat pemberian Allah Swt.',
-      'menyembunyikan seluruh nikmat sambil mengeluh terus',
-      'menghitung pemberian sendiri di depan orang miskin',
-      'melupakan jasa orang tua dan guru yang mendidik kita'
+      'نَصْرُ اللّٰهِ (nasrullaah) karena didahului dhammah',
+      'بِسْمِ اللّٰهِ (bismillaah) karena didahului kasrah',
+      'لِلّٰهِ رَبِّ (lillaahi rabbi) karena berharakat kasrah',
+      'فِيْ دِيْنِ اللّٰهِ (fii diinillaah) karena kasrah'
     ],
     correctIndex: 0,
     explanation:
-      'Ayat 11 ("Wa ammaa bini\'mati rabbika fahaddits") memerintahkan untuk mensyukuri dan menyebut nikmat pemberian Allah Swt.'
+      'Lam Jalalah dibaca tafkhim (tebal) apabila huruf sebelumnya berharakat fathah atau dhammah, seperti lafazh نَصْرُ اللّٰهِ (nasrullaah).'
   },
   {
     id: 'pai-6',
@@ -425,16 +425,16 @@ export const PAI_QUESTIONS: ExamQuestion[] = [
     id: 'pai-29',
     number: 29,
     question:
-      'Di sekolah, ketua kelas enam memimpin musyawarah dengan adil tanpa memihak teman dekat, berani menegur pelanggar tata tertib, dan jujur menyampaikan hasil diskusi kepada guru. Sikap ketua kelas tersebut meneladani kepemimpinan ....',
+      'Islam mengajarkan umatnya agar senantiasa mengonsumsi makanan yang halalan thayyiban. Maksud dari makanan yang halal dan thayyib adalah makanan yang memenuhi dua syarat utama, yaitu sah menurut syariat Islam serta ....',
     options: [
-      'Khalifah Abu Bakar dan Umar bin Khattab',
-      "Raja Abrahah penyerang Ka'bah pasukan gajah",
-      'Abu Jahal penentang salat di Masjidil Haram',
-      'Musailamah Al-Kazzab pengaku nabi palsu'
+      'bersih, bergizi, higienis, dan menyehatkan tubuh',
+      'berasal dari hewan ternak tanpa disembelih dahulu',
+      'berharga sangat mahal dan dibeli di restoran mewah',
+      'mengandung zat pewarna buatan berlebihan dan lezat'
     ],
     correctIndex: 0,
     explanation:
-      'Sikap jujur, adil, tegas, dan bertanggung jawab meneladani kepemimpinan Abu Bakar As-Siddiq dan Umar bin Khattab.'
+      'Halalan thayyiban berarti halal menurut ketentuan syariat Islam dan thayyib (baik, bersih, higienis, bergizi, serta menyehatkan tubuh).'
   },
   {
     id: 'pai-30',

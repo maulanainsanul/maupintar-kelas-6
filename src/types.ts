@@ -11,16 +11,23 @@ export interface OfficialResource {
   url: string;
 }
 
+export interface ModulTabel {
+  judul?: string;
+  headers: string[];
+  rows: string[][];
+}
+
 export interface ModulBab {
   babTitle: string;
   subtitle: string;
   ringkasanBab: string;
-  materiDetail: string[];
-  contohNyata: {
+  tabelMateri?: ModulTabel;
+  materiDetail?: string[];
+  contohNyata?: {
     judul: string;
     isi: string;
   }[];
-  rumusAtauAturan: string[];
+  rumusAtauAturan?: string[];
 }
 
 export interface MateriInti {
