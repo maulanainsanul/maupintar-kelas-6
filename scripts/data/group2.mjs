@@ -8,158 +8,259 @@ export const group2Subjects = [
     speechLang: 'id-ID',
     blockColor: '#059669',
     accentHex: '#047857',
-    description: 'Modul 4 Bab (Kemendikbud): Rangka/Sendi/Otot/Saraf, Sejarah Proklamasi Kemerdekaan, 6 Benua Dunia, serta Geografis & Zona Waktu Indonesia.',
+    description: 'Modul 4 Bab (CP/ATP Kemendikbudristek): Sistem Gerak & Kelainan Tulang, Kemerdekaan RI, 6 Benua Dunia, serta Indonesia, Zona Waktu, & Globalisasi.',
     fullMinutes: 45,
     quickMinutes: 15,
     materi: {
-      ringkasan: 'Modul IPAS Kelas VI Semester Ganjil mengacu pada buku resmi Kemendikbudristek ("Ilmu Pengetahuan Alam dan Sosial untuk SD Kelas VI", Bab 1–4): mendalami anatomi tubuh manusia (tulang rangka, 5 macam sendi gerak, 3 jenis otot, dan sistem saraf); menelusuri sejarah perjuangan bangsa mengusir penjajah dari perlawanan kedaerahan hingga detik-detik Proklamasi 17 Agustus 1945; mengenali karakteristik geografis, bentang alam, dan keunikan 6 benua di dunia; serta menganalisis letak astronomis-geografis Indonesia, iklim tropis, dan pembagian tiga zona waktu (WIB, WITA, WIT).',
+      ringkasan: 'Modul IPAS Kelas VI Semester Ganjil mengacu pada CP Fase C, ATP Kurikulum Merdeka, serta Buku Paket resmi Kemendikbudristek ("Ilmu Pengetahuan Alam dan Sosial untuk SD Kelas VI", Bab 1–4) dan referensi Ruangguru, Zenius, serta Erlangga.',
       modulBab: [
         {
-          babTitle: 'Bab 1: Rangka, Sendi, Otot, & Sistem Saraf Manusia',
-          subtitle: 'Fungsi Rangka Tubuh, 5 Macam Sendi Gerak Diartrosis, 3 Jenis Otot, & Cara Kerja Saraf',
-          ringkasanBab: 'Memahami bagaimana tulang rangka, persendian, jaringan otot, dan sistem saraf bekerja harmonis menghasilkan gerak sadar maupun refleks.',
+          babTitle: 'Bab 1: Bagaimana Tubuh Kita Bergerak? (Rangka, Sendi, Otot, Saraf, & Kelainan)',
+          subtitle: 'Fungsi Rangka, 5 Sendi Gerak, 3 Jenis Otot, Sistem Saraf Refleks, & Penyakit Tulang',
+          ringkasanBab: 'Mengidentifikasi peran tulang rangka, persendian, jaringan otot, sistem saraf pusat/tepi, serta gangguan kesehatan tulang (skoliosis, kifosis, lordosis, rakitis, osteoporosis).',
           tabelMateri: {
-            judul: 'Tabel Inti Bab 1: Sistem Gerak & Saraf Manusia (Hafalan 1 Tarikan Napas)',
-            headers: ['Konsep / Topik', 'Pengertian (1 Tarikan Napas)', 'Ciri-Ciri / Kaidah / Rumus', 'Contoh Nyata / Soal SAS'],
+            judul: 'Tabel Inti Bab 1: Sistem Gerak, Saraf, & Kelainan Tulang (Terstruktur)',
+            headers: ['Konsep / Topik', 'Pengertian (1 Tarikan Napas)', 'Jenis / Ciri-Ciri / Fungsi', 'Contoh Nyata / Soal SAS'],
             rows: [
-              ['Rangka Manusia', 'Struktur tulang keras penopang tubuh, pemberi bentuk, dan pelindung organ vital.', 'Tempat melekatnya otot rangka, tempat pembentukan sel darah di sumsum tulang, dan organ gerak pasif.', 'Tulang tengkorak melindungi otak; tulang rusuk/dada melindungi jantung dan paru-paru.'],
-              ['5 Macam Sendi Gerak', 'Hubungan antartulang yang memungkinkan terjadinya gerakan (persendian diartrosis).', 'Engsel (1 arah: siku & lutut); Peluru (segala arah: bahu & panggul); Putar (berputar: leher & tengkorak); Pelana (2 arah: ibu jari); Geser (pergelangan).', 'Menendang bola menggerakkan sendi engsel di lutut; memutar lengan memakai sendi peluru di bahu.'],
-              ['3 Jenis Otot', 'Jaringan kontraktil tubuh sebagai alat gerak aktif penghasil tenaga kinetik.', 'Lurik (sadar, cepat lelah, bergaris, melekat tulang); Polos (tak sadar, lambat, gelendong, di lambung/usus); Jantung (tak sadar, bercabang, ritmis di dinding jantung).', 'Otot bisep/trisep lengan (otot lurik); lambung mencerna makanan (otot polos); pompa darah (otot jantung).'],
-              ['Sistem Saraf & Refleks', 'Jaringan penghantar impuls listrik pengatur respon tubuh terhadap rangsangan lingkungan.', 'Otak & sumsum tulang belakang (pusat); Neuron sensorik menghantar rangsang ke pusat, motorik menghantar perintah gerak ke otot.', 'Menarik tangan spontan saat menyentuh wajan panas tanpa berpikir adalah gerak refleks lewat sumsum tulang belakang.']
+              [
+                'Rangka Tubuh Manusia',
+                'Susunan tulang keras sebagai alat gerak pasif, penopang tubuh, dan pelindung organ vital.',
+                '4 Fungsi Utama:\n1. Memberi bentuk dan menopang tubuh tegak.\n2. Melindungi organ vital (otak, jantung, paru).\n3. Tempat melekatnya otot rangka.\n4. Tempat pembentukan sel darah di sumsum tulang.',
+                'Contoh:\n1. Tengkorak melindungi otak.\n2. Tulang rusuk & dada melindungi jantung dan paru-paru.'
+              ],
+              [
+                '5 Macam Sendi Gerak',
+                'Hubungan antartulang (diartrosis) yang memungkinkan terjadinya berbagai arah gerak tubuh.',
+                '5 Jenis Sendi:\n1. Sendi Engsel = 1 arah (siku, lutut).\n2. Sendi Peluru = segala arah (bahu, panggul).\n3. Sendi Putar = gerak memutar (tulang leher/atlas).\n4. Sendi Pelana = 2 arah (pangkal ibu jari).\n5. Sendi Geser = bergeser (pergelangan tangan/kaki).',
+                'Contoh:\n1. Menendang bola memakai sendi engsel lutut.\n2. Memutar lengan memakai sendi peluru bahu.'
+              ],
+              [
+                '3 Jenis Otot (Alat Gerak Aktif)',
+                'Jaringan kontraktil yang memendek/memanjang untuk menggerakkan tulang dan organ.',
+                'Perbedaan 3 Otot:\n1. Otot Lurik: bekerja SADAR, menempel di rangka, lurik bergaris, cepat lelah.\n2. Otot Polos: bekerja TAK SADAR, bentuk gelendong, tidak cepat lelah (organ pencernaan).\n3. Otot Jantung: bekerja TAK SADAR, lurik bercabang, hanya di jantung.',
+                'Contoh:\n1. Otot bisep lengan = otot lurik.\n2. Gerak meremas lambung = otot polos.\n3. Pompa darah = otot jantung.'
+              ],
+              [
+                'Sistem Saraf & Gerak Refleks',
+                'Jaringan pengirim sinyal impuls listrik pengatur respon sadar dan refleks tubuh.',
+                'Jalur Impuls Saraf:\n1. Gerak Sadar: Rangsang -> Reseptor -> Saraf Sensorik -> Otak -> Saraf Motorik -> Otot.\n2. Gerak Refleks: Rangsang -> Saraf Sensorik -> Sumsum Tulang Belakang -> Saraf Motorik -> Otot.',
+                'Contoh:\nMenarik tangan spontan saat tidak sengaja menyentuh panci panas adalah gerak refleks.'
+              ],
+              [
+                'Kelainan Tulang & Pencegahan',
+                'Gangguan bentuk atau kekuatan tulang akibat posisi duduk salah atau kekurangan gizi.',
+                '5 Kelainan Wajib Hafal:\n1. Skoliosis = tulang belakang bengkok ke samping (huruf S).\n2. Kifosis = tulang belakang membungkuk ke belakang.\n3. Lordosis = tulang belakang melengkung terlalu ke depan.\n4. Rakitis = kaki berbentuk X/O akibat kurang Vitamin D.\n5. Osteoporosis = pengeroposan tulang akibat kurang kalsium.',
+                'Pencegahan:\n1. Duduk tegak lurus saat belajar.\n2. Konsumsi susu/kalsium & berjemur pagi (Vitamin D).'
+              ]
             ]
           },
           contohNyata: [
             {
-              judul: 'Perbedaan 3 Macam Otot',
-              isi: 'Otot Lurik = bekerja sadar, melekat pada tulang | Otot Polos = bekerja tak sadar di lambung & usus | Otot Jantung = bekerja tak sadar khusus di dinding jantung.'
+              judul: 'Trik Cepat Hafal 3 Kelainan Tulang Belakang',
+              isi: '1. SKoliosis = bengkok Samping (huruf S).\n2. Kifosis = bungkuk ke belakang (Kakek bungkuk).\n3. Lordosis = melengkung ke depan (membusung).'
             },
             {
-              judul: 'Arah Gerak 5 Sendi',
-              isi: 'Sendi Engsel (1 arah pada siku/lutut) | Sendi Peluru (segala arah pada bahu/panggul) | Sendi Putar (leher) | Sendi Pelana (pangkal ibu jari) | Sendi Geser (pergelangan).'
+              judul: 'Perbedaan Gerak Sadar vs Refleks',
+              isi: '1. Sadar diproses oleh OTAK (menulis, berjalan).\n2. Refleks diproses cepat oleh SUMSUM TULANG BELAKANG (berkedip, kaget).'
             }
           ],
           rumusAtauAturan: [
-            'Sendi Gerak: Engsel (1 arah) · Peluru (segala arah) · Putar (berputar) · Pelana (2 arah) · Geser (pergelangan).',
-            'Otot: Lurik (sadar/tulang) · Polos (tak sadar/organ dalam) · Jantung (tak sadar berirama/jantung).'
+            'Sendi: Engsel (1 arah) · Peluru (segala arah) · Putar (leher) · Pelana (ibu jari) · Geser (pergelangan).',
+            'Kelainan: Skoliosis (Samping S), Kifosis (Bungkuk), Lordosis (Depan), Rakitis (Vit D), Osteoporosis (Kalsium).'
           ]
         },
         {
-          babTitle: 'Bab 2: Kisah Perjuangan Bangsa Menuju Kemerdekaan',
-          subtitle: 'Perlawanan Kedaerahan, Sumpah Pemuda 1928, Peristiwa Rengasdengklok, & Proklamasi 17 Agustus 1945',
-          ringkasanBab: 'Menelusuri transformasi perjuangan kedaerahan menjadi persatuan nasional, peristiwa bersejarah Rengasdengklok, dan detik-detik sakral proklamasi.',
+          babTitle: 'Bab 2: Cerita tentang Indonesia Kita (Perjuangan, Proklamasi, & Mempertahankan RI)',
+          subtitle: 'Perlawanan Kedaerahan, Sumpah Pemuda, Rengasdengklok, Proklamasi 1945, & Diplomasi/Pertempuran',
+          ringkasanBab: 'Menelusuri perjuangan bangsa dari perlawanan kedaerahan, persatuan Sumpah Pemuda, detik-detik Proklamasi 17 Agustus 1945, hingga upaya mempertahankan kemerdekaan.',
           tabelMateri: {
-            judul: 'Tabel Inti Bab 2: Linimasa Sejarah Kemerdekaan Indonesia (Hafalan 1 Tarikan Napas)',
-            headers: ['Konsep / Topik', 'Pengertian (1 Tarikan Napas)', 'Ciri-Ciri / Kaidah / Rumus', 'Contoh Nyata / Soal SAS'],
+            judul: 'Tabel Inti Bab 2: Linimasa Sejarah Kemerdekaan & Mempertahankan RI',
+            headers: ['Konsep / Topik', 'Pengertian (1 Tarikan Napas)', 'Ciri-Ciri / Tokoh / Peristiwa Kunci', 'Contoh Nyata / Soal SAS'],
             rows: [
-              ['Perlawanan Kedaerahan', 'Perjuangan mengusir penjajah sebelum tahun 1908 yang dipimpin tokoh karismatik lokal.', 'Mudah dipatahkan penjajah karena masih bersifat kedaerahan, persenjataan sederhana, dan politik adu domba (devide et impera).', 'Pangeran Diponegoro (Perang Jawa 1825–1830), Pattimura di Maluku, Tuanku Imam Bonjol di Sumatra Barat.'],
-              ['Kebangkitan Nasional 1908 & 1928', 'Era perjuangan modern berbasis organisasi dan ikrar persatuan tanah air, bangsa, dan bahasa.', '20 Mei 1908 berdirinya Budi Utomo (Hari Kebangkitan Nasional); 28 Oktober 1928 ikrar Sumpah Pemuda.', 'Kongres Pemuda II menyatukan organisasi kedaerahan (Jong Java, Jong Sumatranen Bond) menjadi Satu Nusa Satu Bangsa.'],
-              ['Peristiwa Rengasdengklok', 'Aksi pemuda mengamankan Soekarno dan Hatta ke Karawang pada 16 Agustus 1945 subuh.', 'Tujuan: menjauhkan dwitunggal dari pengaruh janji kemerdekaan Jepang setelah Jepang menyerah kepada Sekutu (15 Agustus 1945).', 'Sukarni, Chaerul Saleh, dan Wikana mendesak proklamasi dibacakan atas kekuatan bangsa sendiri.'],
-              ['Detik-Detik Proklamasi', 'Perumusan dan pembacaan naskah kemerdekaan Republik Indonesia.', 'Naskah dirumuskan di rumah Laksamana Maeda, diketik Sayuti Melik, dibaca Soekarno didampingi Hatta pd 17 Agustus 1945 pk 10.00 di Pegangsaan Timur 56 Jakarta.', 'Bendera Merah Putih dijahit tangan oleh Ibu Fatmawati dan dikibarkan oleh Latief Hendraningrat serta Suhud Sastrokusumo.']
+              [
+                'Perlawanan Sebelum 1908',
+                'Perjuangan fisik melawan kolonial Belanda yang masih dipimpin raja/tokoh lokal tiap daerah.',
+                'Alasan Sering Gagal:\n1. Masih bersifat kedaerahan (belum bersatu se-Indonesia).\n2. Bergantung pada 1 pemimpin karismatik.\n3. Kalah persenjataan & terkena adu domba (devide et impera).',
+                'Tokoh Pahlawan:\n1. Pangeran Diponegoro (Perang Jawa 1825–1830).\n2. Pattimura (Maluku).\n3. Tuanku Imam Bonjol (Sumbar).'
+              ],
+              [
+                'Kebangkitan Nasional & Sumpah Pemuda',
+                'Era perjuangan modern memakai organisasi terpelajar dan ikrar persatuan seluruh pemuda.',
+                '2 Tonggak Bersejarah:\n1. 20 Mei 1908: Berdirinya Budi Utomo (dr. Sutomo) -> Hari Kebangkitan Nasional.\n2. 28 Oktober 1928: Sumpah Pemuda -> Satu Tanah Air, Satu Bangsa, Bahasa Indonesia.',
+                'Makna:\nMenghapus sekat suku kedaerahan dan memicu kesadaran nasional menuju Indonesia merdeka.'
+              ],
+              [
+                'Rengasdengklok & Rumusan Naskah',
+                'Aksi golongan muda mengamankan Soekarno-Hatta (16 Agt 1945) agar merdeka tanpa campur tangan Jepang.',
+                'Kronologi Detik Proklamasi:\n1. 15 Agt 1945: Jepang menyerah kepada Sekutu.\n2. 16 Agt subuh: Rengasdengklok (Karawang).\n3. 16 Agt malam: Perumusan naskah di rumah Laksamana Maeda, diketik Sayuti Melik.',
+                'Tokoh Golongan Muda:\nSukarni, Chaerul Saleh, dan Wikana mendesak Soekarno segera memproklamasikan kemerdekaan.'
+              ],
+              [
+                'Proklamasi 17 Agustus 1945',
+                'Pernyataan resmi lahirnya negara merdeka berdaulat Republik Indonesia kepada dunia.',
+                'Fakta Wajib Hafal:\n1. Waktu: Jumat, 17 Agt 1945 pukul 10.00 WIB.\n2. Lokasi: Jl. Pegangsaan Timur No. 56 Jakarta.\n3. Pembaca: Ir. Soekarno didampingi Drs. Moh. Hatta.\n4. Penjahit Bendera: Ibu Fatmawati.\n5. Pengibar: Latief Hendraningrat & Suhud.',
+                'Makna:\nKemerdekaan adalah murni hasil perjuangan bangsa Indonesia sendiri, bukan hadiah dari Jepang.'
+              ],
+              [
+                'Mempertahankan Kemerdekaan',
+                'Perjuangan fisik bersenjata dan diplomasi perundingan mengusir Belanda yang ingin menjajah kembali.',
+                '2 Jalur Perjuangan:\n1. Perjuangan Fisik: Pertempuran 10 November 1945 di Surabaya (Bung Tomo), Bandung Lautan Api.\n2. Perjuangan Diplomasi: Perjanjian Linggarjati (1946), Renville (1948), Roem-Royen, & KMB (1949 pengakuan kedaulatan).',
+                'Peringatan:\nSetiap tanggal 10 November diperingati sebagai Hari Pahlawan nasional atas keberanian arek-arek Suroboyo.'
+              ]
             ]
           },
           contohNyata: [
             {
-              judul: 'Tokoh Kunci Sekitar Proklamasi',
-              isi: 'Soekarno & Hatta (Perumus & Proklamator) | Laksamana Maeda (Menyediakan rumah aman) | Sayuti Melik (Pengetik naskah proklamasi) | Fatmawati (Penjahit bendera Merah Putih) | Latief & Suhud (Pengibar bendera).'
+              judul: 'Peran 5 Tokoh Kunci Sekitar Proklamasi',
+              isi: '1. Soekarno-Hatta = Proklamator & Penandatangan.\n2. Laksamana Maeda = Pemilik rumah tempat perumusan.\n3. Sayuti Melik = Pengetik naskah proklamasi.\n4. Fatmawati = Penjahit Sang Saka Merah Putih.\n5. Latief & Suhud = Pengibar bendera.'
             },
             {
-              judul: 'Makna Rengasdengklok',
-              isi: 'Membuktikan kemerdekaan Indonesia bukan hadiah dari pemerintah pendudukan Jepang, melainkan murni perjuangan keringat dan darah bangsa sendiri.'
+              judul: 'Jalur Fisik vs Jalur Diplomasi',
+              isi: '1. Fisik = Pertempuran senjata (10 Nov Surabaya, Ambarawa, Medan Area).\n2. Diplomasi = Perundingan damai meja bundar (Linggarjati, Renville, Roem-Royen, KMB).'
             }
           ],
           rumusAtauAturan: [
-            'Linimasa: 15 Agt (Jepang menyerah) -> 16 Agt subuh (Rengasdengklok) -> 16 Agt malam (Rumah Maeda) -> 17 Agt 1945 (Proklamasi Pegangsaan Timur 56).',
-            'Sumpah Pemuda 28 Okt 1928: Satu tumpah darah, Satu bangsa, Menjunjung bahasa persatuan Indonesia.'
+            '20 Mei 1908 (Budi Utomo) -> 28 Okt 1928 (Sumpah Pemuda) -> 16 Agt 1945 (Rengasdengklok) -> 17 Agt 1945 (Proklamasi).',
+            'Mempertahankan RI: Fisik (10 Nov Surabaya/Bung Tomo) + Diplomasi (Linggarjati, Renville, KMB 1949).'
           ]
         },
         {
-          babTitle: 'Bab 3: Mengenal Enam Benua di Dunia & Karakteristik Geografisnya',
-          subtitle: 'Karakteristik Benua Asia, Afrika, Amerika, Eropa, Australia, & Antartika',
-          ringkasanBab: 'Mempelajari ciri fisik, bentang alam khas, iklim, batas teritorial, dan keanekaragaman flora-fauna di enam benua utama di bumi.',
+          babTitle: 'Bab 3: Pelesir Mengelilingi Dunia (6 Benua & Karakteristik Geografisnya)',
+          subtitle: 'Ciri Fisik, Bentang Alam Ikonik, Iklim, & Negara Terkenal di 6 Benua Dunia',
+          ringkasanBab: 'Membandingkan luas wilayah, iklim, bentang alam khas (gunung, sungai, gurun), serta keragaman budaya dan satwa di enam benua bumi.',
           tabelMateri: {
-            judul: 'Tabel Inti Bab 3: Karakteristik Unik 6 Benua di Dunia',
-            headers: ['Konsep / Topik', 'Pengertian (1 Tarikan Napas)', 'Ciri-Ciri / Kaidah / Rumus', 'Contoh Nyata / Soal SAS'],
+            judul: 'Tabel Inti Bab 3: Karakteristik Unik Enam Benua di Dunia (Terstruktur)',
+            headers: ['Benua', 'Pengertian & Julukan', 'Ciri Khas Geografis & Alam', 'Contoh Negara & Ikon Dunia'],
             rows: [
-              ['Benua Asia', 'Benua terluas dan terpadat di bumi yang mencakup hampir sepertiga daratan dunia.', 'Puncak tertinggi bumi Gunung Everest (Pegunungan Himalaya); Danau Laut Mati titik terendah daratan.', 'Indonesia, Tiongkok, India, dan Arab Saudi berada di Benua Asia.'],
-              ['Benua Afrika', 'Benua terbesar kedua yang sering dijuluki "Benua Hitam" dengan iklim dominan kering-tropis.', 'Gurun pasir terluas di dunia Gurun Sahara; Sungai terpanjang Sungai Nil; Lembah Retakan Besar (Rift Valley).', 'Piramida Mesir, satwa sabana (singa, jerapah, zebra) di Kenya dan Tanzania.'],
-              ['Benua Amerika', 'Benua memanjang dari kutub utara ke kutub selatan ("Benua Merah" suku Indian).', 'Terbagi Amerika Utara, Tengah, dan Selatan; Hutan hujan Amazon & Sungai Amazon penghasil oksigen bumi.', 'Pegunungan Andes terpanjang di Amerika Selatan; Grand Canyon di Amerika Utara.'],
-              ['Benua Eropa', 'Benua maju di belahan bumi utara yang dijuluki "Benua Biru" karena bola mata mayoritas penduduknya.', 'Satu-satunya benua besar tanpa hamparan gurun pasir; banyak semenanjung dan teluk menjorok.', 'Pegunungan Alpen di Swiss; negara-negara maju seperti Jerman, Prancis, dan Inggris.'],
-              ['Benua Australia', 'Benua terkecil di bumi yang sekaligus merupakan satu negara federal pulau mandiri.', 'Didominasi bentang alam gurun pasir di bagian tengah (Outback); fauna khas mamalia berkantung.', 'Satwa endemik kanguru, koala, platipus; Terumbu Karang Terbesar Dunia (Great Barrier Reef).'],
-              ['Benua Antartika', 'Benua es di wilayah Kutub Selatan bumi yang paling dingin, berangin, dan terisolasi.', 'Tidak memiliki penduduk tetap; 98% tertutup lapisan es abadi; hanya dihuni peneliti dan penguin.', 'Suhu ekstrem hingga -89°C; dilindungi Perjanjian Antartika hanya untuk riset ilmiah damai.']
+              [
+                '1. Benua Asia',
+                'Benua TERLUAS dan terpadat penduduknya di bumi (~30% daratan dunia).',
+                'Ciri Utama:\n1. Memiliki puncak tertinggi dunia: Gunung Everest (Pegunungan Himalaya).\n2. Titik daratan terendah: Laut Mati.\n3. Iklim beragam: tropis, subtropis, hingga kontinental.',
+                'Contoh:\nIndonesia, Jepang, Tiongkok, India, Arab Saudi.\nIkon: Candi Borobudur, Tembok Besar Tiongkok, Taj Mahal.'
+              ],
+              [
+                '2. Benua Afrika',
+                'Benua terbesar kedua yang dijuluki "Benua Hitam" dengan dominan iklim tropis-kering.',
+                'Ciri Utama:\n1. Gurun pasir terluas di dunia: Gurun Sahara.\n2. Sungai terpanjang di dunia: Sungai Nil.\n3. Sabana luas habitat satwa liar besar.',
+                'Contoh:\nMesir, Kenya, Maroko, Afrika Selatan.\nIkon: Piramida Giza Mesir; satwa singa, jerapah, zebra.'
+              ],
+              [
+                '3. Benua Amerika',
+                'Benua memanjang dari Kutub Utara hingga Kutub Selatan ("Benua Merah").',
+                'Ciri Utama:\n1. Terbagi 3 kawasan: Amerika Utara, Tengah, & Selatan.\n2. Hutan hujan tropis terluas & Sungai Amazon di Brasil.\n3. Pegunungan terpanjang dunia: Pegunungan Andes.',
+                'Contoh:\nAmerika Serikat, Kanada, Brasil, Argentina.\nIkon: Patung Liberty, Grand Canyon, Machu Picchu.'
+              ],
+              [
+                '4. Benua Eropa',
+                'Benua maju di belahan bumi utara yang dijuluki "Benua Biru".',
+                'Ciri Utama:\n1. Satu-satunya benua besar yang TIDAK memiliki gurun pasir.\n2. Banyak semenanjung & beriklim sedang hingga dingin.\n3. Pegunungan Alpen di kawasan tengah.',
+                'Contoh:\nInggris, Prancis, Jerman, Belanda, Swiss.\nIkon: Menara Eiffel Prancis, Menara Pisa Italia.'
+              ],
+              [
+                '5. Benua Australia',
+                'Benua TERKECIL di bumi yang sekaligus merupakan satu negara pulau federal mandiri.',
+                'Ciri Utama:\n1. Bagian tengah berupa gurun pasir luas (Outback).\n2. Fauna khas mamalia berkantung (marsupial).\n3. Terumbu karang terpanjang dunia: Great Barrier Reef.',
+                'Contoh:\nNegara Persemakmuran Australia (Ibu kota: Canberra).\nIkon: Gedung Opera Sydney; satwa kanguru, koala, platipus.'
+              ],
+              [
+                '6. Benua Antartika',
+                'Benua es di wilayah Kutub Selatan bumi yang paling dingin, kering, dan berangin.',
+                'Ciri Utama:\n1. 98% wilayahnya tertutup lapisan es abadi.\n2. TIDAK berpenduduk tetap (hanya stasiun peneliti ilmiah).\n3. Dilindungi Perjanjian Antartika untuk riset damai.',
+                'Fauna Khas:\nPenguin Kaisar, anjing laut Weddell, dan paus biru di perairan dinginnya.'
+              ]
             ]
           },
           contohNyata: [
             {
-              judul: 'Julukan Khas Benua-Benua Dunia',
-              isi: 'Asia = Benua Kuning/Terbesar | Afrika = Benua Hitam | Amerika = Benua Merah | Eropa = Benua Biru | Australia = Benua Kangguru | Antartika = Benua Es.'
+              judul: 'Urutan Benua dari Terluas ke Terkecil',
+              isi: '1. Asia (terluas) -> 2. Afrika -> 3. Amerika (utara-selatan) -> 4. Antartika -> 5. Eropa -> 6. Australia (terkecil).'
             },
             {
-              judul: 'Rekor Geografis Penting',
-              isi: 'Everest = Puncak tertinggi (Asia) | Nil = Sungai terpanjang (Afrika) | Amazon = Hutan hujan terluas (Amerika) | Sahara = Gurun panas terluas (Afrika).'
+              judul: 'Samudra Pengeliling Dunia',
+              isi: '1. Samudra Pasifik (terluas & terdalam, Palung Mariana).\n2. Samudra Atlantik.\n3. Samudra Hindia.\n4. Samudra Arktik (Kutub Utara).'
             }
           ],
           rumusAtauAturan: [
-            'Benua Terluas: Asia -> Amerika -> Afrika -> Antartika -> Eropa -> Australia (terkecil).',
-            'Ikon: Everest (Asia), Nil & Sahara (Afrika), Amazon (Amerika), Alpen (Eropa), Kanguru (Australia), Penguin (Antartika).'
+            'Rekor Alam: Everest (Asia) · Nil & Sahara (Afrika) · Amazon & Andes (Amerika) · Tanpa Gurun (Eropa) · Terkecil (Australia) · Es Abadi (Antartika).'
           ]
         },
         {
-          babTitle: 'Bab 4: Letak Geografis, Astronomis, & Tiga Zona Waktu Indonesia',
-          subtitle: 'Pengaruh Garis Lintang/Bujur, Posisi Silang Samudra/Benua, dan Pembagian WIB, WITA, WIT',
-          ringkasanBab: 'Menghubungkan letak astronomis terhadap iklim tropis, letak geografis silang terhadap jalur perdagangan maritim, serta perbedaan waktu antardaerah.',
+          babTitle: 'Bab 4: Indonesia & Masyarakat Dunia (Letak, Zona Waktu, Globalisasi, & Kerja Sama)',
+          subtitle: 'Letak Astronomis-Geografis, WIB/WITA/WIT, Globalisasi, Ekspor-Impor, ASEAN, & UNESCO',
+          ringkasanBab: 'Menganalisis letak Indonesia, pembagian tiga zona waktu, arus globalisasi ekonomi (ekspor-impor), serta peran Indonesia dalam ASEAN dan pelestarian warisan budaya dunia.',
           tabelMateri: {
-            judul: 'Tabel Inti Bab 4: Letak Astronomis, Geografis, & 3 Zona Waktu Indonesia',
-            headers: ['Konsep / Topik', 'Pengertian (1 Tarikan Napas)', 'Ciri-Ciri / Kaidah / Rumus', 'Contoh Nyata / Soal SAS'],
+            judul: 'Tabel Inti Bab 4: Geografis RI, 3 Zona Waktu, & Peran Global Indonesia',
+            headers: ['Konsep / Topik', 'Pengertian (1 Tarikan Napas)', 'Fakta Kunci / Rumus / Pembagian', 'Contoh Nyata / Soal SAS'],
             rows: [
-              ['Letak Astronomis', 'Posisi suatu wilayah berdasarkan koordinat garis lintang dan garis bujur pada peta/globe.', 'Indonesia terletak pada 6°LU – 11°LS dan 95°BT – 141°BT.', 'Dilalui garis khatulistiwa (0°) di Kota Pontianak, Bonjol, dan Kepulauan Maluku.'],
-              ['Pengaruh Garis Lintang', 'Letak 6°LU – 11°LS menempatkan Indonesia tepat di kawasan iklim tropis equator.', 'Mengalami 2 musim (hujan & kemarau), suhu hangat sepanjang tahun, dan sinar matahari berlimpah 12 jam/hari.', 'Petani di Sidoarjo menanam padi saat musim hujan dan palawija saat musim kemarau.'],
-              ['Letak Geografis Silang', 'Posisi nyata Indonesia di antara dua benua besar dan dua samudra luas dunia.', 'Di antara Benua Asia dan Benua Australia, serta Samudra Pasifik dan Samudra Hindia.', 'Menjadi jalur persimpangan lalu lintas perdagangan dan pelayaran internasional Selat Malaka.'],
-              ['3 Zona Waktu (Selisih 1 Jam)', 'Pembagian waktu di Indonesia akibat bentangan garis bujur 95°BT hingga 141°BT.', 'WIB (UTC+7: Sumatra, Jawa, Madura, Kalbar, Kalteng); WITA (UTC+8: Bali, NTB, NTT, Sulawesi, Kalsel, Kaltim, Kaltara); WIT (UTC+9: Maluku & Papua).', 'Jika di Surabaya (Jatim/WIB) pukul 07.00 pagi, maka di Denpasar (WITA) pukul 08.00 pagi, dan di Jayapura (WIT) pukul 09.00 pagi.']
+              [
+                'Letak Astronomis & Geografis',
+                'Posisi koordinat lintang/bujur (astronomis) dan posisi nyata di antara benua/samudra (geografis).',
+                'Perbedaan Dampak:\n1. Astronomis (6°LU–11°LS & 95°BT–141°BT): lintang menghasilkan iklim TROPIS 2 musim; bujur menghasilkan 3 zona waktu.\n2. Geografis: diapit Benua Asia & Australia serta Samudra Hindia & Pasifik (jalur dagang silang dunia).',
+                'Contoh:\nKota Pontianak dilalui garis khatulistiwa 0°; Selat Malaka menjadi jalur pelayaran tersibuk dunia.'
+              ],
+              [
+                '3 Zona Waktu (WIB-WITA-WIT)',
+                'Pembagian tiga daerah waktu di Indonesia dengan selisih masing-masing 1 jam (15° bujur).',
+                'Pembagian Wilayah:\n1. WIB (UTC+7): Sumatra, Jawa, Madura, Kalbar, Kalteng.\n2. WITA (UTC+8): Bali, NTB, NTT, Sulawesi, Kalsel, Kaltim, Kaltara.\n3. WIT (UTC+9): Maluku, Maluku Utara, & seluruh Papua.',
+                'Hitung Cepat:\nJika Sidoarjo (WIB) pk 07.00 -> Denpasar (WITA) pk 08.00 -> Jayapura (WIT) pk 09.00.'
+              ],
+              [
+                'Globalisasi & Ekspor-Impor',
+                'Proses mendunia tanpa batas antarnegara dalam bidang teknologi, informasi, dan perdagangan.',
+                'Perbedaan Perdagangan:\n1. Ekspor = menjual barang produksi dalam negeri ke luar negeri (menghasilkan devisa).\n2. Impor = membeli barang dari luar negeri masuk ke Indonesia.',
+                'Contoh:\n1. Ekspor RI: udang, kopi, batik, sawit, kerajinan.\n2. Impor RI: mesin pabrik, gandum, alat kesehatan canggih.'
+              ],
+              [
+                'Peran Indonesia di ASEAN & PBB',
+                'Kerja sama Indonesia dalam organisasi kawasan Asia Tenggara (ASEAN) dan Perserikatan Bangsa-Bangsa.',
+                'Fakta Kerja Sama:\n1. ASEAN berdiri 8 Agt 1967 di Bangkok (5 pendiri: Indonesia [Adam Malik], Malaysia, Singapura, Thailand, Filipina).\n2. Bentuk: Bilateral (2 negara), Regional (1 kawasan, misal ASEAN), Multilateral (banyak negara, misal PBB).',
+                'Warisan Budaya Dunia UNESCO asal RI:\n1. Benda: Candi Borobudur, Prambanan, Taman Nasional Komodo.\n2. Takbenda: Batik, Wayang Kulit, Angklung, Tari Saman, Pencak Silat.'
+              ]
             ]
           },
           contohNyata: [
             {
-              judul: 'Perhitungan Selisih Waktu WIB - WITA - WIT',
-              isi: 'WIB ke WITA = +1 jam | WITA ke WIT = +1 jam | WIB ke WIT = +2 jam. Contoh: Jika di Sidoarjo pk 08.00 (WIB), maka di Makassar pk 09.00 (WITA), dan di Sorong Papua pk 10.00 (WIT).'
+              judul: 'Perhitungan Selisih Waktu Terbalik (WIT -> WIB)',
+              isi: '1. Dari Barat ke Timur (WIB -> WITA -> WIT) = DITAMBAH (+1 jam tiap pindah zona).\n2. Dari Timur ke Barat (WIT -> WITA -> WIB) = DIKURANGI (-1 jam tiap pindah zona).'
             },
             {
-              judul: 'Dampak Posisi Geografis Indonesia',
-              isi: 'Posisi silang menjadikan Indonesia negara maritim strategis perdagangan dunia dan kaya akan keanekaragaman hayati (garis Wallace dan Weber).'
+              judul: '5 Menteri Luar Negeri Pendiri ASEAN (Deklarasi Bangkok 1967)',
+              isi: '1. Adam Malik (Indonesia) · 2. Tun Abdul Razak (Malaysia) · 3. S. Rajaratnam (Singapura) · 4. Thanat Khoman (Thailand) · 5. Narciso Ramos (Filipina).'
             }
           ],
           rumusAtauAturan: [
-            'Astronomis: 6°LU – 11°LS (iklim tropis 2 musim) & 95°BT – 141°BT (3 zona waktu).',
-            'Zona Waktu: WIB (UTC+7) -> +1 jam -> WITA (UTC+8) -> +1 jam -> WIT (UTC+9).'
+            'WIB (UTC+7) -> +1 jam -> WITA (UTC+8) -> +1 jam -> WIT (UTC+9) | WIB ke WIT = selisih 2 jam.',
+            'Kerja sama: Bilateral (2 negara) · Regional (kawasan/ASEAN) · Multilateral (banyak negara/PBB).'
           ]
         }
       ],
       poinKunci: [
-        'Rangka (organ pasif, pelindung otak/paru); 5 Sendi Gerak (Engsel=1 arah, Peluru=segala arah, Putar, Pelana, Geser); 3 Otot (Lurik=sadar/tulang, Polos=organ dalam, Jantung).',
-        'Sejarah: Perang Diponegoro (1825–1830) -> Budi Utomo (1908) -> Sumpah Pemuda (1928) -> Rengasdengklok (16 Agt 1945) -> Proklamasi (17 Agt 1945 di Pegangsaan Timur 56).',
-        'Benua: Asia (terbesar, Everest), Afrika (Sahara, Nil), Amerika (Amazon), Eropa (tanpa gurun pasir), Australia (terkecil, kanguru), Antartika (es abadi).',
-        'Indonesia: 6°LU–11°LS (iklim tropis) & 95°BT–141°BT; Silang 2 Benua & 2 Samudra; Waktu: WIB (UTC+7), WITA (UTC+8), WIT (UTC+9).'
+        'Bab 1: Rangka (pelindung/pasif), 5 Sendi (Engsel, Peluru, Putar, Pelana, Geser), 3 Otot (Lurik, Polos, Jantung), Saraf Refleks (sumsum), & Kelainan Tulang (Skoliosis, Kifosis, Lordosis, Rakitis, Osteoporosis).',
+        'Bab 2: Perjuangan (<1908 kedaerahan), Budi Utomo (1908), Sumpah Pemuda (1928), Rengasdengklok (16 Agt), Proklamasi (17 Agt 1945), & Pertempuran Surabaya 10 Nov / Diplomasi KMB.',
+        'Bab 3: 6 Benua: Asia (terluas, Everest), Afrika (Sahara, Nil), Amerika (Amazon, Andes), Eropa (tanpa gurun), Australia (terkecil, kanguru), Antartika (es abadi).',
+        'Bab 4: Astronomis (6°LU–11°LS tropis, 95°BT–141°BT 3 zona waktu WIB/WITA/WIT); Globalisasi (Ekspor-Impor); ASEAN (8 Agt 1967, Adam Malik); Warisan UNESCO.'
       ],
       rumusAturan: [
-        'Konversi Waktu: WIB + 1 jam = WITA | WITA + 1 jam = WIT | WIB + 2 jam = WIT.',
-        'Sendi Lutut/Siku = Engsel | Bahu/Panggul = Peluru | Leher = Putar | Ibu Jari = Pelana.'
+        'Kelainan Tulang Belakang: Skoliosis (Samping S) · Kifosis (Bungkuk belakang) · Lordosis (Melengkung depan).',
+        'Zona Waktu: WIB + 1 jam = WITA | WITA + 1 jam = WIT | WIB + 2 jam = WIT.'
       ],
       polaPikir: [
-        'Hubungkan garis lintang dengan iklim (tropis), dan garis bujur dengan zona waktu (WIB, WITA, WIT).',
-        'Cermati perbedaan otot: jika organ dalam berkontraksi tanpa kita sadari (seperti gerak peristaltik lambung), pelakunya adalah otot polos.'
+        'Hubungkan Garis Lintang dengan Iklim (Tropis 2 musim) dan Garis Bujur dengan Zona Waktu (WIB/WITA/WIT).',
+        'Ingat perbedaan Ekspor (keluar negeri -> dapat devisa) dengan Impor (masuk dari luar negeri).'
       ],
       sumberResmi: [
         {
-          title: 'Buku Siswa IPAS: Ilmu Pengetahuan Alam dan Sosial untuk SD Kelas VI',
-          publisher: 'Pusat Perbukuan Badan Standar, Kurikulum, dan Asesmen Pendidikan Kemendikdasmen RI',
+          title: 'Buku Siswa IPAS: Ilmu Pengetahuan Alam dan Sosial Kelas VI (CP & ATP Fase C)',
+          publisher: 'Pusat Perbukuan & BSKAP Kemendikdasmen RI',
           url: 'https://buku.kemendikdasmen.go.id/katalog/ilmu-pengetahuan-alam-dan-sosial-untuk-sd-kelas-vi'
         },
         {
-          title: 'Portal Rumah Belajar Sumber Belajar IPAS Kemendikdasmen RI',
-          publisher: 'Pusdatin Kemendikdasmen RI',
+          title: 'Materi IPAS Kelas 6 Kurikulum Merdeka (Ruangguru, Zenius, & Bupena Erlangga)',
+          publisher: 'Referensi Belajar Kemendikdasmen & Ruangguru',
           url: 'https://buku.kemendikdasmen.go.id/'
         },
         {
-          title: 'Arsip Nasional Republik Indonesia (Dokumen Sejarah Kemerdekaan RI)',
+          title: 'Arsip Nasional Republik Indonesia (Dokumen Proklamasi & Perjuangan Kemerdekaan)',
           publisher: 'ANRI',
           url: 'https://anri.go.id/'
         }
@@ -176,156 +277,242 @@ export const group2Subjects = [
     speechLang: 'id-ID',
     blockColor: '#e11d48',
     accentHex: '#be123c',
-    description: 'Modul 4 Bab (Kemendikbud): Pecahan & Desimal, Rasio & Skala Peta, Volume Bangun Ruang, serta Statistik (Mean/Median/Modus).',
+    description: 'Modul 4 Bab (CP/ATP Kemendikbudristek): Pecahan & Desimal, Rasio & Skala, Kubus/Balok/Prisma/Tabung + Gabungan, serta Statistik & Peluang Dasar.',
     fullMinutes: 45,
     quickMinutes: 15,
     materi: {
-      ringkasan: 'Modul Matematika Kelas VI Semester Ganjil mengacu pada kurikulum resmi Kemendikbudristek: operasi hitung pecahan biasa, campuran, desimal, dan persen; konsep rasio perbandingan senilai dan perhitungan skala peta; luas permukaan dan volume bangun ruang sisi datar dan lengkung (kubus, balok, prisma segitiga, dan tabung); serta pengolahan data statistik dasar (membaca tabel frekuensi, diagram batang, menentukan rata-rata/mean, nilai tengah/median, dan nilai paling sering muncul/modus).',
+      ringkasan: 'Modul Matematika Kelas VI Semester Ganjil mengacu pada CP Fase C, ATP Kurikulum Merdeka, serta Buku Paket resmi Kemendikbudristek ("Matematika untuk SD/MI Kelas VI") dan referensi pengayaan Ruangguru, Zenius, serta ESPS Erlangga.',
       modulBab: [
         {
-          babTitle: 'Bab 1: Pecahan & Desimal (Operasi Hitung & Konversi Bentuk)',
-          subtitle: 'Penjumlahan, Pengurangan, Perkalian, Pembagian Pecahan, & Nilai Persen',
-          ringkasanBab: 'Menguasai operasi hitung pecahan dengan menyamakan penyebut via KPK, perkalian langsung antar-pembilang dan penyebut, serta pembagian dengan mengalikan kebalikan bilangan kedua.',
+          babTitle: 'Bab 1: Pecahan & Desimal (Operasi Hitung Bilangan Asli, Pecahan, Desimal, & Persen)',
+          subtitle: 'Penjumlahan, Pengurangan, Perkalian, Pembagian Pecahan, & Konversi Desimal-Persen',
+          ringkasanBab: 'Menguasai seluruh operasi hitung pecahan (termasuk perkalian dan pembagian pecahan dengan bilangan asli maupun sesama pecahan) serta konversi ke desimal dan persen.',
           tabelMateri: {
-            judul: 'Tabel Inti Bab 1: Aturan Operasi Hitung Pecahan & Desimal (Hafalan 1 Tarikan Napas)',
-            headers: ['Konsep / Topik', 'Pengertian (1 Tarikan Napas)', 'Ciri-Ciri / Kaidah / Rumus', 'Contoh Nyata / Soal SAS'],
+            judul: 'Tabel Inti Bab 1: Aturan Operasi Hitung Pecahan, Desimal, & Persen (Terstruktur)',
+            headers: ['Konsep / Topik', 'Pengertian (1 Tarikan Napas)', 'Langkah / Rumus Operasi', 'Contoh Nyata / Soal SAS'],
             rows: [
-              ['Penjumlahan & Pengurangan', 'Menjumlah atau mengurang pecahan setelah kedua penyebutnya dijadikan bilangan sama.', 'Wajib samakan penyebut dengan mencari KPK terlebih dahulu; pembilang dioperasikan, penyebut tetap.', '1/2 + 1/3 = (3 + 2)/6 = 5/6; 3/4 - 1/2 = 3/4 - 2/4 = 1/4.'],
-              ['Perkalian Pecahan', 'Mengalikan pecahan secara langsung tanpa perlu menyamakan penyebut.', 'Rumus: (a/b) x (c/d) = (a x c) / (b x d). Ubah pecahan campuran menjadi pecahan biasa lebih dulu.', '2/3 x 3/4 = (2 x 3) / (3 x 4) = 6/12 = 1/2; 1 1/2 x 2/5 = 3/2 x 2/5 = 6/10 = 3/5.'],
-              ['Pembagian Pecahan', 'Membagi pecahan dengan cara mengubah operasi menjadi perkalian kebalikan pecahan pembagi.', 'Rumus: (a/b) : (c/d) = (a/b) x (d/c). Balikkan posisi pembilang dan penyebut pada pecahan kedua.', '3/4 : 1/2 = 3/4 x 2/1 = 6/4 = 1 2/4 = 1 1/2; 2/5 : 4/5 = 2/5 x 5/4 = 10/20 = 1/2.'],
-              ['Konversi Desimal & Persen', 'Mengubah wujud bilangan rasional antara pecahan biasa, desimal, dan perseratus (persen).', '1/4 = 0,25 = 25%; 1/2 = 0,50 = 50%; 3/4 = 0,75 = 75%; 1/5 = 0,20 = 20%; 1/8 = 0,125 = 12,5%.', 'Diskon baju 25% dari harga Rp100.000 = potong 1/4 x 100.000 = Rp25.000; bayar Rp75.000.']
+              [
+                'Penjumlahan & Pengurangan',
+                'Menjumlah atau mengurang pecahan setelah seluruh penyebut disamakan.',
+                'Langkah Wajib:\n1. Ubah pecahan campuran menjadi pecahan biasa.\n2. Cari KPK dari penyebut-penyebutnya.\n3. Jumlahkan/kurangkan pembilangnya, penyebut tetap.',
+                'Contoh:\n1/2 + 1/3 = 3/6 + 2/6 = 5/6.\n3/4 - 1/2 = 3/4 - 2/4 = 1/4.'
+              ],
+              [
+                'Perkalian Pecahan & Bilangan Asli',
+                'Mengalikan pecahan langsung pembilang dengan pembilang dan penyebut dengan penyebut.',
+                'Rumus Perkalian:\n1. Bilangan asli x Pecahan: a x (b/c) = (a x b) / c.\n2. Pecahan x Pecahan: (a/b) x (c/d) = (a x c) / (b x d).\n3. Tidak perlu menyamakan penyebut.',
+                'Contoh:\n1. 4 x 2/5 = 8/5 = 1 3/5.\n2. 2/3 x 3/4 = 6/12 = 1/2.'
+              ],
+              [
+                'Pembagian Pecahan',
+                'Membagi pecahan dengan cara mengalikan bilangan pertama dengan kebalikan pembagi.',
+                'Rumus Pembagian:\n1. Pecahan : Bilangan asli -> (a/b) : c = (a/b) x (1/c).\n2. Pecahan : Pecahan -> (a/b) : (c/d) = (a/b) x (d/c).\n3. Balikkan pembilang & penyebut pecahan kedua.',
+                'Contoh:\n1. 3/4 : 1/2 = 3/4 x 2/1 = 6/4 = 1 1/2.\n2. 15 : 3/4 = 15 x 4/3 = 20 kantong.'
+              ],
+              [
+                'Konversi Desimal & Persen',
+                'Mengubah bilangan rasional antar bentuk pecahan biasa, desimal (per-10/100), dan persen (%).',
+                'Pecahan Istimewa Wajib Hafal:\n1. 1/2 = 0,5 = 50%     4. 1/5 = 0,2 = 20%\n2. 1/4 = 0,25 = 25%   5. 1/8 = 0,125 = 12,5%\n3. 3/4 = 0,75 = 75%   6. 3/8 = 0,375 = 37,5%',
+                'Contoh:\nDiskon 25% dari Rp120.000 = 1/4 x 120.000 = Rp30.000; harga bayar = Rp90.000.'
+              ]
             ]
           },
           contohNyata: [
             {
-              judul: 'Operasi Campuran Pecahan',
-              isi: 'Contoh: 1 1/2 + 2/3 x 3/4 = 3/2 + (2/3 x 3/4) = 3/2 + 2/4 = 3/2 + 1/2 = 4/2 = 2 (Dahulukan perkalian sebelum penjumlahan).'
+              judul: 'Aturan Urutan Operasi Campuran (KaBaTaKu)',
+              isi: '1. Kerjakan tanda kurung dahulu.\n2. Kerjakan Kali / Bagi dari kiri ke kanan.\n3. Kerjakan Tambah / Kurang dari kiri ke kanan.'
             },
             {
-              judul: 'Soal Cerita Pembagian Beras',
-              isi: 'Ibu memiliki 15 kg beras. Setiap kantong plastik berisi 3/4 kg. Berapa kantong yang dibutuhkan? 15 : 3/4 = 15 x 4/3 = 60/3 = 20 kantong plastik.'
+              judul: 'Membandingkan Ukuran Pecahan & Desimal',
+              isi: 'Ubah semua ke bentuk desimal 2 angka di belakang koma atau persen (%) agar langsung kelihatan mana yang lebih besar/kecil.'
             }
           ],
           rumusAtauAturan: [
-            'Penjumlahan/Pengurangan = Samakan penyebut via KPK | Perkalian = Langsung kali pembilang & penyebut.',
-            'Pembagian = Kalikan dengan kebalikan pecahan kedua (a/b : c/d = a/b x d/c).'
+            'Tambah/Kurang = Samakan penyebut (KPK) | Kali = Langsung (atas x atas, bawah x bawah).',
+            'Bagi = Kalikan kebalikan pecahan kedua: (a/b) : (c/d) = (a/b) x (d/c).'
           ]
         },
         {
-          babTitle: 'Bab 2: Rasio & Proporsi (Perbandingan Senilai & Skala Peta)',
-          subtitle: 'Konsep Perbandingan A:B, Perbandingan Senilai, dan Skala Jarak Peta',
-          ringkasanBab: 'Memahami hubungan kuantitatif dua besaran sejenis, menyelesaikan soal perbandingan senilai, dan menghitung jarak peta ke jarak sebenarnya.',
+          babTitle: 'Bab 2: Rasio & Proporsi (Rasio Satuan, Perbandingan Senilai, & Skala Peta)',
+          subtitle: 'Rasio Bagian-ke-Bagian & Keseluruhan, Rasio Satuan, Perbandingan Senilai, & Skala Peta',
+          ringkasanBab: 'Menyatakan rasio dalam bentuk paling sederhana, menentukan rasio satuan (harga per barang), menyelesaikan perbandingan senilai, dan menghitung skala peta.',
           tabelMateri: {
-            judul: 'Tabel Inti Bab 2: Rumus Rasio, Proporsi Senilai, & Skala Peta',
-            headers: ['Konsep / Topik', 'Pengertian (1 Tarikan Napas)', 'Ciri-Ciri / Kaidah / Rumus', 'Contoh Nyata / Soal SAS'],
+            judul: 'Tabel Inti Bab 2: Rasio Bagian, Rasio Satuan, Perbandingan Senilai, & Skala',
+            headers: ['Konsep / Topik', 'Pengertian (1 Tarikan Napas)', 'Rumus / Kaidah Perhitungan', 'Contoh Nyata / Soal SAS'],
             rows: [
-              ['Rasio Perbandingan (A:B)', 'Hubungan nilai ukuran antara dua besaran atau kumpulan objek yang sejenis.', 'Bisa disederhanakan dengan membagi kedua nilai memakai FPB terbesar.', 'Banyak siswa putra 15, putri 20. Rasio putra : putri = 15:20 disederhanakan bagi 5 = 3:4.'],
-              ['Perbandingan Senilai', 'Perbandingan di mana jika nilai variabel pertama naik, nilai variabel kedua ikut naik sebanding.', 'Rumus: A1 / B1 = A2 / B2 atau A2 = (B2 / B1) x A1.', '3 buku harganya Rp12.000, maka 7 buku = (7 / 3) x Rp12.000 = 7 x Rp4.000 = Rp28.000.'],
-              ['Rumus Skala Peta', 'Perbandingan ukuran jarak pada lembar gambar/peta terhadap jarak sebenarnya di bumi.', 'Skala = Jarak pada Peta (JP) : Jarak Sebenarnya (JS). Satuan wajib disamakan ke cm (1 km = 100.000 cm).', 'Skala 1 : 500.000 artinya 1 cm di peta mewakili 500.000 cm = 5 km pada jarak sebenarnya.'],
-              ['Mencari JS dan JP', 'Menghitung jarak sebenarnya di lapangan atau jarak gambar di kertas peta.', 'JS = JP : Skala = JP x Nilai Skala (lalu ubah cm ke km bagi 100.000); JP = JS x Skala.', 'JP = 4 cm, Skala 1 : 250.000 -> JS = 4 x 250.000 cm = 1.000.000 cm = 10 km.']
+              [
+                'Rasio Bagian & Keseluruhan',
+                'Perbandingan ukuran antara dua kelompok bagian (A:B) atau bagian terhadap total (A:(A+B)).',
+                'Cara Menyederhanakan:\n1. Bagi kedua bilangan dengan FPB terbesar.\n2. Perhatikan urutan kata pada soal (putra : putri BUKAN putri : putra).',
+                'Contoh:\n15 siswa putra & 20 putri (total 35).\n1. Rasio putra : putri = 15 : 20 = 3 : 4.\n2. Rasio putra : seluruh siswa = 15 : 35 = 3 : 7.'
+              ],
+              [
+                'Rasio Satuan (Harga per Unit)',
+                'Perbandingan nilai untuk satu satuan unit barang guna menentukan harga termurah.',
+                'Rumus Rasio Satuan:\n1. Nilai Satuan = Total Nilai / Banyak Barang.\n2. Bandingkan nilai per 1 buah/kg/liter.',
+                'Contoh:\nPaket A: 4 buku Rp16.000 (Rp4.000/buku).\nPaket B: 6 buku Rp21.000 (Rp3.500/buku -> LEBIH HEMAT).'
+              ],
+              [
+                'Perbandingan Senilai',
+                'Perbandingan dua besaran di mana jika variabel pertama bertambah, variabel kedua ikut bertambah sebanding.',
+                'Rumus Mencari Nilai:\n1. Nilai Ditanya = (Rasio Ditanya / Rasio Diketahui) x Nilai Diketahui.\n2. Jika diketahui JUMLAH: penyebut rasio DIJUMLAH.\n3. Jika diketahui SELISIH: penyebut rasio DIKURANG.',
+                'Contoh:\nUmur Kakak : Adik = 5 : 3, jumlah = 24 thn.\nUmur Kakak = (5 / (5+3)) x 24 = 5/8 x 24 = 15 tahun.'
+              ],
+              [
+                'Skala Peta (JP, JS, Skala)',
+                'Perbandingan jarak gambar pada peta terhadap jarak sebenarnya di permukaan bumi.',
+                'Segitiga Rumus Skala (Satuan Wajib cm):\n1. Skala = JP : JS.\n2. JS (Jarak Sebenarnya) = JP x Nilai Skala (ubah cm ke km bagi 100.000).\n3. JP (Jarak Peta) = JS / Nilai Skala.',
+                'Contoh:\nJP = 5 cm, Skala 1 : 400.000.\nJS = 5 x 400.000 cm = 2.000.000 cm = 20 km.'
+              ]
             ]
           },
           contohNyata: [
             {
-              judul: 'Perbandingan Umur Kakak & Adik',
-              isi: 'Perbandingan umur Kakak : Adik = 5 : 3. Jika jumlah umur keduanya 24 tahun, berapa umur Kakak? Umur Kakak = (5 / (5+3)) x 24 = 5/8 x 24 = 15 tahun.'
+              judul: 'Membedakan Soal Jumlah vs Soal Selisih Rasio',
+              isi: '1. Jika soal menyebut "jumlahnya 40" -> penyebut rumus = jumlahkan angka rasionya (A + B).\n2. Jika soal menyebut "selisihnya 12" -> penyebut rumus = kurangkan angka rasionya (A - B).'
             },
             {
-              judul: 'Perhitungan Jarak Sidoarjo - Surabaya di Peta',
-              isi: 'Jarak sebenarnya Sidoarjo - Surabaya = 25 km = 2.500.000 cm. Jika skala peta 1 : 500.000, maka JP = 2.500.000 / 500.000 = 5 cm.'
+              judul: 'Tangga Konversi Panjang Skala',
+              isi: '1 km = 1.000 m = 100.000 cm (turun 5 tangga dari km ke cm tambah 5 nol).'
             }
           ],
           rumusAtauAturan: [
-            'Skala = JP / JS | Jarak Sebenarnya (JS) = JP x Nilai Skala | Jarak Peta (JP) = JS x Skala.',
-            'Konversi Satuan: 1 km = 10 hm = 100 dam = 1.000 m = 100.000 cm | 1 m = 100 cm.'
+            'Skala = JP / JS | JS = JP x Nilai Skala | JP = JS : Nilai Skala (1 km = 100.000 cm).',
+            'Rasio Diketahui Jumlah -> Penyebut (A+B) | Diketahui Selisih -> Penyebut (A-B).'
           ]
         },
         {
-          babTitle: 'Bab 3: Luas Permukaan & Volume Bangun Ruang',
-          subtitle: 'Kubus, Balok, Prisma Segitiga, dan Tabung (Silinder)',
-          ringkasanBab: 'Menguasai karakteristik rusuk, titik sudut, jaring-jaring, serta rumus luas permukaan dan volume bangun ruang sisi datar dan sisi lengkung.',
+          babTitle: 'Bab 3: Bangun Ruang (Kubus, Balok, Prisma Segitiga, Tabung, & Gabungan)',
+          subtitle: 'Unsur Sisi-Rusuk-Titik Sudut, Jaring-Jaring, Luas Permukaan, & Volume Bangun Ruang',
+          ringkasanBab: 'Mengidentifikasi unsur dan jaring-jaring bangun ruang, menghitung volume dan luas permukaan kubus, balok, prisma segitiga, tabung, serta bangun ruang gabungan.',
           tabelMateri: {
-            judul: 'Tabel Inti Bab 3: Rumus Volume & Luas Permukaan Bangun Ruang (Hafalan 1 Tarikan Napas)',
-            headers: ['Konsep / Topik', 'Pengertian (1 Tarikan Napas)', 'Ciri-Ciri / Kaidah / Rumus', 'Contoh Nyata / Soal SAS'],
+            judul: 'Tabel Inti Bab 3: Unsur, Volume, & Luas Permukaan Bangun Ruang (Terstruktur)',
+            headers: ['Bangun Ruang', 'Unsur & Ciri-Ciri', 'Rumus Volume & Luas Permukaan', 'Contoh Nyata / Soal SAS'],
             rows: [
-              ['Kubus', 'Bangun ruang sisi datar yang dibatasi 6 buah bidang persegi kongruen berukuran sama.', '6 sisi bujur sangkar, 12 rusuk sama panjang, 8 titik sudut. Volume = s³; Luas Permukaan = 6 x s².', 'Panjang rusuk s = 10 cm -> V = 10 x 10 x 10 = 1.000 cm³; Luas = 6 x (10)² = 600 cm².'],
-              ['Balok', 'Bangun ruang tiga dimensi yang dibentuk oleh tiga pasang persegi panjang berbeda ukuran.', '6 sisi, 12 rusuk (4 panjang, 4 lebar, 4 tinggi), 8 titik sudut. Volume = p x l x t; Luas = 2 x (pl + pt + lt).', 'p = 8 cm, l = 5 cm, t = 4 cm -> V = 8 x 5 x 4 = 160 cm³; Luas = 2 x (40 + 32 + 20) = 184 cm².'],
-              ['Prisma Segitiga', 'Bangun ruang yang memiliki sepasang bidang alas dan atap berbentuk segitiga kongruen.', '5 sisi (2 segitiga, 3 persegi panjang tegak), 9 rusuk, 6 titik sudut. Volume = Luas Alas x Tinggi = (1/2 x a x t_segitiga) x t_prisma.', 'Alas segitiga a = 6 cm, t_s = 4 cm; t_prisma = 10 cm -> V = (1/2 x 6 x 4) x 10 = 12 x 10 = 120 cm³.'],
-              ['Tabung (Silinder)', 'Bangun ruang sisi lengkung dengan alas dan tutup berbentuk lingkaran sejajar yang sama besar.', '3 sisi (2 lingkaran alas-tutup, 1 selimut lengkung), 2 rusuk lengkung, 0 titik sudut. Volume = π x r² x t; Luas = 2πr(r + t).', 'r = 7 cm, t = 10 cm (π = 22/7) -> V = 22/7 x 7 x 7 x 10 = 1.540 cm³; Luas = 2 x 22/7 x 7 x (7+10) = 44 x 17 = 748 cm².']
+              [
+                '1. Kubus',
+                'Unsur Kubus:\n1. 6 sisi berbentuk persegi sama luas.\n2. 12 rusuk sama panjang.\n3. 8 titik sudut.',
+                'Rumus Kubus:\n1. Volume = s x s x s = s³.\n2. Luas Permukaan = 6 x s x s = 6s².\n3. Mencari rusuk s jika diketahui V = ∛V.',
+                'Contoh:\ns = 10 cm.\nV = 10³ = 1.000 cm³.\nL = 6 x 10² = 600 cm².'
+              ],
+              [
+                '2. Balok',
+                'Unsur Balok:\n1. 6 sisi persegi panjang (3 pasang sejajar).\n2. 12 rusuk (4p, 4l, 4t).\n3. 8 titik sudut.',
+                'Rumus Balok:\n1. Volume = p x l x t.\n2. Luas Permukaan = 2 x ((pxl) + (pxt) + (lxt)).',
+                'Contoh:\np = 8, l = 5, t = 4 cm.\nV = 8 x 5 x 4 = 160 cm³.\nL = 2 x (40 + 32 + 20) = 184 cm².'
+              ],
+              [
+                '3. Prisma Segitiga',
+                'Unsur Prisma Segitiga:\n1. 5 sisi (2 segitiga alas-tutup, 3 persegi panjang tegak).\n2. 9 rusuk, 6 titik sudut.',
+                'Rumus Prisma Segitiga:\n1. Volume = Luas Alas x Tinggi Prisma = (1/2 x a x t_segitiga) x t_prisma.\n2. Luas = (2 x Luas Alas) + (Keliling Alas x t_prisma).',
+                'Contoh:\na=6 cm, t_s=4 cm, t_p=10 cm.\nV = (1/2 x 6 x 4) x 10 = 12 x 10 = 120 cm³.'
+              ],
+              [
+                '4. Tabung (Silinder)',
+                'Unsur Tabung:\n1. 3 sisi (2 lingkaran alas-tutup, 1 selimut lengkung).\n2. 2 rusuk lengkung.\n3. 0 titik sudut.',
+                'Rumus Tabung (π = 22/7 atau 3,14):\n1. Volume = π x r² x t.\n2. Luas Permukaan = 2 x π x r x (r + t).\n3. Luas Selimut = 2 x π x r x t.',
+                'Contoh:\nr = 7 cm, t = 10 cm (π = 22/7).\nV = 22/7 x 7 x 7 x 10 = 1.540 cm³.\nL = 2 x 22/7 x 7 x (7+10) = 748 cm².'
+              ],
+              [
+                '5. Bangun Ruang Gabungan',
+                'Kombinasi dua bangun ruang yang berhimpit pada salah satu bidang sisinya.',
+                'Aturan Hitung Gabungan:\n1. Volume Gabungan = V1 + V2 (langsung dijumlahkan).\n2. Luas Permukaan Gabungan = Luas Sisi Terluar saja (bidang yang berhimpit di dalam TIDAK dihitung).',
+                'Contoh:\nKubus (s=10) menumpu di atas Balok (p=20, l=10, t=10).\nV = 1.000 + 2.000 = 3.000 cm³.'
+              ]
             ]
           },
           contohNyata: [
             {
-              judul: 'Pemilihan Nilai Pi (π)',
-              isi: 'Gunakan π = 22/7 jika jari-jari (r) kelipatan 7 (7, 14, 21, 28, ...). Gunakan π = 3,14 jika jari-jari bukan kelipatan 7 (5, 10, 20).'
+              judul: 'Pemilihan Pi (π) dan Konversi Liter',
+              isi: '1. Pakai π = 22/7 jika jari-jari (r) atau diameter kelipatan 7 (7, 14, 21, 28).\n2. Pakai π = 3,14 jika r bukan kelipatan 7.\n3. Ingat: 1 liter = 1 dm³ = 1.000 cm³.'
             },
             {
-              judul: 'Menghitung Bak Air Berbentuk Balok',
-              isi: 'Bak berukuran panjang 1 m, lebar 0,8 m, tinggi 0,5 m. Volume = 1 x 0,8 x 0,5 = 0,4 m³ = 400 liter (karena 1 dm³ = 1 liter).'
+              judul: 'Ciri Jaring-Jaring Kubus vs Balok',
+              isi: '1. Kubus: terdiri atas 6 persegi kongruen (pola 1-4-1, 2-3-1, 2-2-2, 3-3).\n2. Balok: terdiri atas 3 pasang persegi panjang berhadapan sama ukuran.'
             }
           ],
           rumusAtauAturan: [
-            'Kubus: V = s³ · L = 6s² | Balok: V = p x l x t · L = 2(pl + pt + lt).',
-            'Prisma Segitiga: V = (1/2 x a x t_segitiga) x t_prisma | Tabung: V = π x r² x t · L = 2 x π x r x (r + t).'
+            'Kubus: V=s³, L=6s² | Balok: V=plt, L=2(pl+pt+lt) | Prisma: V=(1/2.a.t_s)xt_p | Tabung: V=πr²t, L=2πr(r+t).',
+            'Konversi Cairan: 1 liter = 1 dm³ = 1.000 cm³ | 1 m³ = 1.000 liter.'
           ]
         },
         {
-          babTitle: 'Bab 4: Pengolahan Data Statistik (Tabel Frekuensi, Diagram, Mean, Median, & Modus)',
-          subtitle: 'Membaca Data, Diagram Batang, Rata-Rata (Mean), Nilai Tengah (Median), & Modus',
-          ringkasanBab: 'Mengumpulkan dan menyajikan data dalam tabel frekuensi dan diagram batang, serta menghitung tiga ukuran pemusatan data secara teliti.',
+          babTitle: 'Bab 4: Pengolahan Data Statistik (Mean, Median, Modus) & Peluang Dasar',
+          subtitle: 'Tabel Frekuensi, Diagram Batang, Mean, Median, Modus, & Skala Peluang (CP Fase C)',
+          ringkasanBab: 'Membaca data tabel dan diagram batang, menghitung mean, median, dan modus secara akurat, serta mengenal skala peluang kejadian (pasti, sangat mungkin, mungkin, mustahil).',
           tabelMateri: {
-            judul: 'Tabel Inti Bab 4: Tiga Ukuran Pemusatan Data Statistik (Mean, Median, Modus)',
-            headers: ['Konsep / Topik', 'Pengertian (1 Tarikan Napas)', 'Ciri-Ciri / Kaidah / Rumus', 'Contoh Nyata / Soal SAS'],
+            judul: 'Tabel Inti Bab 4: Statistik (Mean, Median, Modus) & Skala Peluang Dasar',
+            headers: ['Konsep / Topik', 'Pengertian (1 Tarikan Napas)', 'Langkah / Rumus / Kategori', 'Contoh Nyata / Soal SAS'],
             rows: [
-              ['Tabel Frekuensi & Diagram Batang', 'Penyajian data acak menjadi baris teratur dan visual balok persegi panjang.', 'Tinggi balok menunjukkan frekuensi data; sumbu mendatar adalah nama nilai, sumbu tegak adalah jumlah frekuensi.', 'Membaca diagram nilai ulangan matematika siswa kelas 6 SD di Sidoarjo.'],
-              ['Modus (Nilai Paling Sering)', 'Nilai atau kategori data yang muncul dengan frekuensi paling banyak/tinggi.', 'Cari data yang frekuensinya paling besar di tabel, atau bilangan yang paling sering muncul di deret data.', 'Data: 7, 8, 8, 8, 9, 10. Nilai 8 muncul 3 kali (paling sering) -> Modus = 8.'],
-              ['Median (Nilai Tengah)', 'Nilai data yang persis berada di tengah setelah seluruh data DIURUTKAN dari terkecil.', 'Data ganjil: nilai tepat di tengah. Data genap: jumlahkan dua nilai di tengah lalu bagi 2.', 'Data: 6, 7, 7, 8, 9 (ganjil n=5) -> Median = 7. Data: 6, 7, 8, 9 (genap n=4) -> Median = (7+8)/2 = 7,5.'],
-              ['Mean (Nilai Rata-Rata)', 'Nilai rata-rata dari keseluruhan data yang dihitung dari total jumlah dibagi banyak data.', 'Rumus: Mean = (Jumlah Seluruh Nilai Data) / (Banyaknya Data). Jika ada frekuensi: Σ(nilai x f) / Σf.', 'Nilai: 70, 80, 90 (3 nilai) -> Total = 240. Mean = 240 / 3 = 80.']
+              [
+                'Modus (Nilai Terbanyak)',
+                'Nilai atau kategori data yang muncul dengan frekuensi paling banyak.',
+                'Cara Mencari Modus:\n1. Jika data deret angka: hitung mana yang muncul paling sering.\n2. Jika tabel/diagram: pilih nilai dengan frekuensi / batang paling tinggi.',
+                'Contoh:\nData: 7, 8, 8, 8, 9, 10 -> Nilai 8 muncul 3 kali (terbanyak), maka Modus = 8.'
+              ],
+              [
+                'Median (Nilai Tengah)',
+                'Nilai tengah kumpulan data setelah seluruh data DIURUTKAN dari yang paling kecil.',
+                'Langkah Wajib:\n1. URUTKAN data dari terkecil ke terbesar.\n2. Jika banyak data (n) ganjil: ambil tepat 1 nilai di tengah.\n3. Jika genap: jumlahkan 2 nilai di tengah lalu bagi 2.',
+                'Contoh:\n1. Ganjil (6,7,7,8,9): Median = 7.\n2. Genap (6,7,8,9): Median = (7+8)/2 = 7,5.'
+              ],
+              [
+                'Mean (Rata-Rata)',
+                'Nilai rata-rata dari seluruh data yang dihitung dari jumlah semua nilai dibagi banyak data.',
+                'Rumus Mean:\n1. Data tunggal: Mean = Jumlah Semua Nilai / Banyak Data.\n2. Data tabel frekuensi: Mean = Σ(Nilai x Frekuensi) / Σ(Frekuensi).',
+                'Contoh Tabel:\nNilai 7(f=3), 8(f=5), 9(f=2).\nMean = (21+40+18) / (3+5+2) = 79 / 10 = 7,9.'
+              ],
+              [
+                'Skala Peluang Dasar (CP Fase C)',
+                'Tingkat kemungkinan terjadinya suatu peristiwa dari mustahil hingga pasti terjadi.',
+                'Urutan Skala Peluang:\n1. Mustahil (0%) = tidak mungkin terjadi.\n2. Kurang Mungkin = peluang lebih kecil.\n3. Sama Besar = peluang 50:50.\n4. Sangat Mungkin = peluang lebih besar.\n5. Pasti (100%) = selalu terjadi.',
+                'Contoh:\n1. Matahari terbit dari barat = Mustahil.\n2. Mengambil bola merah dari kantong berisi 9 merah & 1 putih = Sangat Mungkin.'
+              ]
             ]
           },
           contohNyata: [
             {
-              judul: 'Langkah Wajib Menentukan Median',
-              isi: 'Perhatian: JANGAN langsung ambil angka tengah sebelum data DIURUTKAN dari terkecil ke terbesar. Salah: 8, 5, 9 -> tengah 5. Benar: urutkan jadi 5, 8, 9 -> median 8.'
+              judul: 'Jebakan Klasik Soal Median',
+              isi: 'JANGAN langsung mengambil angka tengah soal sebelum diurutkan! Selalu urutkan dulu dari angka paling kecil ke paling besar.'
             },
             {
-              judul: 'Menghitung Rata-rata dari Tabel Frekuensi',
-              isi: 'Nilai 7 (f=3), Nilai 8 (f=5), Nilai 9 (f=2). Total nilai = (7x3) + (8x5) + (9x2) = 21 + 40 + 18 = 79. Banyak data = 3+5+2 = 10. Mean = 79 / 10 = 7,9.'
+              judul: 'Membandingkan Peluang pada Kantong Bola',
+              isi: 'Kantong isi 5 biru, 3 merah, 1 hijau -> Peluang terambil bola biru paling besar (sangat mungkin), hijau paling kecil (kurang mungkin), dan kuning mustahil (0).'
             }
           ],
           rumusAtauAturan: [
-            'Mean = Jumlah Nilai / Banyak Data | Median = Nilai tengah setelah data diurutkan dari terkecil.',
-            'Modus = Data dengan frekuensi terbanyak | 1 dm³ = 1 liter = 1.000 cm³.'
+            'Mean = Jumlah Nilai / Banyak Data | Median = Nilai tengah SETELAH diurutkan | Modus = Paling sering muncul.',
+            'Skala Peluang: Mustahil -> Kurang Mungkin -> Sama Besar -> Sangat Mungkin -> Pasti.'
           ]
         }
       ],
       poinKunci: [
-        'Pecahan: Penjumlahan/Pengurangan = KPK penyebut; Perkalian = pembilang x pembilang, penyebut x penyebut; Pembagian = kalikan kebalikan (a/b : c/d = a/b x d/c).',
-        'Rasio & Skala: Skala = JP / JS; JS = JP x Skala (ingat ubah km ke cm dikali 100.000); Perbandingan senilai A1/B1 = A2/B2.',
-        'Bangun Ruang: Kubus (V=s³, L=6s²); Balok (V=p.l.t, L=2(pl+pt+lt)); Prisma Segitiga (V=Luas alas x t); Tabung (V=πr²t, L=2πr(r+t)).',
-        'Statistik: Mean (jumlah/banyak data), Median (nilai tengah setelah data diurutkan dari kecil), Modus (nilai paling banyak muncul).'
+        'Bab 1: Pecahan (+/- samakan KPK; x langsung; : kalikan kebalikan a/b x d/c); Konversi 1/2=0,5=50%, 1/4=0,25=25%, 3/4=0,75=75%, 1/5=20%, 1/8=12,5%.',
+        'Bab 2: Rasio bagian-ke-bagian & keseluruhan; Rasio satuan (total/jumlah unit); Skala = JP/JS (1 km = 100.000 cm); Senilai (jumlah/selisih).',
+        'Bab 3: Kubus (V=s³, L=6s²); Balok (V=plt, L=2(pl+pt+lt)); Prisma Segitiga (V=(1/2.a.t_s)xt_p); Tabung (V=πr²t, L=2πr(r+t)); Volume Gabungan = V1 + V2.',
+        'Bab 4: Modus (terbanyak), Median (tengah setelah urut), Mean (Σnilai/n), & Skala Peluang (Mustahil - Mungkin - Pasti).'
       ],
       rumusAturan: [
-        'Volume: Kubus = s³ · Balok = p x l x t · Prisma Segitiga = (1/2 x a x t_s) x t_p · Tabung = π x r² x t.',
-        'Skala: 1 km = 100.000 cm · Luas Permukaan Tabung = 2 x π x r x (r + t).'
+        'Bagi Pecahan: (a/b) : (c/d) = (a/b) x (d/c) | 1 liter = 1 dm³ = 1.000 cm³.',
+        'π = 22/7 (r kelipatan 7) atau 3,14 | Median = Wajib urutkan data dari terkecil!'
       ],
       polaPikir: [
-        'Pada soal pembagian pecahan, segera balik pembilang dan penyebut pada bilangan kedua lalu ubah menjadi perkalian.',
-        'Untuk mencari median, urutkan data dari yang paling kecil terlebih dahulu sebelum menentukan nilai tengahnya.'
+        'Selalu samakan satuan panjang (ubah km ke cm dengan dikali 100.000) sebelum menghitung rumus Skala Peta.',
+        'Pada luas permukaan bangun ruang gabungan, ingat hanya sisi bagian luar yang dihitung (sisi yang berdempet tidak dihitung).'
       ],
       sumberResmi: [
         {
-          title: 'Buku Siswa Matematika untuk SD/MI Kelas VI (Kurikulum Merdeka)',
-          publisher: 'Pusat Perbukuan Badan Standar, Kurikulum, dan Asesmen Pendidikan Kemendikdasmen RI',
+          title: 'Buku Siswa Matematika untuk SD/MI Kelas VI (CP & ATP Fase C)',
+          publisher: 'Pusat Perbukuan & BSKAP Kemendikdasmen RI',
           url: 'https://buku.kemendikdasmen.go.id/katalog/matematika-untuk-sdmi-kelas-vi'
         },
         {
-          title: 'Portal Pembelajaran Matematika SD Kemendikdasmen RI',
+          title: 'Modul Numerasi & Latihan HOTS SD Kelas 6 (Ruangguru, Zenius, & ESPS Erlangga)',
           publisher: 'Direktorat Sekolah Dasar Kemendikdasmen RI',
           url: 'https://buku.kemendikdasmen.go.id/'
         },
         {
-          title: 'Kamus Matematika Standar Pendidikan Dasar',
+          title: 'Kamus Istilah Matematika Pendidikan Dasar',
           publisher: 'Badan Pengembangan dan Pembinaan Bahasa Kemendikdasmen RI',
           url: 'https://kbbi.kemendikdasmen.go.id/'
         }
@@ -342,150 +529,220 @@ export const group2Subjects = [
     speechLang: 'id-ID',
     blockColor: '#059669',
     accentHex: '#047857',
-    description: 'Modul 4 Bab (Kemendikbud): Surah Ad-Duha & Tajwid, 4 Asmaulhusna, Akhlak Berbagi/Bertetangga, serta Khulafaur Rasyidin & Halal-Haram.',
+    description: 'Modul 4 Bab (CP/ATP Kemendikbudristek): QS Ad-Duha & Tajwid, Asmaulhusna, Akhlak Memaafkan & Berbagi, serta Halal-Haram & Khulafaur Rasyidin.',
     fullMinutes: 45,
     quickMinutes: 15,
     materi: {
-      ringkasan: 'Modul PAI dan Budi Pekerti Kelas VI Semester Ganjil memadukan buku resmi Kemendikbudristek dan modul guru Sidoarjo: mendalami kandungan Surah Ad-Duha dan tajwid hukum lam/ra (tafkhim-tarqiq); mengenal makna dan keteladanan empat Asmaulhusna (Al-Ghaffaar, Al-\'Afuw, Al-Waahid, As-Shamad); mempraktikkan akhlak terpuji memaafkan, berbuat baik kepada tetangga (muslim & nonmuslim), dan amalan berbagi (infak, sedekah, hadiah); meneladani kepemimpinan dua Khulafaur Rasyidin (Abu Bakar As-Siddiq dan Umar bin Khattab); serta memahami ketentuan makanan dan minuman halal lagi baik (halalan thayyiban).',
+      ringkasan: 'Modul PAI dan Budi Pekerti Kelas VI Semester Ganjil mengacu pada CP Fase C, ATP Kurikulum Merdeka, serta Buku Paket resmi Kemendikbudristek & Kemenag RI dilengkapi referensi guru Sidoarjo dan modul pendamping Erlangga/Ruangguru.',
       modulBab: [
         {
-          babTitle: 'Bab 1: Mengkaji Surah Ad-Duha & Hukum Tajwid Tafkhim-Tarqiq',
-          subtitle: 'Pesan Harapan, Kasih Sayang kepada Yatim, Larangan Menghardik, & Tajwid Huruf Lam/Ra',
-          ringkasanBab: 'Menelaah asbabun nuzul dan isi kandungan 11 ayat Surah Ad-Duha untuk meneguhkan hati, membela fakir miskin, serta melafalkan tajwid tebal-tipis huruf lam dan ra.',
+          babTitle: 'Bab 1: Belajar Al-Qur\'an dan Hadis (Q.S. Ad-Duha & Hukum Tajwid Tafkhim-Tarqiq)',
+          subtitle: 'Identitas, Pesan Pokok Q.S. Ad-Duha, Hadis Keutamaan Memberi, & Tajwid Lam/Ra',
+          ringkasanBab: 'Memahami asbabun nuzul, terjemahan, dan pesan sosial Q.S. Ad-Duha, hadis keutamaan tangan di atas, serta hukum bacaan tebal (tafkhim) dan tipis (tarqiq).',
           tabelMateri: {
-            judul: 'Tabel Inti Bab 1: Surah Ad-Duha & Hukum Bacaan Tajwid (Hafalan 1 Tarikan Napas)',
-            headers: ['Konsep / Topik', 'Pengertian (1 Tarikan Napas)', 'Ciri-Ciri / Kaidah / Rumus', 'Contoh Nyata / Soal SAS'],
+            judul: 'Tabel Inti Bab 1: Q.S. Ad-Duha, Hadis Memberi, & Tajwid Tafkhim-Tarqiq',
+            headers: ['Konsep / Topik', 'Pengertian (1 Tarikan Napas)', 'Isi Pokok / Kaidah / Arti', 'Contoh Nyata / Soal SAS'],
             rows: [
-              ['Identitas Surah Ad-Duha', 'Surah ke-93 dalam mushaf Al-Qur\'an yang terdiri atas 11 ayat, tergolong surah Makkiyah.', 'Diturunkan sesudah Surah Al-Fajr untuk membantah ejekan kaum kafir Quraisy bahwa Nabi ditinggalkan Tuhannya.', 'Maa wadda\'aka rabbuka wa maa qalaa (Tuhanmu tidak meninggalkan engkau dan tidak pula membencimu).'],
-              ['Tiga Nikmat Masa Kecil', 'Pengingat nikmat Allah kepada Nabi Muhammad saw. saat beliau yatim, bingung, dan kekurangan.', 'Ayat 6 (dilindungi saat yatim); Ayat 7 (diberi petunjuk saat bingung); Ayat 8 (diberi kecukupan saat kekurangan).', 'Meneladani rasa syukur atas segala rezeki dan perlindungan yang dianugerahkan Allah Swt.'],
-              ['Dua Larangan Sosial', 'Larangan tegas berlaku sewenang-wenang terhadap anak yatim dan menghardik peminta-minta.', 'Ayat 9: Fa ammal yatiima falaa taqhar (jangan sewenang-wenang); Ayat 10: Wa ammas saa-ila falaa tanhar (jangan menghardik peminta).', 'Menyantuni dan berbicara lemah lembut kepada teman yatim di sekolah tanpa merendahkan.'],
-              ['Perintah Bersyukur (Tahaddus)', 'Perintah untuk senantiasa menyebut, mengingat, dan mensyukuri nikmat pemberian Allah Swt.', 'Ayat 11: Wa ammaa bini\'mati rabbika fahaddits (dan terhadap nikmat Tuhanmu nyatakanlah dengan bersyukur).', 'Mengucapkan Alhamdulillah dan memanfaatkan nikmat kepandaian untuk mengajari teman yang kesulitan.'],
-              ['Tajwid Lam & Ra (Tafkhim/Tarqiq)', 'Hukum membaca tebal (tafkhim) dan tipis (tarqiq) pada lafal jalalah dan huruf ra.', 'Tafkhim jika didahului fathah/dhammah; Tarqiq jika didahului kasrah.', 'Tafkhim: نَصْرُ اللّٰهِ (nasrullaah), رَحْمَةٌ | Tarqiq: بِسْمِ اللّٰهِ (bismillaah), رِزْقًا.']
+              [
+                'Identitas Q.S. Ad-Duha',
+                'Surah ke-93 dalam Al-Qur\'an terdiri atas 11 ayat, tergolong surah Makkiyah.',
+                'Fakta & Asbabun Nuzul:\n1. Diturunkan di Makkah sesudah Surah Al-Fajr.\n2. Turun setelah wahyu sempat terhenti (fatratul wahyu).\n3. Membantah ejekan kafir Quraisy bahwa Nabi ditinggalkan Allah.',
+                'Ayat 3 (Penegas Harapan):\nمَا وَدَّعَكَ رَبُّكَ وَمَا قَلٰى\nArtinya: "Tuhanmu tidak meninggalkan engkau dan tidak pula membencimu."'
+              ],
+              [
+                '3 Nikmat Allah pada Nabi',
+                'Pengingat kasih sayang Allah kepada Nabi Muhammad saw. sejak kecil dalam ayat 6–8.',
+                '3 Nikmat Besar:\n1. Ayat 6: Yatim lalu Allah melindungi.\n2. Ayat 7: Bingung lalu Allah beri petunjuk (wahyu).\n3. Ayat 8: Kekurangan lalu Allah beri kecukupan.',
+                'Hikmah:\nSaat sedih atau kesulitan, seorang mukmin wajib optimis dan selalu berharap pada pertolongan Allah.'
+              ],
+              [
+                '2 Larangan & Perintah Syukur',
+                'Pesan akhlak sosial penutup Q.S. Ad-Duha ayat 9–11 beserta Hadis keutamaan memberi.',
+                '3 Pesan Penutup & Hadis:\n1. Ayat 9 (فَلَا تَقْهَرْ): JANGAN sewenang-wenang pada anak yatim.\n2. Ayat 10 (فَلَا تَنْهَرْ): JANGAN membentak peminta-minta.\n3. Ayat 11 (فَحَدِّثْ): Nyatakan/syukuri nikmat Allah.\n4. Hadis: "Tangan di atas (memberi) lebih baik daripada tangan di bawah (meminta)."',
+                'Penerapan:\nBerbicara santun kepada teman yatim dan rajin berbagi makanan dengan ucapan Alhamdulillah.'
+              ],
+              [
+                'Tajwid Tafkhim & Tarqiq',
+                'Hukum pelafalan tebal (tafkhim) dan tipis (tarqiq) pada Lam Jalalah (اللّٰه) & huruf Ra (ر).',
+                'Aturan Bacaan:\n1. Tafkhim (tebal/bibir membulat): jika didahului harakat Fathah atau Dhammah.\n2. Tarqiq (tipis/bibir tersenyum): jika didahului harakat Kasrah.',
+                'Contoh:\n1. Tafkhim: نَصْرُ اللّٰهِ (nasrullaah), رَبَّنَا.\n2. Tarqiq: بِسْمِ اللّٰهِ (bismillaah), رِزْقًا.'
+              ]
             ]
           },
           contohNyata: [
             {
-              judul: 'Penerapan Pesan Surah Ad-Duha di Sekolah',
-              isi: 'Menyayangi teman yatim, berbicara sopan dan santun kepada pengemis yang meminta bantuan, serta selalu bersyukur atas rezeki dan ilmu yang diperoleh.'
+              judul: 'Arti Lafaz Kunci Q.S. Ad-Duha (Wajib Hafal)',
+              isi: '1. Al-yatiima falaa taqhar = terhadap anak yatim janganlah berlaku sewenang-wenang.\n2. As-saa\'ila falaa tanhar = terhadap orang yang minta-minta janganlah menghardik.\n3. Bini\'mati rabbika fahaddits = terhadap nikmat Tuhanmu nyatakanlah (syukur).'
             },
             {
-              judul: 'Tafkhim vs Tarqiq Lam Jalalah',
-              isi: 'Tafkhim (tebal): سُبْحَانَ اللّٰهِ (didahului fathah) | Tarqiq (tipis): بِسْمِ اللّٰهِ (didahului kasrah).'
+              judul: 'Penerapan Hadis Tangan di Atas',
+              isi: 'Membiasakan diri gemar memberi (menolong/berbagi) tanpa mengungkit-ungkit, daripada suka meminta-minta.'
             }
           ],
           rumusAtauAturan: [
-            'Ad-Duha: Makkiyah, 11 ayat, surah ke-93, turun setelah Al-Fajr | Fala taqhar = jangan sewenang-wenang pada yatim | Fala tanhar = jangan bentak peminta.',
-            'Lam/Ra Tafkhim = tebal (fathah/dhammah) | Lam/Ra Tarqiq = tipis (kasrah).'
+            'Ad-Duha: Surah ke-93 · 11 Ayat · Makkiyah · Turun setelah Surah Al-Fajr.',
+            'Tafkhim = Fathah/Dhammah (tebal) | Tarqiq = Kasrah (tipis).'
           ]
         },
         {
-          babTitle: 'Bab 2: Meneladani Empat Asmaulhusna',
-          subtitle: 'Al-Ghaffaar, Al-\'Afuw, Al-Waahid, dan As-Shamad dalam Kehidupan Sehari-hari',
-          ringkasanBab: 'Mengenal pengertian masing-masing nama agung Allah Swt. dan mengamalkan nilai-nilai mulianya dalam akhlak terpuji sehari-hari.',
+          babTitle: 'Bab 2: Allah Swt. Maha Segalanya (Empat Asmaulhusna Pilihan)',
+          subtitle: "Makna, Perbedaan, dan Pengamalan Al-Ghaffaar, Al-'Afuw, Al-Waahid, dan As-Shamad",
+          ringkasanBab: 'Memahami arti keempat nama agung Allah Swt. dalam Asmaulhusna serta meneladani sifat mulia tersebut dalam akhlak sehari-hari.',
           tabelMateri: {
-            judul: 'Tabel Inti Bab 2: Empat Asmaulhusna & Pengamalannya (Hafalan 1 Tarikan Napas)',
-            headers: ['Konsep / Topik', 'Pengertian (1 Tarikan Napas)', 'Ciri-Ciri / Kaidah / Rumus', 'Contoh Nyata / Soal SAS'],
+            judul: 'Tabel Inti Bab 2: Empat Asmaulhusna, Perbedaan, & Pengamalannya',
+            headers: ['Asmaulhusna', 'Pengertian (1 Tarikan Napas)', 'Perbedaan & Makna Mendalam', 'Contoh Pengamalan di Sekolah'],
             rows: [
-              ['Al-Ghaffaar', 'Allah Maha Pengampun yang menutup aib dan mengampuni dosa hamba-Nya yang bertaubat.', 'Menutup kesalahan hamba di dunia dan akhirat; diteladani dengan menutup aib dan rahasia teman.', 'Tidak menyebarluaskan kekurangan teman sekelas di media sosial atau pergaulan.'],
-              ['Al-\'Afuw', 'Allah Maha Pemaaf yang menghapuskan dosa hamba secara tuntas seolah tak pernah berbuat salah.', 'Tingkat pemaafan lebih tinggi dari Al-Ghaffaar karena jejak kesalahan dihapus bersih tanpa dendam.', 'Tulus memaafkan teman yang tidak sengaja merusakkan pensil kita tanpa menyimpan rasa kesal.'],
-              ['Al-Waahid', 'Allah Maha Esa / Maha Tunggal, satu-satunya Tuhan yang berhak disembah tanpa sekutu.', 'Tidak beranak, tidak diperanakkan, dan tiada sekutu bagi-Nya (tauhid mutlak); menjauhi syirik.', 'Hanya beribadah dan memohon doa kepada Allah Swt., tidak percaya ramalan nasib atau jimat.'],
-              ['As-Shamad', 'Allah Maha Dibutuhkan, satu-satunya tempat bergantung seluruh makhluk di alam semesta.', 'Seluruh makhluk membutuhkan pertolongan Allah, sedangkan Allah tidak membutuhkan bantuan siapa pun.', 'Selalu berdoa kepada Allah saat menghadapi kesulitan ujian SAS, serta gemar membantu teman yang membutuhkan.']
+              [
+                '1. Al-Ghaffaar',
+                'Allah Yang Maha Pengampun atas segala dosa hamba-Nya.',
+                'Makna Khusus:\n1. Allah mengampuni dan MENUTUPI aib/dosa hamba yang sungguh-sungguh bertaubat.\n2. Dosa diampuni agar tidak dipermalukan di dunia dan akhirat.',
+                'Teladan:\n1. Memohon ampun (istighfar) jika berbuat salah.\n2. Tidak menyebarkan aib atau keburukan teman.'
+              ],
+              [
+                "2. Al-'Afuw",
+                'Allah Yang Maha Pemaaf yang menghapus kesalahan hingga tak berbekas.',
+                'Perbedaan dengan Al-Ghaffaar:\n1. Al-Ghaffaar = mengampuni dan menutup dosa.\n2. Al-\'Afuw = memaafkan sekaligus MENGHAPUS TOTAL bekas dosa seolah tak pernah terjadi.',
+                'Teladan:\n1. Memaafkan teman yang berbuat salah secara tulus.\n2. Tidak menyimpan dendam kesumat di hati.'
+              ],
+              [
+                '3. Al-Waahid',
+                'Allah Yang Maha Esa (Tunggal), satu-satunya Tuhan yang berhak disembah.',
+                'Makna Tauhid:\n1. Tidak beranak dan tidak diperanakkan (QS Al-Ikhlas).\n2. Tidak memiliki sekutu dalam mencipta dan mengatur alam.\n3. Lawan sifat ini adalah perbuatan syirik.',
+                'Teladan:\n1. Beribadah hanya karena Allah Swt.\n2. Menjauhi ramalan nasib, jimat, dan takhayul.'
+              ],
+              [
+                '4. As-Shamad',
+                'Allah Yang Maha Dibutuhkan, satu-satunya tempat bergantung seluruh makhluk.',
+                'Makna Khusus:\n1. Semua makhluk butuh pertolongan Allah.\n2. Allah sama sekali tidak membutuhkan bantuan siapa pun.',
+                'Teladan:\n1. Selalu berdoa sebelum belajar dan ujian SAS.\n2. Menjadi siswa yang ringan tangan menolong teman yang kesulitan.'
+              ]
             ]
           },
           contohNyata: [
             {
-              judul: 'Perbedaan Al-Ghaffaar vs Al-\'Afuw',
-              isi: 'Al-Ghaffaar = Mengampuni dan menutup aib kesalahan | Al-\'Afuw = Memaafkan sekaligus menghapus bersih bekas kesalahan.'
+              judul: "Perbedaan Tajam Al-Ghaffaar vs Al-'Afuw",
+              isi: '1. Al-Ghaffaar (Yang Maha Pengampun) = Menutupi aib dan mengampuni dosa.\n2. Al-\'Afuw (Yang Maha Pemaaf) = Menghapuskan bekas dosa hingga bersih tak bersisa.'
             },
             {
-              judul: 'Keteladanan As-Shamad di Sekolah',
-              isi: 'Menjadi pribadi yang mandiri, pantang menyerah, dan siap sedia menolong teman yang kesusahan belajar.'
+              judul: 'Ciri Pribadi Peneladan As-Shamad',
+              isi: 'Mandiri berusaha maksimal, tidak mudah putus asa, selalu berdoa kepada Allah, serta bermanfaat bagi orang lain.'
             }
           ],
           rumusAtauAturan: [
-            'Al-Ghaffaar (Maha Pengampun/Penutup Aib) · Al-\'Afuw (Maha Pemaaf/Penghapus Dosa).',
-            'Al-Waahid (Maha Esa/Tauhid) · As-Shamad (Maha Dibutuhkan/Tempat Bergantung).'
+            'Al-Ghaffaar (Pengampun/Tutup aib) · Al-\'Afuw (Pemaaf/Hapus total) · Al-Waahid (Maha Esa/Tauhid) · As-Shamad (Tempat bergantung).'
           ]
         },
         {
-          babTitle: 'Bab 3: Akhlak Bertetangga, Toleransi, & Amalan Berbagi (Infak, Sedekah, Hadiah)',
-          subtitle: 'Hak Tetangga, Toleransi QS Al-Mumtahanah: 8, dan Perbedaan Infak-Sedekah-Hadiah',
-          ringkasanBab: 'Menerapkan adab bertetangga yang damai, prinsip toleransi sosial tanpa kompromi akidah, dan membedakan hukum infak, sedekah, dan hadiah.',
+          babTitle: 'Bab 3: Hidup Damai dengan Saling Memaafkan, Bertetangga, & Berbagi',
+          subtitle: 'Keutamaan Memberi-Meminta Maaf, Toleransi QS Al-Mumtahanah: 8, serta Infak, Sedekah, Hadiah',
+          ringkasanBab: 'Menerapkan akhlak meminta maaf atas kesalahan dan ikhlas memaafkan orang lain, memuliakan tetangga muslim/nonmuslim, serta membedakan infak, sedekah, dan hadiah.',
           tabelMateri: {
-            judul: 'Tabel Inti Bab 3: Akhlak Bertetangga, Toleransi, & Amalan Berbagi',
-            headers: ['Konsep / Topik', 'Pengertian (1 Tarikan Napas)', 'Ciri-Ciri / Kaidah / Rumus', 'Contoh Nyata / Soal SAS'],
+            judul: 'Tabel Inti Bab 3: Akhlak Memaafkan, Toleransi Tetangga, & Amalan Berbagi',
+            headers: ['Konsep / Topik', 'Pengertian (1 Tarikan Napas)', 'Syarat / Ciri-Ciri / Hikmah', 'Contoh Nyata / Soal SAS'],
             rows: [
-              ['Adab Bertetangga (HR Bukhari)', 'Kewajiban memperlakukan tetangga sekitar rumah dengan penuh kemuliaan dan kasih sayang.', 'HR Bukhari-Muslim: "Barang siapa beriman kepada Allah dan hari akhir, hendaklah memuliakan tetangganya".', 'Menjenguk tetangga yang sakit, berbagi makanan, dan tidak menyalakan musik bising mengganggu.'],
-              ['Toleransi (QS Al-Mumtahanah: 8)', 'Kewajiban berbuat baik dan adil kepada sesama manusia termasuk tetangga nonmuslim.', 'Syarat: tetangga nonmuslim yang tidak memerangi umat Islam dan tidak mengusir dari negeri.', 'Bekerja sama membersihkan selokan kampung bersama tetangga dari berbagai latar belakang agama.'],
-              ['Infak', 'Mengeluarkan sebagian harta kekayaan atau uang di jalan Allah untuk kemaslahatan umat.', 'Bersifat materi/uang; hukumnya ada yang wajib (zakat, nazar) dan sunnah (pembangunan masjid).', 'Memasukkan uang saku ke kotak amal masjid atau sumbangan bencana alam.'],
-              ['Sedekah', 'Pemberian sukarela karena Allah yang cakupannya luas, baik berupa harta maupun non-harta.', 'Mencakup harta uang dan perbuatan baik non-materi: senyum ramah, tenaga, mengajarkan ilmu.', '"Senyummu di hadapan saudaramu adalah sedekah" (HR Tirmidzi); membantu lansia menyeberang jalan.'],
-              ['Hadiah', 'Pemberian barang sukarela kepada seseorang sebagai tanda penghormatan atau penghargaan.', 'Diberikan untuk menyenangkan hati, mengapresiasi prestasi, dan mempererat tali persaudaraan.', 'Memberikan kado buku kepada sahabat yang berulang tahun atau juara kelas.']
+              [
+                'Hidup Damai Saling Memaafkan',
+                'Sikap berani mengakui salah (meminta maaf) dan berlapang dada (memberi maaf).',
+                'Syarat Memaafkan & Meminta Maaf:\n1. Mengakui kesalahan dengan tulus tanpa mencari pembenaran.\n2. Berjanji tidak mengulangi perbuatan salah.\n3. Memberi maaf tanpa menyimpan dendam demi menjaga silaturahmi.',
+                'Contoh:\nSiswa meminta maaf langsung setelah tidak sengaja menumpahkan air minum teman, lalu bersalaman damai.'
+              ],
+              [
+                'Adab Tetangga & Toleransi',
+                'Kewajiban memuliakan tetangga dan berbuat adil kepada tetangga berbeda agama.',
+                'Dasar Dalil:\n1. HR Bukhari-Muslim: Barang siapa beriman kepada Allah dan hari akhir, hendaklah memuliakan tetangganya.\n2. QS Al-Mumtahanah: 8: Wajib berbuat baik dan adil kepada nonmuslim yang tidak memerangi umat Islam.',
+                'Contoh:\n1. Menjenguk tetangga yang sakit.\n2. Gotong royong kampung bersama tetangga lintas agama tanpa mengganggu ibadahnya.'
+              ],
+              [
+                'Infak vs Sedekah vs Hadiah',
+                'Tiga bentuk amalan berbagi kebaikan dalam Islam yang berbeda cakupan dan tujuannya.',
+                'Perbedaan Tiga Amalan:\n1. Infak: mengeluarkan HARTA/UANG di jalan Allah untuk kemaslahatan umat.\n2. Sedekah: pemberian sukarela lebih luas, mencakup HARTA maupun NON-HARTA (senyum, tenaga, ilmu).\n3. Hadiah: pemberian barang untuk MENGHORMATI atau mengapresiasi prestasi penerima.',
+                'Contoh:\n1. Infak = memasukkan uang ke kotak amal masjid.\n2. Sedekah = tersenyum ramah & mengajari teman.\n3. Hadiah = kado buku untuk teman juara kelas.'
+              ]
             ]
           },
           contohNyata: [
             {
-              judul: 'Membedakan Infak vs Sedekah vs Hadiah',
-              isi: 'Infak = Berupa uang/harta fisik | Sedekah = Lebih luas, mencakup harta dan non-harta (senyum, tenaga, ilmu) | Hadiah = Apresiasi/penghormatan atas prestasi atau momen gembira.'
+              judul: 'Hikmah Meminta Maaf, Memberi Maaf, & Berbagi',
+              isi: '1. Hati menjadi tenang, damai, dan terbebas dari rasa iri dengki.\n2. Mempererat persaudaraan (ukhuwah).\n3. Harta menjadi berkah dan jauh dari sifat kikir.'
             },
             {
-              judul: 'Toleransi Sosial yang Benar',
-              isi: 'Toleransi dalam urusan sosial kemanusiaan (gotong royong, tolong-menolong), bukan dalam ritual peribadahan (Lakum diinukum waliyadiin).'
+              judul: 'Batas Toleransi Menurut Islam',
+              isi: 'Toleransi berlaku pada interaksi sosial kemanusiaan (kerja bakti, saling membantu), TIDAK mencampuradukkan tata cara ibadah akidah.'
             }
           ],
           rumusAtauAturan: [
-            'Infak = harta materi kemaslahatan | Sedekah = materi + non-materi (senyum/ilmu) | Hadiah = penghargaan/kado apresiasi.',
-            'QS Al-Mumtahanah ayat 8: An tabarruuhum wa tuqsithuu ilaihim (berbuat baik dan adil kepada nonmuslim).'
+            'Infak = Harta materi · Sedekah = Harta & non-harta (senyum/tenaga/ilmu) · Hadiah = Penghormatan/apresiasi.',
+            'QS Al-Mumtahanah: 8 = Berbuat baik & adil kepada sesama manusia termasuk tetangga nonmuslim yang damai.'
           ]
         },
         {
-          babTitle: 'Bab 4: Jasa Khulafaur Rasyidin (Abu Bakar & Umar) serta Hukum Halal-Haram',
-          subtitle: 'Keteladanan Abu Bakar As-Siddiq & Umar bin Khattab serta Makanan Halal-Thayyib',
-          ringkasanBab: 'Mempelajari prestasi besar dua khalifah pertama Islam (Abu Bakar dan Umar bin Khattab) dan ketentuan makanan/minuman yang halal lagi baik.',
+          babTitle: 'Bab 4: Hukum Halal-Haram serta Jasa Khulafaur Rasyidin (Abu Bakar & Umar)',
+          subtitle: 'Ketentuan Makanan/Minuman Halal-Haram dan Keteladanan Khalifah Abu Bakar & Umar bin Khattab',
+          ringkasanBab: 'Menganalisis sebab kehalalan/keharaman makanan-minuman (halalan thayyiban) serta meneladani nasab, gelar, dan jasa besar Khalifah Abu Bakar As-Siddiq dan Umar bin Khattab.',
           tabelMateri: {
-            judul: 'Tabel Inti Bab 4: Khulafaur Rasyidin & Ketentuan Makanan Halal-Haram',
-            headers: ['Konsep / Topik', 'Pengertian (1 Tarikan Napas)', 'Ciri-Ciri / Kaidah / Rumus', 'Contoh Nyata / Soal SAS'],
+            judul: 'Tabel Inti Bab 4: Hukum Halal-Haram & Jasa Khulafaur Rasyidin (Terstruktur)',
+            headers: ['Konsep / Topik', 'Pengertian (1 Tarikan Napas)', 'Sebab / Gelar / Jasa Penting', 'Contoh Nyata / Soal SAS'],
             rows: [
-              ['Abu Bakar As-Siddiq r.a.', 'Khalifah pertama (11–13 H / 632–634 M), bergelar As-Siddiq (yang membenarkan Isra Mi\'raj).', 'Sifat lemah lembut, dermawan; menumpas nabi palsu (Musailamah Al-Kazzab) dan kaum murtad (Perang Riddah).', 'Menyetujui usulan Umar bin Khattab untuk menghimpun ayat Al-Qur\'an menjadi satu mushaf resmi.'],
-              ['Penghimpunan Mushaf Al-Qur\'an', 'Jasa monumental Khalifah Abu Bakar menugaskan sahabat Zaid bin Tsabit membukukan mushaf.', 'Dipicu oleh gugurnya puluhan penghafal Al-Qur\'an pada Perang Yamamah melawan Musailamah.', 'Zaid bin Tsabit mengumpulkan lembaran pelepah kurma, kulit, batu, dan hafalan sahabat menjadi mushaf.'],
-              ['Umar bin Khattab r.a.', 'Khalifah kedua (13–23 H / 634–644 M), bergelar Al-Faruq (pemisah hak dan batil).', 'Pemimpin pertama yang bergelar resmi "Amirul Mukminin"; tegas, adil, pemberani, dan hidup sangat sederhana.', 'Sering berkeliling malam hari di Madinah memanggul sendiri gandum untuk menolong keluarga kelaparan.'],
-              ['Jasa Besar Khalifah Umar', 'Menetapkan sistem Kalender Hijriah dan melembagakan Baitul Mal secara formal teratur.', 'Penanggalan Hijriah dihitung dari peristiwa hijrah Nabi; Baitul Mal mengelola keuangan negara untuk rakyat miskin.', 'Ekspansi dakwah meluas ke Syam, Mesir, dan Persia dengan sistem administrasi yang tertib.'],
-              ['Makanan Halal Thayyib & Haram', 'Makanan yang dihalalkan syariat Islam serta bergizi sehat, higienis, dan bermanfaat.', 'Halal zatnya (bukan bangkai, darah, babi, anjing) dan halal cara perolehannya (bukan hasil curian/riba).', 'Makan daging sapi yang disembelih dengan basmalah; menjauhi makanan beracun dan memabukkan (khamr).']
+              [
+                'Hukum Halal & Thayyib',
+                'Segala sesuatu yang diperbolehkan syariat Islam (halal) serta bersih bergizi (thayyib).',
+                '3 Syarat Makanan Halal:\n1. Halal ZATNYA (bukan bangkai, darah, daging babi).\n2. Halal CARA MEMPEROLEHNYA (bukan hasil mencuri, menipu, korupsi).\n3. Halal PROSESNYA (hewan ternak disembelih menyebut nama Allah).',
+                'Contoh:\nDaging ayam/sapi yang disembelih secara syar\'i dan dibeli dengan uang halal dari orang tua.'
+              ],
+              [
+                'Makanan & Minuman Haram',
+                'Segala sesuatu yang dilarang tegas oleh Al-Qur\'an dan Hadis karena membawa mudarat.',
+                '2 Penyebab Haram:\n1. Haram Lighairihi (cara dapat salah): makanan hasil curian/rampasan.\n2. Haram Lidzatihi (zat asalnya haram): bangkai, darah mengalir, babi, khamr/minuman keras memabukkan, hewan buas bertaring.\n(Pengecualian bangkai halal: bangkai IKAN & BELALANG).',
+                'Hikmah Menjauhi Haram:\nMenjaga kesucian jiwa agar doa mudah dikabulkan dan melindungi tubuh dari penyakit.'
+              ],
+              [
+                'Abu Bakar As-Siddiq r.a.',
+                'Khalifah ke-1 Khulafaur Rasyidin (11–13 H / 632–634 M) bernama asli Abdullah bin Abu Quhafah.',
+                'Gelar & Jasa Besar:\n1. Gelar "As-Siddiq" = langsung membenarkan peristiwa Isra\' Mi\'raj Nabi.\n2. Menghimpun & membukukan Al-Qur\'an dalam 1 mushaf (menugaskan Zaid bin Tsabit usai Perang Yamamah).\n3. Menumpas kaum murtad (Perang Riddah) & nabi palsu Musailamah Al-Kazzab.',
+                'Keteladanan:\nLemah lembut, jujur, dan sangat dermawan menyedekahkan hartanya di jalan Islam.'
+              ],
+              [
+                'Umar bin Khattab r.a.',
+                'Khalifah ke-2 Khulafaur Rasyidin (13–23 H / 634–644 M) yang tegas, adil, dan pemberani.',
+                'Gelar & Jasa Besar:\n1. Gelar "Al-Faruq" = pembeda tegas antara yang hak (benar) dan batil (salah).\n2. Pemimpin pertama bergelar "Amirul Mukminin".\n3. Menetapkan penanggalan Kalender Hijriah.\n4. Melembagakan Baitul Mal secara formal teratur.',
+                'Keteladanan:\nSangat sederhana dan bertanggung jawab: meronda malam hari memanggul gandum bagi rakyat kelaparan.'
+              ]
             ]
           },
           contohNyata: [
             {
-              judul: 'Jasa Abu Bakar vs Jasa Umar',
-              isi: 'Abu Bakar: Mushaf Al-Qur\'an (Zaid bin Tsabit) & Perang Riddah | Umar: Kalender Hijriah, Baitul Mal formal, & Gelar Amirul Mukminin.'
+              judul: 'Perbandingan Jasa Abu Bakar vs Umar bin Khattab',
+              isi: '1. Abu Bakar (11–13 H): As-Siddiq, Pembukuan Mushaf Al-Qur\'an (Zaid bin Tsabit), Perang Riddah.\n2. Umar (13–23 H): Al-Faruq, Amirul Mukminin, Kalender Hijriah, Baitul Mal.'
             },
             {
-              judul: 'Kriteria Makanan Halalan Thayyiban',
-              isi: 'Halal = Sesuai syariat Islam (tidak mengandung zat haram) | Thayyib = Bergizi, bersih, higienis, dan menyehatkan tubuh.'
+              judul: 'Dua Bangkai & Dua Darah yang Halal Dimakan (Hadis)',
+              isi: '1. Dua bangkai halal = Ikan dan Belalang.\n2. Dua darah halal = Hati (limpa) dan jantung hewan sembelihan halal.'
             }
           ],
           rumusAtauAturan: [
-            'Abu Bakar = 11–13 H, As-Siddiq, Mushaf Al-Qur\'an, Perang Riddah | Umar = 13–23 H, Al-Faruq, Amirul Mukminin, Kalender Hijriah, Baitul Mal.',
-            'Halal zatnya + Halal cara perolehannya + Thayyib (sehat/bergizi) = Makanan berkah.'
+            'Halal = Halal zatnya + Halal cara perolehannya + Halal proses sembelihannya + Thayyib (sehat).',
+            'Abu Bakar (Mushaf Al-Qur\'an & Perang Riddah) · Umar bin Khattab (Kalender Hijriah & Baitul Mal).'
           ]
         }
       ],
       poinKunci: [
-        'QS Ad-Duha (93, 11 ayat Makkiyah): turun setelah Al-Fajr; jangan sewenang-wenang pada yatim dan membentak peminta; syukuri nikmat Allah (tahaddus bin ni\'mah); Tajwid Lam/Ra Tafkhim & Tarqiq.',
-        'Asmaulhusna: Al-Ghaffaar (Maha Pengampun menutup aib), Al-\'Afuw (Maha Pemaaf menghapus dosa), Al-Waahid (Maha Esa), As-Shamad (Tempat Bergantung).',
-        'Akhlak: Hak tetangga (HR Bukhari); Toleransi sosial QS Al-Mumtahanah: 8; Beda Infak (materi), Sedekah (materi & non-materi seperti senyum), Hadiah (penghargaan/kado).',
-        'Khulafaur Rasyidin: Abu Bakar (11–13 H, As-Siddiq, pembukuan mushaf oleh Zaid bin Tsabit, perang Riddah) & Umar (13–23 H, Al-Faruq, Amirul Mukminin, Hijriah, Baitul Mal); Makanan Halal Thayyib.'
+        'Bab 1: Q.S. Ad-Duha (surah 93, 11 ayat, Makkiyah, sesudah Al-Fajr; jangan bentak peminta/yatim, syukuri nikmat); Tajwid Lam/Ra Tafkhim & Tarqiq.',
+        'Bab 2: Asmaulhusna: Al-Ghaffaar (Pengampun/tutup aib), Al-\'Afuw (Pemaaf/hapus bekas), Al-Waahid (Maha Esa), As-Shamad (Tempat bergantung).',
+        'Bab 3: Saling memaafkan; Memuliakan tetangga & toleransi QS Al-Mumtahanah: 8; Beda Infak (harta), Sedekah (harta & non-harta), & Hadiah (apresiasi).',
+        'Bab 4: Hukum Halal-Haram (halal zat & cara, halalan thayyiban); Abu Bakar (As-Siddiq, Mushaf, Riddah) & Umar (Al-Faruq, Amirul Mukminin, Hijriah, Baitul Mal).'
       ],
       rumusAturan: [
-        'Keimanan sejati = kesalehan ibadah kepada Allah + akhlak mulia kepedulian kepada sesama.',
-        'Abu Bakar (Mushaf Al-Qur\'an) · Umar bin Khattab (Kalender Hijriah & Baitul Mal).'
+        '2 Bangkai Halal = Ikan & Belalang | Haram Lidzatihi = zatnya haram | Haram Lighairihi = cara dapatnya salah.',
+        'Jasa Khalifah: Abu Bakar = Mushaf Al-Qur\'an | Umar = Kalender Hijriah & Baitul Mal.'
       ],
       polaPikir: [
-        'Bedakan jasa kedua khalifah: penghimpunan mushaf Al-Qur\'an (Abu Bakar) vs penetapan kalender Hijriah dan pelembagaan Baitul Mal (Umar).',
-        'Pahami perbedaan Al-Ghaffaar (menutup dosa) dengan Al-\'Afuw (menghapus dosa hingga bersih).'
+        'Bedakan Infak (selalu harta/materi) dengan Sedekah (bisa non-materi seperti senyum dan ilmu) serta Hadiah (untuk penghargaan).',
+        'Uji kehalalan makanan dari 3 sisi: zatnya, cara memperolehnya, dan cara mengolah/menyembelihnya.'
       ],
       sumberResmi: [
         {
-          title: 'Buku PAI dan Budi Pekerti Kelas VI SD (Kurikulum Merdeka)',
-          publisher: 'Nazirwan & Kholili Abdullah, Kemendikbudristek & Kemenag RI',
+          title: 'Buku Pendidikan Agama Islam dan Budi Pekerti Kelas VI SD (CP & ATP Fase C)',
+          publisher: 'Pusat Perbukuan Kemendikdasmen RI & Kemenag RI',
           url: 'https://buku.kemendikdasmen.go.id/katalog/pendidikan-agama-islam-dan-budi-pekerti-untuk-sd-kelas-vi'
         },
         {
@@ -494,7 +751,7 @@ export const group2Subjects = [
           url: 'https://quran.kemenag.go.id/'
         },
         {
-          title: 'Portal Pendidikan Agama Islam Kementerian Agama RI',
+          title: 'Portal Pendidikan Agama Islam Kemenag RI & Referensi PAI Erlangga/Ruangguru',
           publisher: 'Direktorat PAI Kemenag RI',
           url: 'https://pendis.kemenag.go.id/'
         }
@@ -511,157 +768,243 @@ export const group2Subjects = [
     speechLang: 'id-ID',
     blockColor: '#ea580c',
     accentHex: '#c2410c',
-    description: 'Modul 4 Bab (Kemendikbud): Permainan Bola Besar, Bola Kecil (Kasti/Rounders), Atletik Dasar, & Kebugaran Jasmani.',
+    description: 'Modul 4 Bab (CP/ATP Kemendikbudristek): Bola Besar, Bola Kecil & Bulu Tangkis, Atletik + Senam Lantai + Pencak Silat, serta Kebugaran & Hidup Sehat.',
     fullMinutes: 45,
     quickMinutes: 15,
     materi: {
-      ringkasan: 'Modul PJOK Kelas VI Semester Ganjil mengacu pada buku resmi Kemendikbudristek: kombinasi gerak dasar lokomotor, nonlokomotor, dan manipulatif pada permainan bola besar (sepak bola, bola voli, bola basket); gerak dasar permainan bola kecil (kasti dan rounders); nomor-nomor atletik dasar (lari cepat sprint, lompat jauh gaya jongkok, dan tolak peluru); serta komponen latihan kebugaran jasmani (kelenturan, kekuatan, daya tahan) dan pemahaman pola hidup sehat bergizi seimbang.',
+      ringkasan: 'Modul PJOK Kelas VI Semester Ganjil mengacu pada CP Fase C, ATP Kurikulum Merdeka, serta Buku Paket resmi Kemendikbudristek ("Pendidikan Jasmani, Olahraga, dan Kesehatan untuk SD Kelas VI") dilengkapi pedoman Germas Kemenkes RI dan modul Erlangga.',
       modulBab: [
         {
-          babTitle: 'Bab 1: Permainan Bola Besar (Sepak Bola, Bola Voli, & Bola Basket)',
-          subtitle: 'Kombinasi Gerak Lokomotor, Nonlokomotor, & Manipulatif pada 3 Cabang Bola Besar',
-          ringkasanBab: 'Menguasai variasi dan kombinasi menendang, menggiring, dan menyundul pada sepak bola; passing bawah dan passing atas bola voli; serta chest pass dan dribbling bola basket.',
+          babTitle: 'Bab 1: Aktivitas Permainan Bola Besar (Sepak Bola, Bola Voli, & Bola Basket)',
+          subtitle: 'Kombinasi Gerak Lokomotor, Nonlokomotor, & Manipulatif pada Bola Besar',
+          ringkasanBab: 'Mempraktikkan variasi dan kombinasi tiga pola gerak dasar pada teknik menendang/menggiring sepak bola, passing bola voli, dan operan bola basket.',
           tabelMateri: {
-            judul: 'Tabel Inti Bab 1: Gerak Dasar 3 Cabang Permainan Bola Besar (Hafalan 1 Tarikan Napas)',
-            headers: ['Konsep / Topik', 'Pengertian (1 Tarikan Napas)', 'Ciri-Ciri / Kaidah / Rumus', 'Contoh Nyata / Soal SAS'],
+            judul: 'Tabel Inti Bab 1: Pola Gerak Dasar & Teknik Permainan Bola Besar (Terstruktur)',
+            headers: ['Konsep / Topik', 'Pengertian (1 Tarikan Napas)', 'Jenis / Teknik / Kaidah Gerak', 'Contoh Nyata / Soal SAS'],
             rows: [
-              ['3 Macam Gerak Dasar', 'Klasifikasi pola gerak manusia dalam aktivitas olahraga.', 'Lokomotor (berpindah tempat: lari, lompat); Nonlokomotor (tanpa berpindah: meliuk, membungkuk); Manipulatif (memakai alat/bola).', 'Berlari mengejar bola (lokomotor) lalu menendang bola ke arah gawang (manipulatif).'],
-              ['Sepak Bola', 'Permainan beregu 11 pemain dengan tujuan memasukkan bola ke gawang lawan.', 'Teknik menendang kaki bagian dalam (operan akurat jarak dekat); punggung kaki (tembakan keras ke gawang); menyundul memakai dahi.', 'Menggiring bola zig-zag melewati rintangan corong cone menggunakan kaki bagian dalam dan luar.'],
-              ['Bola Voli', 'Permainan beregu 6 pemain memantulkan bola melewati jaring net agar jatuh di area lawan.', 'Passing bawah: kedua tangan dirapatkan lurus terkunci, lutut mengeper; Passing atas: jari-jari tangan terbuka membentuk mangkuk di atas dahi.', 'Menerima servis keras lawan dengan passing bawah yang diarahkan ke pemain tosser pengumpan.'],
-              ['Bola Basket', 'Permainan beregu 5 pemain memasukkan bola ke dalam keranjang ring setinggi 3,05 meter.', 'Dribbling memantul-mantulkan bola dengan telapak tangan rileks; Chest pass (operan dada); Bounce pass (operan pantul); Overhead pass (operan atas kepala).', 'Mengoper bola cepat mendatar setinggi dada teman seregu (chest pass) saat serangan balik.']
+              [
+                '3 Pola Gerak Dasar',
+                'Klasifikasi gerak fundamental tubuh manusia dalam berolahraga.',
+                '3 Macam Gerak:\n1. Lokomotor = gerak berpindah tempat (lari, lompat, jalan).\n2. Nonlokomotor = gerak di tempat tanpa berpindah (meliuk, menekuk).\n3. Manipulatif = gerak memakai/mengontrol objek (menendang, melempar).',
+                'Contoh Kombinasi:\nBerlari mengejar bola (lokomotor) lalu menendang bola ke gawang (manipulatif).'
+              ],
+              [
+                'Sepak Bola (11 Pemain)',
+                'Permainan invasi beregu memasukkan bola ke gawang lawan dengan kaki/kepala.',
+                '3 Teknik Utama:\n1. Kaki bagian dalam = operan jarak dekat akurat.\n2. Punggung kaki (kura-kura) = tendangan keras ke gawang.\n3. Sundulan = menggunakan dahi kepala, bukan ubun-ubun.',
+                'Contoh:\nMenggiring bola zig-zag melewati rintangan cone dengan kaki bagian dalam dan luar.'
+              ],
+              [
+                'Bola Voli (6 Pemain)',
+                'Permainan net beregu memantulkan bola melewati atas net ke bidang lapangan lawan.',
+                'Teknik Passing:\n1. Passing Bawah = kedua lengan dirapatkan lurus terkunci, perkenaan di atas pergelangan tangan, lutut mengeper.\n2. Passing Atas = jari-jari terbuka membentuk mangkuk di atas dahi.',
+                'Contoh:\nMenerima servis keras dari lawan memakai passing bawah menuju pengumpan (tosser).'
+              ],
+              [
+                'Bola Basket (5 Pemain)',
+                'Permainan invasi beregu memasukkan bola ke keranjang ring setinggi 3,05 meter.',
+                '4 Teknik Operan & Dribble:\n1. Chest pass = operan datar setinggi dada.\n2. Bounce pass = operan memantul lantai.\n3. Overhead pass = operan dari atas kepala.\n4. Dribbling = memantulkan bola dengan telapak & jari rileks.',
+                'Contoh:\nMemberi umpan cepat lurus ke dada rekan seregu memakai teknik chest pass.'
+              ]
             ]
           },
           contohNyata: [
             {
-              judul: 'Kombinasi Gerak dalam Sepak Bola',
-              isi: 'Berlari kencang (lokomotor) + melompat menyundul bola dengan dahi (manipulatif) = kombinasi lokomotor dan manipulatif.'
+              judul: 'Perbedaan Passing Bawah vs Passing Atas Voli',
+              isi: '1. Passing Bawah = menerima servis / bola rendah, tangan terkunci lurus.\n2. Passing Atas = mengumpan bola tinggi kepada smasher, jari membentuk mangkuk di atas dahi.'
             },
             {
-              judul: 'Sikap Benar Passing Bawah Voli',
-              isi: 'Kedua tangan disatukan dengan ibu jari sejajar lurus terkunci, perkenaan bola tepat di atas pergelangan tangan, lutut ditekuk mengeper saat bola menyentuh lengan.'
+              judul: 'Kombinasi Gerak dalam Basket',
+              isi: 'Melangkah melompat (lokomotor) + melempar tembakan ke ring/shooting (manipulatif).'
             }
           ],
           rumusAtauAturan: [
-            'Lokomotor = pindah tempat | Nonlokomotor = diam di tempat | Manipulatif = memakai bola/objek.',
-            'Passing Bawah Voli = tangan terkunci lurus, perkenaan di atas pergelangan tangan, lutut mengeper.'
+            'Gerak Dasar: Lokomotor (pindah) · Nonlokomotor (diam/meliuk) · Manipulatif (pakai bola/alat).',
+            'Basket: Chest pass (dada) · Bounce pass (pantul) · Overhead pass (atas kepala).'
           ]
         },
         {
-          babTitle: 'Bab 2: Permainan Bola Kecil (Kasti & Rounders)',
-          subtitle: 'Keterampilan Melempar, Menangkap, Memukul, dan Menjaga Base',
-          ringkasanBab: 'Melatih ketangkasan melempar bola lambung/mendatar/menyusur tanah, teknik memukul dengan tongkat pemukul kayu, serta strategi berlari mengelilingi base.',
+          babTitle: 'Bab 2: Aktivitas Permainan Bola Kecil (Kasti, Rounders, & Bulu Tangkis)',
+          subtitle: 'Teknik Melempar, Menangkap, Memukul Kasti/Rounders, & Pukulan Dasar Bulu Tangkis',
+          ringkasanBab: 'Menguasai tiga macam lemparan dan tangkapan bola kecil, teknik memukul dengan stik pemukul, aturan base rounders, serta servis/pukulan dasar bulu tangkis.',
           tabelMateri: {
-            judul: 'Tabel Inti Bab 2: Keterampilan Permainan Kasti & Rounders',
-            headers: ['Konsep / Topik', 'Pengertian (1 Tarikan Napas)', 'Ciri-Ciri / Kaidah / Rumus', 'Contoh Nyata / Soal SAS'],
+            judul: 'Tabel Inti Bab 2: Keterampilan Permainan Kasti, Rounders, & Bulu Tangkis',
+            headers: ['Konsep / Topik', 'Pengertian (1 Tarikan Napas)', 'Macam / Teknik / Aturan', 'Contoh Nyata / Soal SAS'],
             rows: [
-              ['Melempar Bola Kasti', 'Teknik melontarkan bola kecil ke sasaran dengan kekuatan ayunan lengan yang tepat.', '3 Teknik: Melempar melambung (jarak jauh/operan tinggi); Melempar mendatar (ke dada pemukul/lemparan mematikan); Melempar menyusur tanah.', 'Pelambung melambungkan bola sesuai permintaan pemukul dengan ketinggian antara dada dan lutut.'],
-              ['Menangkap Bola', 'Teknik menghentikan laju bola kecil dengan membuka kedua sarung tangan / telapak tangan.', 'Menangkap bola lambung kedua tangan membentuk corong di atas kepala; menangkap bola datar di depan dada; menangkap menyusur tanah dengan berlutut.', 'Pemain penjaga base menangkap bola lambung hasil pukulan lawan sebelum bola menyentuh tanah.'],
-              ['Memukul Bola (Batting)', 'Keterampilan mengayunkan tongkat kayu untuk mengenai bola yang dilambungkan.', 'Pegang tongkat erat, berdiri menyamping arah pelambung, pandangan fokus ke bola, ayunkan tongkat mendatar sejajar bahu.', 'Memukul bola keras ke ruang kosong lapangan yang tidak dijaga pemain lawan lalu berlari ke base 1.'],
-              ['Peraturan Rounders & Base', 'Permainan beregu 12 orang dengan lapangan segi lima berjarak 15 meter tiap base.', 'Terdapat 5 tempat hinggap (base 1, 2, 3, 4, dan home base). Pemain mati jika base dibakar penjaga atau bola dilempar mengenai tubuh.', 'Berlari cepat mengelilingi seluruh base tanpa mati dan selamat kembali ke home base menghasilkan poin.']
+              [
+                '3 Teknik Melempar Bola',
+                'Melontarkan bola kecil ke rekan penjaga atau pelari lawan dengan arah tepat.',
+                '3 Jenis Lemparan:\n1. Melambung = bola melengkung tinggi ke atas (operan jauh).\n2. Mendatar = bola lurus cepat sejajar dada (mematikan pelari).\n3. Menyusur Tanah = bola menggelinding rendah di rumput.',
+                'Contoh:\nPenjaga melempar bola datar cepat ke arah tubuh pelari kasti agar berganti jaga.'
+              ],
+              [
+                'Menangkap & Memukul Stik',
+                'Menghentikan bola dengan tangan serta mengayun tongkat pemukul mengenai bola.',
+                'Kaidah Teknik:\n1. Tangkap bola lambung = tangan corong di atas kepala; datar = di depan dada.\n2. Memukul = berdiri menyamping, ayun stik mendatar sejajar dada.',
+                'Contoh:\nPemukul mengayunkan stik kayu mendatar agar bola melesat jauh ke ruang kosong lapangan.'
+              ],
+              [
+                'Permainan Rounders',
+                'Permainan bola kecil beregu 12 orang dengan lapangan segi lima beraturan.',
+                'Ciri & Peraturan Rounders:\n1. Memiliki 5 tempat hinggap (base 1, 2, 3, 4, dan home base).\n2. Jarak antar-base sekitar 15 meter.\n3. Regu pemukul berganti jaga jika 3 kali mati atau bola tertangkap 5 kali.',
+                'Contoh:\nPelari yang berhasil melewati seluruh 5 base tanpa mati memperoleh tambahan poin skor.'
+              ],
+              [
+                'Bulu Tangkis Dasar',
+                'Permainan raket net memukul kok (shuttlecock) dengan gerakan lincah pergelangan tangan.',
+                '3 Teknik Dasar:\n1. Pegangan Raket: Forehand grip (jabat tangan) & Backhand grip (ibu jari menumpu).\n2. Servis Panjang (melambung ke belakang) & Servis Pendek (tipis di atas net).\n3. Pukulan Lob (tinggi ke belakang) & Smash (menukik keras).',
+                'Contoh:\nServis pendek forehand/backhand sering digunakan pada pertandingan ganda bulu tangkis.'
+              ]
             ]
           },
           contohNyata: [
             {
-              judul: 'Kasti vs Rounders',
-              isi: 'Kasti memakai tiang hinggap bebas; Rounders memakai lapangan segi lima dengan 5 base (tempat hinggap) bernomor.'
+              judul: 'Perbedaan Kasti vs Rounders',
+              isi: '1. Kasti = lapangan persegi panjang dengan 2 tiang hinggap bebas.\n2. Rounders = lapangan segi lima dengan 5 base bernomor.'
             },
             {
-              judul: 'Strategi Memukul Bola Kecil',
-              isi: 'Ayunkan stik pemukul mendatar tepat saat bola berada di depan dada untuk menghasilkan pukulan kencang ke depan.'
+              judul: 'Pukulan Lob vs Smash Bulu Tangkis',
+              isi: '1. Lob = pukulan tinggi melambung jauh ke garis belakang lawan.\n2. Smash = pukulan tajam menukik keras untuk mematikan lawan.'
             }
           ],
           rumusAtauAturan: [
-            'Lemparan: Melambung (atas/jauh) · Mendatar (dada/cepat) · Menyusur tanah (bawah).',
-            'Pukulan Berhasil = ayunkan stik mendatar + segera lari ke base berikutnya.'
+            'Lemparan Bola Kecil: Melambung (tinggi/jauh) · Mendatar (cepat/dada) · Menyusur tanah (bawah).',
+            'Pegangan Raket: Forehand (jabat tangan) · Backhand (ibu jari menekan belakang gagang).'
           ]
         },
         {
-          babTitle: 'Bab 3: Atletik Dasar (Lari Jarak Pendek, Lompat Jauh, & Tolak Peluru)',
-          subtitle: 'Start Jongkok Sprint, 4 Fase Lompat Jauh Gaya Jongkok, & Teknik Tolak Peluru',
-          ringkasanBab: 'Menguasai nomor-nomor induk atletik: lari cepat sprint 50/60 meter, empat tahapan lompat jauh gaya jongkok, dan teknik menolak peluru dari leher.',
+          babTitle: 'Bab 3: Atletik Dasar, Senam Lantai Ketangkasan, & Bela Diri Pencak Silat',
+          subtitle: 'Sprint Start Jongkok, Lompat Jauh, Tolak Peluru, Guling Depan/Sikap Lilin, & Kuda-Kuda',
+          ringkasanBab: 'Menguasai nomor atletik dasar, gerak senam lantai bertumpu matras (guling depan, guling belakang, sikap lilin), serta kuda-kuda dan tangkisan dasar pencak silat sesuai CP/ATP.',
           tabelMateri: {
-            judul: 'Tabel Inti Bab 3: Nomor-Nomor Atletik Dasar (Hafalan 1 Tarikan Napas)',
-            headers: ['Konsep / Topik', 'Pengertian (1 Tarikan Napas)', 'Ciri-Ciri / Kaidah / Rumus', 'Contoh Nyata / Soal SAS'],
+            judul: 'Tabel Inti Bab 3: Atletik Dasar, Senam Lantai, & Pencak Silat (Terstruktur)',
+            headers: ['Konsep / Topik', 'Pengertian (1 Tarikan Napas)', 'Tahapan / Aba-Aba / Teknik', 'Contoh Nyata / Soal SAS'],
             rows: [
-              ['Lari Cepat (Sprint)', 'Lari secepat mungkin menempuh jarak pendek (50, 60, atau 100 meter) dengan kecepatan maksimal.', 'Memakai start jongkok (crouch start) dengan 3 aba-aba: "Bersedia", "Siap", dan "Ya!" (atau bunyi pistol).', 'Posisi "Siap": pinggul diangkat lebih tinggi dari bahu, berat badan condong ke depan, pandangan ke lintasan.'],
-              ['Fase Lompat Jauh', 'Gerakan melompat ke depan sejauh-jauhnya mendarat di bak pasir bertumpu pada 1 kaki.', '4 Fase Wajib Urut: (1) Awalan lari cepat bertahap, (2) Tolakan/tumpuan 1 kaki terkuat pada papan tumpu, (3) Sikap melayang jongkok di udara, (4) Pendaratan.', 'Mendarat dengan kedua kaki bersamaan mengeper, lutut ditekuk, dan badan condong ke depan agar tidak jatuh ke belakang.'],
-              ['Tolak Peluru (Shot Put)', 'Menolak atau mendorong bola logam sejauh mungkin dari dalam lingkaran tolak.', 'Bukan melempar, melainkan menolak/mendorong; peluru dipegang pangkal jari dan ditempelkan di leher bawah rahang.', 'Sikap tolakan: dorong peluru dengan kekuatan bahu dan lengan ke sudut parabola 45 derajat.'],
-              ['Kesalahan Umum Tolak Peluru', 'Pelanggaran yang membatalkan hasil tolakan atlet.', 'Peluru dilempar (terlepas dari leher sebelum dorongan), menginjak garis lingkaran tolak, atau keluar dari depan lingkaran tolak.', 'Setelah melempar, atlet wajib keluar lewat bagian belakang lingkaran tolak.']
+              [
+                'Lari Cepat (Sprint) & Start',
+                'Lari jarak pendek (50m/60m/100m) dengan kecepatan penuh memakai start jongkok.',
+                '3 Aba-Aba Start Jongkok:\n1. "Bersedia": berjongkok di belakang garis, jari membentuk huruf V.\n2. "Siap": pinggul diangkat LEBIH TINGGI dari bahu, pandangan ke depan.\n3. "Ya!": kaki menolak kuat meluncur condong ke depan.',
+                'Kesalahan:\nMenegakkan badan terlalu cepat setelah start mengurangi dorongan percepatan awal.'
+              ],
+              [
+                'Lompat Jauh Gaya Jongkok',
+                'Melompat sejauh mungkin ke bak pasir bertumpu pada satu kaki terkuat.',
+                '4 Fase Wajib Urut:\n1. Awalan = lari cepat meningkat.\n2. Tolakan = menolak kuat memakai 1 KAKI terkuat.\n3. Melayang = sikap jongkok di udara.\n4. Mendarat = 2 KAKI bersamaan lutut mengeper, badan condong ke depan.',
+                'Contoh:\nJika saat mendarat badan jatuh ke belakang, ukuran jarak lompatan diukur dari titik jatuh paling belakang.'
+              ],
+              [
+                'Tolak Peluru',
+                'Mendorong (bukan melempar) bola logam dari pangkal leher sejauh mungkin.',
+                'Kaidah Sah Tolak Peluru:\n1. Peluru ditempelkan di leher bawah rahang.\n2. Gerakan wajib MENDORONG/menolak lurus ke atas sudut 45°.\n3. Setelah menolak, atlet keluar lewat bagian BELAKANG lingkaran.',
+                'Pelanggaran:\nMenginjak garis pembatas depan lingkaran atau melempar peluru dari belakang telinga.'
+              ],
+              [
+                'Senam Lantai (Guling & Lilin)',
+                'Latihan ketangkasan, kelenturan, dan keseimbangan tubuh di atas alas matras empuk.',
+                '3 Gerakan Wajib:\n1. Guling Depan (Forward Roll): dagu tempel dada, tumpuan TENGKUK/pundak (BUKAN ubun-ubun kepala!).\n2. Guling Belakang: jongkok membelakangi matras, dorong telapak tangan di samping telinga.\n3. Sikap Lilin: tidur telentang, kedua kaki rapat diangkat tegak lurus ke atas ditopang tangan di pinggang.',
+                'Tips Keselamatan:\nSelalu lakukan pemanasan leher dan gunakan matras tebal agar tulang leher terlindungi.'
+              ],
+              [
+                'Pencak Silat Dasar',
+                'Seni bela diri tradisional asli budaya Indonesia warisan takbenda UNESCO.',
+                '2 Teknik Dasar:\n1. Kuda-Kuda (depan, tengah, samping, belakang): posisi kaki menapak kokoh sebagai tumpuan keseimbangan.\n2. Tangkisan (dalam, luar, atas, bawah): usaha membendung serangan lawan dengan lengan/kaki.',
+                'Contoh:\nKuda-kuda tengah membagi berat badan seimbang di kedua kaki untuk menahan dorongan lawan.'
+              ]
             ]
           },
           contohNyata: [
             {
-              judul: 'Aba-aba Start Jongkok',
-              isi: '"Bersedia" = Jongkok di belakang garis start, tangan membentuk huruf V terbalik | "Siap" = Angkat pinggul lebih tinggi dari bahu | "Ya!" = Tolak kaki kuat-kuat meluncur ke depan.'
+              judul: 'Tumpuan Guling Depan yang Aman',
+              isi: 'Saat berguling ke depan, yang menyentuh matras terlebih dahulu adalah TENGKUK (pundak bagian belakang), BUKAN ubun-ubun kepala!'
             },
             {
-              judul: 'Urutan 4 Fase Lompat Jauh',
-              isi: '1. Awalan (lari cepat) -> 2. Tolakan (1 kaki terkuat) -> 3. Melayang (sikap jongkok di udara) -> 4. Mendarat (2 kaki mengeper bersamaan).'
+              judul: 'Kunci Tolakan & Pendaratan Lompat Jauh',
+              isi: '1. Tolakan = 1 kaki terkuat.\n2. Pendaratan = 2 kaki bersamaan mengeper.'
             }
           ],
           rumusAtauAturan: [
-            'Lari Cepat = Start Jongkok (Bersedia -> Siap -> Ya!) · Badan condong ke depan.',
-            'Lompat Jauh: Awalan -> Tolakan (1 kaki) -> Melayang (jongkok) -> Mendarat (2 kaki mengeper) | Tolak Peluru = didorong bukan dilempar.'
+            'Lompat Jauh: Awalan -> Tolakan (1 kaki) -> Melayang (jongkok) -> Mendarat (2 kaki mengeper).',
+            'Guling Depan = Tumpuan tengkuk | Sikap Lilin = Kedua kaki tegak lurus ke atas ditopang pinggang.'
           ]
         },
         {
-          babTitle: 'Bab 4: Kebugaran Jasmani & Pola Hidup Sehat Bergizi Seimbang',
-          subtitle: 'Latihan Kelenturan, Kekuatan Otot, Daya Tahan Jantung-Paru, & Gizi Seimbang "Isi Piringku"',
-          ringkasanBab: 'Melatih unsur-unsur kebugaran jasmani untuk meningkatkan stamina tubuh dan menerapkan kebiasaan makan bergizi serta istirahat teratur.',
+          babTitle: 'Bab 4: Kebugaran Jasmani, Gizi Seimbang, & Pencegahan Cedera/Napza',
+          subtitle: 'Kelenturan, Kekuatan, Daya Tahan, Kelincahan, Isi Piringku, serta Bahaya Rokok & Napza',
+          ringkasanBab: 'Melatih komponen kebugaran jasmani, menerapkan gizi seimbang "Isi Piringku", menangani cedera ringan (RICE), serta menjauhi bahaya rokok dan napza.',
           tabelMateri: {
-            judul: 'Tabel Inti Bab 4: Komponen Kebugaran Jasmani & Gizi Seimbang',
-            headers: ['Konsep / Topik', 'Pengertian (1 Tarikan Napas)', 'Ciri-Ciri / Kaidah / Rumus', 'Contoh Nyata / Soal SAS'],
+            judul: 'Tabel Inti Bab 4: Kebugaran Jasmani, Gizi Seimbang, & Pola Hidup Sehat',
+            headers: ['Konsep / Topik', 'Pengertian (1 Tarikan Napas)', 'Bentuk Latihan / Pedoman', 'Contoh Nyata / Soal SAS'],
             rows: [
-              ['Kelenturan (Flexibility)', 'Kemampuan sendi dan otot tubuh untuk meregang bergerak secara leluasa tanpa cedera.', 'Dilatih dengan gerakan peregangan statis dan dinamis (mencium lutut, kayang, memutar pinggang).', 'Mencium lutut saat duduk selenjor melatih kelenturan otot punggung dan paha belakang.'],
-              ['Kekuatan Otot (Strength)', 'Kemampuan otot mengeluarkan tenaga maksimal untuk menahan atau mengangkat beban.', 'Push up (melatih kekuatan otot dada dan lengan); Sit up (otot perut); Squat jump/naik turun bangku (otot tungkai/kaki).', 'Melakukan 15 kali push up teratur setiap pagi meningkatkan kekuatan otot lengan siswa.'],
-              ['Daya Tahan (Endurance)', 'Kemampuan organ jantung, paru-paru, dan otot bekerja dalam tempo lama tanpa lelah berlebihan.', 'Dilatih dengan latihan aerobik: lari bolak-balik (shuttle run), jogging 12 menit, lompat tali (skipping).', 'Lari jogging mengelilingi lapangan sekolah selama 15 menit tanpa henti melatih daya tahan kardiorespirasi.'],
-              ['Pedoman Gizi "Isi Piringku"', 'Panduan porsi makan sehat bergizi seimbang sekali makan dari Kementerian Kesehatan RI.', '1/2 piring diisi sayur dan buah-buahan; 1/2 piring lainnya diisi makanan pokok (karbohidrat) dan lauk-pauk (protein); serta minum air putih minimal 8 gelas/hari.', 'Nasi putih (karbohidrat) + ikan bandeng presto (protein) + sayur bayam (vitamin/serat) + pisang + air putih.']
+              [
+                'Komponen Kebugaran Jasmani',
+                'Kemampuan tubuh melakukan aktivitas fisik sehari-hari tanpa mengalami kelelahan berarti.',
+                '4 Komponen & Latihannya:\n1. Kekuatan (Strength): Push up (lengan/dada), Sit up (perut), Squat jump (tungkai kaki).\n2. Kelenturan (Flexibility): mencium lutut, kayang, peregangan sendi.\n3. Daya Tahan (Endurance): jogging 12 menit, bersepeda, skipping.\n4. Kelincahan (Agility): lari bolak-balik (shuttle run) & zig-zag.',
+                'Contoh:\nSiswa melakukan shuttle run lari bolak-balik memindahkan bola untuk melatih kelincahan.'
+              ],
+              [
+                'Pedoman Gizi "Isi Piringku"',
+                'Panduan resmi Kemenkes RI mengenai pembagian porsi makan sehat bergizi seimbang.',
+                'Pembagian 1 Piring Makan:\n1. 1/3 piring = Makanan Pokok (nasi/jagung karbohidrat).\n2. 1/3 piring = Sayuran (vitamin, mineral, serat).\n3. 1/6 piring = Lauk-pauk (ikan, telur, tempe protein).\n4. 1/6 piring = Buah-buahan + Air putih minimal 8 gelas/hari.',
+                'Contoh:\nNasi putih + ikan bandeng + sayur bayam + pisang + minum air putih cukup setiap hari.'
+              ],
+              [
+                'Penanganan Cedera (RICE)',
+                'Pertolongan pertama sederhana saat mengalami keseleo atau memar otot olahraga.',
+                '4 Langkah RICE:\n1. Rest = istirahatkan bagian cedera.\n2. Ice = kompres dengan ES (BUKAN balsem panas di awal!).\n3. Compression = balut tekan lembut perban elastis.\n4. Elevation = tinggikan bagian cedera lebih tinggi dari jantung.',
+                'Contoh:\nPergelangan kaki terkilir saat basket langsung diistirahatkan dan dikompres es batu berbalut kain.'
+              ],
+              [
+                'Bahaya Rokok, Miras, & Napza',
+                'Zat kimia berbahaya yang merusak organ pernapasan, saraf otak, dan masa depan pelajar.',
+                'Zat Berbahaya Rokok & Napza:\n1. Nikotin = memicu kecanduan dan menyempitkan pembuluh darah.\n2. Tar = cairan pekat pemicu kanker paru-paru.\n3. Karbon Monoksida (CO) = mengikat oksigen dalam darah.\n4. Napza = merusak sistem saraf dan akal sehat.',
+                'Sikap Tegas Pelajar:\nMenolak tegas segala ajakan merokok dan menjauhi narkoba/napza demi menjaga kesehatan tubuh.'
+              ]
             ]
           },
           contohNyata: [
             {
-              judul: 'Bentuk Latihan Kekuatan Berpasangan',
-              isi: 'Push up = Kekuatan dada & trisep | Sit up = Kekuatan perut | Back up = Kekuatan punggung | Squat = Kekuatan paha & betis.'
+              judul: 'Pasangan Latihan Kebugaran Wajib Hafal',
+              isi: '1. Push up = kekuatan lengan & dada.\n2. Sit up = kekuatan otot perut.\n3. Squat jump = kekuatan tungkai kaki.\n4. Shuttle run = kelincahan.\n5. Jogging = daya tahan jantung-paru.'
             },
             {
-              judul: 'Gizi Seimbang Remaja',
-              isi: 'Mengurangi makanan cepat saji, membatasi gula-garam-lemak, mencuci tangan dengan sabun, dan minum air putih 8 gelas setiap hari.'
+              judul: 'Urutan Pemanasan -> Inti -> Pendinginan',
+              isi: '1. Pemanasan (5–10 menit) = menaikkan suhu otot mencegah cedera.\n2. Inti olahraga.\n3. Pendinginan = menurunkan denyut nadi perlahan.'
             }
           ],
           rumusAtauAturan: [
-            'Kekuatan: Push up (lengan/dada) · Sit up (perut) · Squat (tungkai) | Daya Tahan = Shuttle run / Jogging.',
-            'Isi Piringku = Makanan Pokok (1/3) + Sayuran (1/3) + Lauk Pauk (1/6) + Buah (1/6) + Air 8 gelas.'
+            'Kekuatan: Push up (lengan) · Sit up (perut) · Squat (tungkai) | Kelincahan = Shuttle run | Daya tahan = Jogging.',
+            'Cedera Keseleo = RICE (Rest, Ice, Compression, Elevation) · Bahaya Rokok = Nikotin, Tar, Gas CO.'
           ]
         }
       ],
       poinKunci: [
-        'Gerak: Lokomotor (pindah tempat: lari/lompat), Nonlokomotor (tanpa pindah: meliuk), Manipulatif (memakai bola/stik).',
-        'Sepak Bola (11 pemain, k внуtr, dahi); Voli (6 pemain, passing bawah tangan terkunci rapat, passing atas mangkuk); Basket (chest pass, bounce pass, overhead pass).',
-        'Kasti & Rounders (lapangan segi lima, 5 base, melempar lambung/datar/menyusur); Atletik: Lari Sprint (start jongkok), Lompat Jauh (4 fase: awalan-tolakan-melayang-mendarat), Tolak Peluru (mendorong dari leher).',
-        'Kebugaran: Kelenturan (cium lutut), Kekuatan (push up=lengan, sit up=perut), Daya Tahan (jogging/shuttle run); Gizi seimbang pedoman "Isi Piringku".'
+        'Bab 1: Gerak (Lokomotor, Nonlokomotor, Manipulatif); Sepak bola (11 pemain), Voli (passing bawah lurus/atas mangkuk), Basket (chest/bounce/overhead pass).',
+        'Bab 2: Kasti & Rounders (5 base, lemparan lambung/datar/menyusur); Bulu Tangkis (forehand/backhand, servis, lob, smash).',
+        'Bab 3: Sprint (start jongkok), Lompat Jauh (awalan-tolakan 1 kaki-melayang-mendarat 2 kaki), Tolak Peluru (dorong), Senam Lantai (guling depan tumpuan tengkuk, sikap lilin), Pencak Silat.',
+        'Bab 4: Kebugaran (Push up, Sit up, Shuttle run, Jogging); Gizi "Isi Piringku"; Pertolongan Cedera RICE; Tolak Rokok & Napza.'
       ],
       rumusAturan: [
-        'Push up = otot lengan/dada | Sit up = otot perut | Squat jump = otot tungkai/kaki.',
-        'Lompat Jauh: Tolakan Wajib 1 Kaki · Pendaratan Wajib 2 Kaki Mengeper.'
+        'Guling Depan: Dagu tempel dada, tumpuan TENGKUK (bukan kepala) | Tolak Peluru = Ditolak/didorong, bukan dilempar.',
+        'Isi Piringku: 1/2 piring sayur+buah, 1/2 piring makanan pokok+lauk, plus minum air 8 gelas/hari.'
       ],
       polaPikir: [
-        'Bedakan jenis gerak dasar: perhatikan apakah tubuh berpindah tempat (lokomotor) atau sedang mengendalikan alat (manipulatif).',
-        'Pada tolak peluru, kunci gerakannya adalah menolak/mendorong dari pangkal leher, bukan mengayunkan lemparan seperti bola kasti.'
+        'Bedakan antara kelincahan (ubah arah cepat: shuttle run/zig-zag) dengan daya tahan (durasi lama: jogging 12 menit).',
+        'Saat cedera terkilir baru terjadi, gunakan kompres DINGIN (Ice), bukan dipijat keras atau diberi minyak panas.'
       ],
       sumberResmi: [
         {
-          title: 'Buku Siswa PJOK: Pendidikan Jasmani, Olahraga, dan Kesehatan Kelas VI SD',
-          publisher: 'Pusat Perbukuan Badan Standar, Kurikulum, dan Asesmen Pendidikan Kemendikdasmen RI',
+          title: 'Buku Siswa PJOK: Pendidikan Jasmani, Olahraga, dan Kesehatan Kelas VI (CP/ATP Fase C)',
+          publisher: 'Pusat Perbukuan & BSKAP Kemendikdasmen RI',
           url: 'https://buku.kemendikdasmen.go.id/katalog/pendidikan-jasmani-olahraga-dan-kesehatan-untuk-sd-kelas-vi'
         },
         {
-          title: 'Panduan Germas & Pedoman Gizi Seimbang "Isi Piringku"',
-          publisher: 'Kementerian Kesehatan Republik Indonesia',
+          title: 'Pedoman Gizi Seimbang "Isi Piringku" & Bahaya Rokok/Napza',
+          publisher: 'Kementerian Kesehatan Republik Indonesia (Germas)',
           url: 'https://kemkes.go.id/'
         },
         {
-          title: 'Peraturan Perlombaan Atletik Standar PASI & World Athletics',
-          publisher: 'Pengurus Besar Persatuan Atletik Seluruh Indonesia (PB PASI)',
+          title: 'Referensi Pembelajaran PJOK SD Kurikulum Merdeka (Ruangguru & Erlangga)',
+          publisher: 'Direktorat Sekolah Dasar Kemendikdasmen RI',
           url: 'https://buku.kemendikdasmen.go.id/'
         }
       ]

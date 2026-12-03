@@ -5,9 +5,9 @@ import { preloadCertificateLogo } from './certificatePng';
 
 const A4_WIDTH_PX = 1240; // ~150 DPI A4 width
 const A4_HEIGHT_PX = 1754; // ~150 DPI A4 height
-const MARGIN_X = 48;
-const CONTENT_W = A4_WIDTH_PX - MARGIN_X * 2; // 1144 px
-const FOOTER_H = 44;
+const MARGIN_X = 32;
+const CONTENT_W = A4_WIDTH_PX - MARGIN_X * 2; // 1176 px
+const FOOTER_H = 34;
 
 const ARABIC_RUN_RE =
   /([\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]+(?:\s+[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]+)*)/g;
@@ -55,7 +55,11 @@ export function cleanPrintText(raw: string): string {
     .replace(/H_2O/g, 'H₂O')
     .replace(/N_2/g, 'N₂')
     .replace(/->/g, '→')
-    .replace(/\s+/g, ' ')
+    .replace(/\r\n/g, '\n')
+    .split('\n')
+    .map((ln) => ln.replace(/[ \t]+/g, ' ').trim())
+    .join('\n')
+    .replace(/\n{3,}/g, '\n\n')
     .trim();
 }
 
@@ -122,12 +126,11 @@ function measureAndWrapMixedText(
   bold = false,
   mono = false
 ): WrappedLine[] {
-  const tokens = tokenizeSegmentsForWrap(splitMixedSegments(rawText));
-  if (tokens.length === 0) return [];
+  const cleaned = cleanPrintText(rawText);
+  if (!cleaned) return [];
 
-  const lines: WrappedLine[] = [];
-  let currentSegments: TextSegment[] = [];
-  let currentWidth = 0;
+  const paragraphs = cleaned.split('\n');
+  const allLines: WrappedLine[] = [];
 
   const measureSeg = (seg: TextSegment): number => {
     ctx.font = makeFont(fontPx, bold, seg.isArabic, mono);
@@ -135,14 +138,55 @@ function measureAndWrapMixedText(
     return ctx.measureText(seg.text).width + pad;
   };
 
-  for (const token of tokens) {
-    const isSpaceOnly = !token.isArabic && /^\s+$/.test(token.text);
-    if (isSpaceOnly && currentSegments.length === 0) continue;
+  for (const para of paragraphs) {
+    const trimmedPara = para.trim();
+    if (!trimmedPara) {
+      allLines.push({ segments: [], width: 0 });
+      continue;
+    }
 
-    const tokenWidth = measureSeg(token);
+    const tokens = tokenizeSegmentsForWrap(splitMixedSegments(trimmedPara));
+    if (tokens.length === 0) continue;
 
-    if (currentSegments.length > 0 && currentWidth + tokenWidth > maxWidth) {
-      // Trim trailing whitespace segment before breaking line
+    let currentSegments: TextSegment[] = [];
+    let currentWidth = 0;
+
+    for (const token of tokens) {
+      const isSpaceOnly = !token.isArabic && /^\s+$/.test(token.text);
+      if (isSpaceOnly && currentSegments.length === 0) continue;
+
+      const tokenWidth = measureSeg(token);
+
+      if (currentSegments.length > 0 && currentWidth + tokenWidth > maxWidth) {
+        while (
+          currentSegments.length > 0 &&
+          !currentSegments[currentSegments.length - 1].isArabic &&
+          /^\s+$/.test(currentSegments[currentSegments.length - 1].text)
+        ) {
+          const removed = currentSegments.pop()!;
+          currentWidth -= measureSeg(removed);
+        }
+        allLines.push({ segments: currentSegments, width: Math.max(0, currentWidth) });
+        currentSegments = [];
+        currentWidth = 0;
+        if (isSpaceOnly) continue;
+      }
+
+      if (token.isArabic && currentSegments.length > 0) {
+        const prev = currentSegments[currentSegments.length - 1];
+        if (prev.isArabic || !/\s$/.test(prev.text)) {
+          const sp: TextSegment = { text: ' ', isArabic: false };
+          const spW = measureSeg(sp);
+          currentSegments.push(sp);
+          currentWidth += spW;
+        }
+      }
+
+      currentSegments.push(token);
+      currentWidth += tokenWidth;
+    }
+
+    if (currentSegments.length > 0) {
       while (
         currentSegments.length > 0 &&
         !currentSegments[currentSegments.length - 1].isArabic &&
@@ -151,42 +195,13 @@ function measureAndWrapMixedText(
         const removed = currentSegments.pop()!;
         currentWidth -= measureSeg(removed);
       }
-      lines.push({ segments: currentSegments, width: Math.max(0, currentWidth) });
-      currentSegments = [];
-      currentWidth = 0;
-      if (isSpaceOnly) continue;
-    }
-
-    // Add spacing before standalone Arabic token if previous token was non-whitespace
-    if (token.isArabic && currentSegments.length > 0) {
-      const prev = currentSegments[currentSegments.length - 1];
-      if (prev.isArabic || !/\s$/.test(prev.text)) {
-        const sp: TextSegment = { text: ' ', isArabic: false };
-        const spW = measureSeg(sp);
-        currentSegments.push(sp);
-        currentWidth += spW;
+      if (currentSegments.length > 0) {
+        allLines.push({ segments: currentSegments, width: Math.max(0, currentWidth) });
       }
     }
-
-    currentSegments.push(token);
-    currentWidth += tokenWidth;
   }
 
-  if (currentSegments.length > 0) {
-    while (
-      currentSegments.length > 0 &&
-      !currentSegments[currentSegments.length - 1].isArabic &&
-      /^\s+$/.test(currentSegments[currentSegments.length - 1].text)
-    ) {
-      const removed = currentSegments.pop()!;
-      currentWidth -= measureSeg(removed);
-    }
-    if (currentSegments.length > 0) {
-      lines.push({ segments: currentSegments, width: Math.max(0, currentWidth) });
-    }
-  }
-
-  return lines;
+  return allLines;
 }
 
 function drawWrappedLines(
@@ -291,19 +306,19 @@ function buildSubjectFlowBlocks(subject: SubjectInfo): FlowBlock[] {
     }
   });
 
-  if (materi.poinKunci.length > 0) {
+  if ((materi.poinKunci?.length ?? 0) > 0) {
     blocks.push({ kind: 'poin_kunci', points: materi.poinKunci });
   }
 
-  if (materi.rumusAturan.length > 0 || materi.polaPikir.length > 0) {
+  if ((materi.rumusAturan?.length ?? 0) > 0 || (materi.polaPikir?.length ?? 0) > 0) {
     blocks.push({
       kind: 'rumus_pola',
-      rumus: materi.rumusAturan,
-      pola: materi.polaPikir,
+      rumus: materi.rumusAturan || [],
+      pola: materi.polaPikir || [],
     });
   }
 
-  if (materi.sumberResmi.length > 0) {
+  if ((materi.sumberResmi?.length ?? 0) > 0) {
     blocks.push({ kind: 'sumber_resmi', sources: materi.sumberResmi });
   }
 
@@ -321,16 +336,16 @@ interface RenderMetrics {
 }
 
 function getMetrics(scale: number): RenderMetrics {
-  const bodyPx = Math.max(10.5, 16.5 * scale);
-  const smallPx = Math.max(9.5, 14.2 * scale);
+  const bodyPx = Math.max(11.5, 22.9 * scale);
+  const smallPx = Math.max(10.8, 20.8 * scale);
   return {
     bodyPx,
-    lineH: Math.round(bodyPx * 1.34 * 10) / 10,
+    lineH: Math.round(bodyPx * 1.15 * 10) / 10,
     smallPx,
-    smallLineH: Math.round(smallPx * 1.32 * 10) / 10,
-    titlePx: Math.max(12, 18.5 * scale),
-    pad: Math.max(6, Math.round(11 * scale)),
-    gap: Math.max(5, Math.round(10 * scale)),
+    smallLineH: Math.round(smallPx * 1.15 * 10) / 10,
+    titlePx: Math.max(13, 22.5 * scale),
+    pad: Math.max(4, Math.round(6.5 * scale)),
+    gap: Math.max(3, Math.round(5.5 * scale)),
   };
 }
 
@@ -490,11 +505,11 @@ function measureOrDrawBlock(
     // Proportional column distribution
     let ratios: number[] = [];
     if (numCols === 4) {
-      ratios = [0.22, 0.30, 0.26, 0.22];
+      ratios = [0.15, 0.23, 0.36, 0.26];
     } else if (numCols === 3) {
-      ratios = [0.26, 0.44, 0.30];
+      ratios = [0.24, 0.44, 0.32];
     } else if (numCols === 2) {
-      ratios = [0.38, 0.62];
+      ratios = [0.36, 0.64];
     } else {
       ratios = Array(numCols).fill(1 / numCols);
     }
@@ -508,13 +523,13 @@ function measureOrDrawBlock(
     }
     colWidths.push(w - allocatedW);
 
-    const cellPadX = Math.max(5, Math.round(7 * (m.smallPx / 14)));
-    const cellPadY = Math.max(4, Math.round(5 * (m.smallPx / 14)));
-    const tableFontPx = Math.max(8.5, m.smallPx * 0.9);
-    // Single line spacing (spasi 1 = 1.18 - 1.20)
-    const tableLineH = Math.round(tableFontPx * 1.2 * 10) / 10;
-    const headerFontPx = Math.max(9, m.smallPx * 0.92);
-    const headerLineH = Math.round(headerFontPx * 1.25 * 10) / 10;
+    const cellPadX = Math.max(4, Math.round(5 * (m.bodyPx / 18)));
+    const cellPadY = Math.max(2.5, Math.round(3.2 * (m.bodyPx / 18)));
+    const tableFontPx = Math.max(10.5, m.bodyPx * 0.96);
+    // Single line spacing (spasi 1 = 1.15)
+    const tableLineH = Math.round(tableFontPx * 1.15 * 10) / 10;
+    const headerFontPx = Math.max(10.5, m.smallPx * 0.94);
+    const headerLineH = Math.round(headerFontPx * 1.15 * 10) / 10;
 
     // Optional table title
     let titleH = 0;
@@ -988,76 +1003,76 @@ function drawPageHeader(
   logo: HTMLImageElement | null
 ): number {
   if (pageWithinSubject === 1) {
-    const headerH = 104;
+    const headerH = 86;
     // Top crisp header bar
     ctx.fillStyle = '#181a1f';
     ctx.fillRect(0, 0, A4_WIDTH_PX, headerH);
 
     // Subject color accent strip below header
     ctx.fillStyle = subject.blockColor;
-    ctx.fillRect(0, headerH, A4_WIDTH_PX, 10);
+    ctx.fillRect(0, headerH, A4_WIDTH_PX, 7);
 
     // Logo badge on left
     if (logo) {
       ctx.fillStyle = '#ffffff';
-      ctx.fillRect(MARGIN_X, 16, 72, 72);
+      ctx.fillRect(MARGIN_X, 13, 60, 60);
       ctx.strokeStyle = '#ffd84d';
-      ctx.lineWidth = 3;
-      ctx.strokeRect(MARGIN_X, 16, 72, 72);
-      ctx.drawImage(logo, MARGIN_X + 4, 20, 64, 64);
+      ctx.lineWidth = 2.5;
+      ctx.strokeRect(MARGIN_X, 13, 60, 60);
+      ctx.drawImage(logo, MARGIN_X + 3, 16, 54, 54);
     }
 
-    const textStartX = MARGIN_X + (logo ? 90 : 0);
+    const textStartX = MARGIN_X + (logo ? 76 : 0);
     ctx.fillStyle = '#ffd84d';
-    ctx.font = makeFont(14, true);
+    ctx.font = makeFont(13, true);
     ctx.textBaseline = 'top';
     ctx.fillText(
       `MAUPINTAR BIMBINGAN BELAJAR  ·  MODUL CETAK SAS GANJIL KELAS 6 SD (KURIKULUM MERDEKA)`,
       textStartX,
-      18
+      14
     );
 
     ctx.fillStyle = '#ffffff';
-    ctx.font = makeFont(30, true);
+    ctx.font = makeFont(26, true);
     ctx.fillText(
       `${String(subjectIndex + 1).padStart(2, '0')}. ${subject.name.toUpperCase()}`,
       textStartX,
-      44
+      36
     );
 
     // Right page pill badge
-    const badgeW = 190;
+    const badgeW = 176;
     ctx.fillStyle = subject.blockColor;
-    ctx.fillRect(A4_WIDTH_PX - MARGIN_X - badgeW, 24, badgeW, 56);
+    ctx.fillRect(A4_WIDTH_PX - MARGIN_X - badgeW, 18, badgeW, 50);
     ctx.strokeStyle = '#ffd84d';
-    ctx.lineWidth = 2.5;
-    ctx.strokeRect(A4_WIDTH_PX - MARGIN_X - badgeW, 24, badgeW, 56);
+    ctx.lineWidth = 2;
+    ctx.strokeRect(A4_WIDTH_PX - MARGIN_X - badgeW, 18, badgeW, 50);
 
     ctx.fillStyle = '#ffffff';
-    ctx.font = makeFont(14, true);
+    ctx.font = makeFont(13, true);
     ctx.textAlign = 'center';
-    ctx.fillText('KODE ' + subject.code, A4_WIDTH_PX - MARGIN_X - badgeW / 2, 33);
+    ctx.fillText('KODE ' + subject.code, A4_WIDTH_PX - MARGIN_X - badgeW / 2, 26);
     ctx.fillStyle = '#ffd84d';
-    ctx.font = makeFont(16, true, false, true);
+    ctx.font = makeFont(15, true, false, true);
     ctx.fillText(
       `HALAMAN ${pageWithinSubject} / ${totalSubjectPages}`,
       A4_WIDTH_PX - MARGIN_X - badgeW / 2,
-      54
+      45
     );
     ctx.textAlign = 'left';
 
-    return headerH + 26;
+    return headerH + 16;
   }
 
   // Continuation Page 2 compact crisp header
-  const headerH = 58;
+  const headerH = 44;
   ctx.fillStyle = '#181a1f';
   ctx.fillRect(0, 0, A4_WIDTH_PX, headerH);
   ctx.fillStyle = subject.blockColor;
-  ctx.fillRect(0, headerH, A4_WIDTH_PX, 7);
+  ctx.fillRect(0, headerH, A4_WIDTH_PX, 5);
 
   ctx.fillStyle = '#ffd84d';
-  ctx.font = makeFont(15, true);
+  ctx.font = makeFont(14, true);
   ctx.textBaseline = 'middle';
   ctx.fillText(
     `MODUL CETAK MAUPINTAR  ·  ${String(subjectIndex + 1).padStart(2, '0')}. ${subject.name.toUpperCase()} (LANJUTAN)`,
@@ -1066,7 +1081,7 @@ function drawPageHeader(
   );
 
   ctx.fillStyle = '#ffffff';
-  ctx.font = makeFont(15, true, false, true);
+  ctx.font = makeFont(14, true, false, true);
   ctx.textAlign = 'right';
   ctx.fillText(
     `HALAMAN ${pageWithinSubject} / ${totalSubjectPages}`,
@@ -1075,7 +1090,7 @@ function drawPageHeader(
   );
   ctx.textAlign = 'left';
 
-  return headerH + 20;
+  return headerH + 14;
 }
 
 function drawPageFooter(
@@ -1095,7 +1110,7 @@ function drawPageFooter(
   ctx.stroke();
 
   ctx.fillStyle = '#475569';
-  ctx.font = makeFont(12.5, true);
+  ctx.font = makeFont(11.5, true);
   ctx.textBaseline = 'middle';
   ctx.fillText(
     `SAS Pintar · MauPintar Bimbingan Belajar · Mapel ${subjectIndex + 1}/${SUBJECTS.length}: ${subject.name} (Hal. ${pageWithinSubject}/${totalSubjectPages})`,
@@ -1104,7 +1119,7 @@ function drawPageFooter(
   );
 
   ctx.textAlign = 'right';
-  ctx.font = makeFont(12.5, true, false, true);
+  ctx.font = makeFont(11.5, true, false, true);
   ctx.fillText(`Hal. Dokumen #${globalPageNum}`, A4_WIDTH_PX - MARGIN_X, y + FOOTER_H / 2);
   ctx.textAlign = 'left';
 }
@@ -1114,16 +1129,52 @@ interface PaginatedSubjectPlan {
   pages: Array<{ blocks: FlowBlock[] }>;
 }
 
+function splitTableBlockForRemainingHeight(
+  ctx: CanvasRenderingContext2D,
+  block: Extract<FlowBlock, { kind: 'bab_table' }>,
+  availH: number,
+  w: number,
+  m: RenderMetrics,
+  subject: SubjectInfo
+): {
+  firstPart: Extract<FlowBlock, { kind: 'bab_table' }> | null;
+  secondPart: Extract<FlowBlock, { kind: 'bab_table' }> | null;
+} {
+  if (block.rows.length <= 1) {
+    return { firstPart: null, secondPart: block };
+  }
+  // Try taking largest k rows (at least 1) that fit in availH
+  for (let k = block.rows.length - 1; k >= 1; k -= 1) {
+    const candidate: Extract<FlowBlock, { kind: 'bab_table' }> = {
+      ...block,
+      rows: block.rows.slice(0, k),
+    };
+    const h = measureOrDrawBlock(ctx, candidate, MARGIN_X, 0, w, m, subject, false);
+    if (h <= availH) {
+      const rest: Extract<FlowBlock, { kind: 'bab_table' }> = {
+        ...block,
+        title: block.title ? `${block.title} (Lanjutan)` : undefined,
+        rows: block.rows.slice(k),
+      };
+      return { firstPart: candidate, secondPart: rest };
+    }
+  }
+  return { firstPart: null, secondPart: block };
+}
+
 function computeSubjectPagination(
   ctx: CanvasRenderingContext2D,
   subject: SubjectInfo,
   blocks: FlowBlock[]
 ): PaginatedSubjectPlan {
-  const scaleSteps = [0.96, 0.9, 0.85, 0.8, 0.75, 0.71, 0.67, 0.63, 0.59, 0.55, 0.51];
-  const p1MaxY = A4_HEIGHT_PX - FOOTER_H - 14;
-  const p2MaxY = A4_HEIGHT_PX - FOOTER_H - 14;
-  const p1StartY = 130;
-  const p2StartY = 78;
+  const scaleSteps = [
+    1.0, 0.96, 0.92, 0.88, 0.84, 0.8, 0.77, 0.74, 0.71, 0.68, 0.65, 0.62, 0.59, 0.56, 0.53, 0.5,
+    0.46, 0.42,
+  ];
+  const p1MaxY = A4_HEIGHT_PX - FOOTER_H - 10;
+  const p2MaxY = A4_HEIGHT_PX - FOOTER_H - 10;
+  const p1StartY = 102;
+  const p2StartY = 58;
 
   for (const scale of scaleSteps) {
     const m = getMetrics(scale);
@@ -1137,15 +1188,76 @@ function computeSubjectPagination(
       const b = blocks[i];
       const bHeight = measureOrDrawBlock(ctx, b, MARGIN_X, curY, CONTENT_W, m, subject, false);
 
-      // Avoid stranding a bab_header at the very bottom of Page 1 without at least its first detail
-      let extraLookahead = 0;
+      // Avoid stranding a bab_header at bottom of Page 1 without at least part of its content
       if (b.kind === 'bab_header' && i + 1 < blocks.length) {
-        extraLookahead =
-          m.gap +
-          measureOrDrawBlock(ctx, blocks[i + 1], MARGIN_X, curY, CONTENT_W, m, subject, false);
+        const nextBlock = blocks[i + 1];
+        if (nextBlock.kind === 'bab_table') {
+          const singleRowCandidate: FlowBlock = {
+            ...nextBlock,
+            rows: nextBlock.rows.slice(0, 1),
+          };
+          const minNeeded =
+            bHeight +
+            m.gap +
+            measureOrDrawBlock(ctx, singleRowCandidate, MARGIN_X, curY, CONTENT_W, m, subject, false);
+          if (pages[pageIdx].blocks.length > 0 && curY + minNeeded > maxY) {
+            pageIdx += 1;
+            if (pageIdx >= 2) {
+              fitsTwoPages = false;
+              break;
+            }
+            pages.push({ blocks: [] });
+            curY = p2StartY;
+            maxY = p2MaxY;
+          }
+        } else {
+          const nextH = measureOrDrawBlock(ctx, nextBlock, MARGIN_X, curY, CONTENT_W, m, subject, false);
+          if (pages[pageIdx].blocks.length > 0 && curY + bHeight + m.gap + nextH > maxY) {
+            pageIdx += 1;
+            if (pageIdx >= 2) {
+              fitsTwoPages = false;
+              break;
+            }
+            pages.push({ blocks: [] });
+            curY = p2StartY;
+            maxY = p2MaxY;
+          }
+        }
       }
 
-      if (pages[pageIdx].blocks.length > 0 && curY + bHeight + extraLookahead > maxY) {
+      if (pages[pageIdx].blocks.length > 0 && curY + bHeight > maxY) {
+        // If it's a table on Page 1, try splitting cleanly between rows
+        if (pageIdx === 0 && b.kind === 'bab_table') {
+          const split = splitTableBlockForRemainingHeight(
+            ctx,
+            b,
+            maxY - curY,
+            CONTENT_W,
+            m,
+            subject
+          );
+          if (split.firstPart && split.secondPart) {
+            pages[0].blocks.push(split.firstPart);
+            pageIdx = 1;
+            pages.push({ blocks: [] });
+            curY = p2StartY;
+            maxY = p2MaxY;
+            const secondH = measureOrDrawBlock(
+              ctx,
+              split.secondPart,
+              MARGIN_X,
+              curY,
+              CONTENT_W,
+              m,
+              subject,
+              false
+            );
+            pages[1].blocks.push(split.secondPart);
+            curY += secondH + m.gap;
+            continue;
+          }
+        }
+
         pageIdx += 1;
         if (pageIdx >= 2) {
           fitsTwoPages = false;
@@ -1165,8 +1277,8 @@ function computeSubjectPagination(
     }
   }
 
-  // Absolute safety fallback: distribute across 2 pages cleanly at compact scale 0.50
-  const fallbackScale = 0.5;
+  // Absolute safety fallback: distribute across 2 pages cleanly at compact scale 0.42
+  const fallbackScale = 0.42;
   const m = getMetrics(fallbackScale);
   const p1: FlowBlock[] = [];
   const p2: FlowBlock[] = [];
@@ -1175,6 +1287,15 @@ function computeSubjectPagination(
   for (const b of blocks) {
     const h = measureOrDrawBlock(ctx, b, MARGIN_X, y, CONTENT_W, m, subject, false);
     if (!onSecond && p1.length > 0 && y + h > p1MaxY) {
+      if (b.kind === 'bab_table') {
+        const split = splitTableBlockForRemainingHeight(ctx, b, p1MaxY - y, CONTENT_W, m, subject);
+        if (split.firstPart && split.secondPart) {
+          p1.push(split.firstPart);
+          p2.push(split.secondPart);
+          onSecond = true;
+          continue;
+        }
+      }
       onSecond = true;
     }
     if (!onSecond) {

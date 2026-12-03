@@ -100,10 +100,10 @@ const BabCard: React.FC<{
                       {row.map((cell, cIdx) => (
                         <td
                           key={cIdx}
-                          className={`px-3.5 py-2.5 text-[#181a1f] border-b border-r border-[#cfc6b4] last:border-r-0 align-top ${
+                          className={`px-3.5 py-2.5 text-[#181a1f] border-b border-r border-[#cfc6b4] last:border-r-0 align-top leading-snug ${
                             cIdx === 0
-                              ? 'font-bold text-[#2f6b1e] whitespace-nowrap'
-                              : 'font-medium'
+                              ? 'font-bold text-[#2f6b1e] min-w-[125px] max-w-[190px]'
+                              : 'font-medium min-w-[165px]'
                           }`}
                         >
                           <RichText text={cell} />

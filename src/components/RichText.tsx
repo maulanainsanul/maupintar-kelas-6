@@ -126,13 +126,13 @@ export const RichText: React.FC<RichTextProps> = ({ text, className = '' }) => {
   const hasMarkdownTable = text.includes('\n|') || text.trimStart().startsWith('|');
 
   if (!hasMarkdownTable) {
-    return <span className={className}>{renderInlineRich(text)}</span>;
+    return <span className={`whitespace-pre-line ${className}`}>{renderInlineRich(text)}</span>;
   }
 
   const blocks = parseBlocks(text);
   const onlyText = blocks.every((b) => b.kind === 'text');
   if (onlyText) {
-    return <span className={className}>{renderInlineRich(text)}</span>;
+    return <span className={`whitespace-pre-line ${className}`}>{renderInlineRich(text)}</span>;
   }
 
   return (
